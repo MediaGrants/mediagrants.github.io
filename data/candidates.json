@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-11-28T04:14:15.088Z",
+  "generatedAt": "2026-11-29T04:10:48.505Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -503,11 +503,12 @@
       "seenAt": [
         "iwmf",
         "weekly-discovery",
-        "knight-foundation"
+        "knight-foundation",
+        "gfmd-fundings"
       ],
       "firstSeen": "2026-09-23",
-      "lastSeen": "2026-11-14",
-      "timesSeen": 6,
+      "lastSeen": "2026-11-29",
+      "timesSeen": 7,
       "status": "new"
     },
     {
