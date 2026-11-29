@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-11-29T04:10:48.505Z",
+  "generatedAt": "2026-11-29T12:00:00.000Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -2888,6 +2888,32 @@
       "lastSeen": "2026-11-27",
       "timesSeen": 1,
       "status": "new"
+    },
+    {
+      "name": "Social Finance — Local News Impact Investment Fund",
+      "url": "https://socialfinance.org/",
+      "why": "US nonprofit impact investor's newly launched $21M fund making $500K-$2M debt/equity investments in nonprofit and for-profit local news outlets to help them grow revenue.",
+      "seenAt": [
+        "weekly-discovery"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "timesSeen": 1,
+      "status": "new",
+      "evidence": "Axios exclusive (axios.com/2026/10/27/macarthur-knight-investment-fund-local-news) and Editor & Publisher coverage of the fund's 27 October 2026 launch, backed by MacArthur, Knight and Press Forward; confirmed Social Finance's own site at socialfinance.org. Read November 2026."
+    },
+    {
+      "name": "Fundo Brasil de Direitos Humanos",
+      "url": "https://fundobrasil.org.br/",
+      "why": "Brazilian human-rights fund running a recurring 'Jornalismo Investigativo e Direitos Humanos' call (BRL 25,000-40,000 per project) funding investigative reporting on human-rights violations, backed by the Ford Foundation and Open Society Foundations.",
+      "seenAt": [
+        "weekly-discovery"
+      ],
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "timesSeen": 1,
+      "status": "new",
+      "evidence": "fundobrasil.org.br's own edital and news pages (e.g. fundobrasil.org.br/edital/edital-jornalismo-investigativo-e-direitos-humanos) describing the recurring investigative-journalism call, launched at Abraji's 12th International Investigative Journalism Congress. Read November 2026."
     }
   ]
 }
