@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-11-29T12:00:00.000Z",
+  "generatedAt": "2026-11-30T04:15:57.338Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -2635,11 +2635,12 @@
       "url": "https://gulbenkian.pt/emifund/",
       "why": "A Google-funded European media-support fund managed by the Gulbenkian Foundation; its SAFE Initiative offers emergency legal, digital-security and psychological-support grants (up to €10,000 per request) to journalists, fact-checkers and media organisations facing threats, overlapping with this slice's journalist-safety/legal-support territory but not currently tracked under any existing source id.",
       "seenAt": [
-        "mfrr"
+        "mfrr",
+        "ecpmf"
       ],
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
-      "timesSeen": 1,
+      "lastSeen": "2026-11-30",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -2736,11 +2737,12 @@
         "norad",
         "irf-ukraine",
         "luminate",
-        "osf"
+        "osf",
+        "irex"
       ],
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-11-27",
-      "timesSeen": 12,
+      "lastSeen": "2026-11-30",
+      "timesSeen": 14,
       "status": "new",
       "evidence": "ifpim.org and gfmd.info funding archive; IFJ (ifj.org) press release, 1 Aug 2026, on the IFPIM-funded $1m Palestine media fund it distributes through the Palestinian Journalists Syndicate. Also surfaced today (2026-11-04) via WebSearch while researching Norad's current calls. Read September 2026.  Surfaced again 2026-11-21 while researching osf's Independent Journalism and Innovation Grant; duplicate candidate entries merged today."
     },
@@ -2789,8 +2791,8 @@
         "osf"
       ],
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24",
-      "timesSeen": 1,
+      "lastSeen": "2026-11-30",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -2914,6 +2916,18 @@
       "timesSeen": 1,
       "status": "new",
       "evidence": "fundobrasil.org.br's own edital and news pages (e.g. fundobrasil.org.br/edital/edital-jornalismo-investigativo-e-direitos-humanos) describing the recurring investigative-journalism call, launched at Abraji's 12th International Investigative Journalism Congress. Read November 2026."
+    },
+    {
+      "name": "Rudolf-Augstein-Stiftung",
+      "url": "https://rudolf-augstein-stiftung.de/en/journalism/",
+      "why": "German foundation with a dedicated journalism-funding stream (training/fellowship support for investigative reporting), surfaced while researching Journalismfund Europe scholarships; not tracked under any existing source id.",
+      "seenAt": [
+        "journalismfund-scholarships"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "timesSeen": 1,
+      "status": "new"
     }
   ]
 }
