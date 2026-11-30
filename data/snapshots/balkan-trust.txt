@@ -1,6 +1,6 @@
 SOURCE: Balkan Trust for Democracy (GMF)
 URL: https://www.gmfus.org/
-FETCHED: 2026-10-18T08:14:05.613Z
+FETCHED: 2026-11-30T14:11:20.275Z
 TITLE: German Marshall Fund of the United States
 
 === MAIN PAGE ===
@@ -78,8 +78,6 @@ Civil Society
 
 Democracy
 
-Elections
-
 Global Implications of China s Rise
 
 Information Manipulation
@@ -104,9 +102,9 @@ Transatlantic Foundation
 
 Utility Menu
 
-Events
+Election Supercycle Hub
 
-Newsletters
+Events
 
 Press
 
@@ -114,27 +112,27 @@ Donate
 
 Search
 
-October 15, 2026
+November 25, 2026
 
-Is China Testing the Limits of a More Permissive Strategic Environment?
+The "German Question" Revisited
 
-Gray-Zone Pressure Rises Across the First Island Chain
+Europe fears German selfishness more than German power.
 
 By
-Bonnie S. Glaser
+GMF Experts
 
 Learn more
 
-Germany
+Strategic Democracy Initiatives
 
+November 24, 2026
 
 --- relevant lines ---
-October 09, 2026
-October 05, 2026
-October 05, 2026
-October 15, 2026
-October 13, 2026
-October 09, 2026
+November 20, 2026
+November 23, 2026
+November 25, 2026
+November 25, 2026
+November 25, 2026
 EIN: 52-0954751 - All Rights Reserved. German Marshall Fund 2026.
 
 === https://www.gmfus.org/programs-grants/geostrategy ===
@@ -212,8 +210,6 @@ Civil Society
 
 Democracy
 
-Elections
-
 Global Implications of China s Rise
 
 Information Manipulation
@@ -238,9 +234,9 @@ Transatlantic Foundation
 
 Utility Menu
 
-Events
+Election Supercycle Hub
 
-Newsletters
+Events
 
 Press
 
@@ -256,12 +252,12 @@ Global Power Shifts
 
 Global Power Shifts
 
-This GMF pillar focuses on how to adapt the transatlantic partnership to a shifting international landscape through a combinatio
+This GMF pillar focuses on how to adapt the transatlantic partnership to a shifting international landscape through a combinati
 
 --- relevant lines ---
+November 23, 2026
 September 04, 2026
 August 13, 2026
-August 12, 2026
 October 15, 2025
 January 31, 2025
 Closing the Deal or Closing the Door
@@ -342,8 +338,6 @@ Civil Society
 
 Democracy
 
-Elections
-
 Global Implications of China s Rise
 
 Information Manipulation
@@ -368,9 +362,9 @@ Transatlantic Foundation
 
 Utility Menu
 
-Events
+Election Supercycle Hub
 
-Newsletters
+Events
 
 Press
 
@@ -386,10 +380,10 @@ Fellowships
 
 Fellowships
 
-The German Marshall Fund offers a variety of fellowship opportunities across the organization. GMF's fellowships include: leadership fellowships
+The German Marshall Fund offers a variety of fellowship opportunities across the organization. GMF's fellowships include: leadership fellowship
 
 --- relevant lines ---
- for working professionals aimed developing diverse cohorts of cross-sector leaders, in-residence policy fellowships for mid- and senior-level professionals to pursue research in the transatlantic cooperation space, and professional growth and networking opportunities for young professionals.
+s for working professionals aimed developing diverse cohorts of cross-sector leaders, in-residence policy fellowships for mid- and senior-level professionals to pursue research in the transatlantic cooperation space, and professional growth and networking opportunities for young professionals.
 Marshall Memorial Fellowship
 Research Fellowships at GMF
 ReThink.CEE Fellowship
@@ -475,8 +469,6 @@ Civil Society
 
 Democracy
 
-Elections
-
 Global Implications of China s Rise
 
 Information Manipulation
@@ -501,9 +493,9 @@ Transatlantic Foundation
 
 Utility Menu
 
-Events
+Election Supercycle Hub
 
-Newsletters
+Events
 
 Press
 
@@ -519,7 +511,7 @@ Support Our Mission
 
 Support Our Mission
 
-The German Marshall Fund of the United States (GMF) is a non-partisan policy organization committed to the idea that the United 
+The German Marshall Fund of the United States (GMF) is a non-partisan policy organization committed to the idea that the United
 
 --- relevant lines ---
 Our Funding Acceptance Policy
@@ -607,8 +599,6 @@ Civil Society
 
 Democracy
 
-Elections
-
 Global Implications of China s Rise
 
 Information Manipulation
@@ -633,9 +623,9 @@ Transatlantic Foundation
 
 Utility Menu
 
-Events
+Election Supercycle Hub
 
-Newsletters
+Events
 
 Press
 
@@ -653,7 +643,7 @@ A Window of Opportunity or a Window of Vulnerability? Europe s Defense Moment Is
 
 Insights
 
-A Window of Opportunity or a Window of Vulnerability? Europe s Defe
+A Window of Opportunity or a Window of Vulnerability? Europe s Def
 
 --- relevant lines ---
 July 06, 2026

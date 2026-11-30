@@ -1,5 +1,16 @@
 {
-  "generatedAt": "2026-11-29T12:21:36.911Z",
-  "captured": {},
+  "generatedAt": "2026-11-30T14:11:22.503Z",
+  "captured": {
+    "balkan-trust": {
+      "fetchedAt": "2026-11-30T14:11:22.503Z",
+      "words": 1485,
+      "pages": 5
+    },
+    "erste-stiftung": {
+      "fetchedAt": "2026-11-30T14:11:22.503Z",
+      "words": 710,
+      "pages": 2
+    }
+  },
   "failed": {}
 }

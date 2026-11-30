@@ -1,70 +1,87 @@
 SOURCE: ERSTE Foundation
 URL: https://www.erstestiftung.org/en/
-FETCHED: 2026-10-18T08:14:07.415Z
+FETCHED: 2026-11-30T14:11:21.873Z
 TITLE: Homepage - ERSTE Foundation
 
 === MAIN PAGE ===
+Skip to main content
+
 Close
 
 Foundation
 
 Portfolio
+
 Events
+
 Journal
+
 Team
 
 Library
+
 Publications
+
 Contact
 
-#Culture
-
-#Europe & Democracy
-
-#Financial Education
-
 Newsletter
-Instagram
-Facebook
-LinkedIn
-YouTube
+
+Instagram (opens in new window)
+
+Facebook (opens in new window)
+
+LinkedIn (opens in new window)
+
+YouTube (opens in new window)
 
 DE
 
 EN
 
 Foundation
+
 Portfolio
+
 Events
+
 Journal
+
 Team
+
 Library
+
 Publications
+
 Contact
 
 Newsletter
-Instagram
-Facebook
-LinkedIn
+
+Instagram (opens in new window)
+
+Facebook (opens in new window)
+
+LinkedIn (opens in new window)
 
 DE
 
 EN
 
+ERSTE Foundation
+
 Events
 
-#Culture
+#Europe & Democracy
 
-24 September – 18 December 2026
-Bratislava
+9 December 2026
+Grand Hall, Erste Campus, Am Belvedere 1, 1100 Vienna
 
-Space for the 99%: Contemporary Slovak and Czech Spatial Practices
+Time To Decide Europe Summit 2026
 
 Journal
 
-#Foundation
+#Europe & Democracy
 
-Andreas Treichl In Memory of Boris
+The Power of Civil Society: Lessons From Serbia
 
 Foundation
 
@@ -97,64 +114,66 @@ Portfolio
 #Europe & Democracy
 
 Facing the Future Fellowship —
-Reimagining liberal democracy and developing new ideas for Europe s future.
-
-Portfolio
-
-#Financial Education
-
-Erste Financial Life Park (FLiP) —
-Financial Education for Life
-
-Portfolio
-
-#Financial Education
-
-The bank
+Reimagining liberal democracy 
 
 === https://www.erstestiftung.org/en/projects/facing-the-future-fellowship/ ===
+Skip to main content
+
 Close
 
 Foundation
 
 Portfolio
+
 Events
+
 Journal
+
 Team
 
 Library
+
 Publications
+
 Contact
 
-#Culture
-
-#Europe & Democracy
-
-#Financial Education
-
 Newsletter
-Instagram
-Facebook
-LinkedIn
-YouTube
+
+Instagram (opens in new window)
+
+Facebook (opens in new window)
+
+LinkedIn (opens in new window)
+
+YouTube (opens in new window)
 
 DE
 
 EN
 
 Foundation
+
 Portfolio
+
 Events
+
 Journal
+
 Team
+
 Library
+
 Publications
+
 Contact
 
 Newsletter
-Instagram
-Facebook
-LinkedIn
+
+Instagram (opens in new window)
+
+Facebook (opens in new window)
+
+LinkedIn (opens in new window)
 
 DE
 
@@ -162,7 +181,7 @@ EN
 
 Facing the Future Fellowship
 
-Reading Time: 2'
+Reading Time: 2' 2 minutes
 
 Facing the Future Fellowship
 
@@ -170,9 +189,7 @@ The Facing the Future fellowship programme supports established and emerging thi
 
 Responding to a time when the promises of the liberal order are being questioned, the programme combines independent research, critical exchange and public engagement to inject fresh thinking into concepts such as freedom, solidarity, sovereignty and belonging.
 
-The crisis confronting liberal democracy is not simply a crisis of institutions. It is a crisis of ideas. Across the world, the core promises of the liberal order have lost their lustre and credibility for many of the people they were meant to serve. The rise of illiberal movements is not an anomaly but a symptom of deeper tensions and transformations that politics are scrambling to address.
-
-Europe is where these questions ar
+The crisis confronting liberal democracy is not simply a crisis of institutions. It is a crisis of ideas. Across the world, the core promises of the liberal order have lost their lustre and credibility for many of the people they were meant to serve. The rise of illiberal movem
 
 --- relevant lines ---
 In the 2026-27 academic year, the Facing the Future Fellows are Gazela Pudar Draško, Thomas Gomart, Kristijan Fidanovski, Laura K. Field, Jan-Werner Müller, Sergey Radchenko, Sophia Rosenfeld, Moritz Schularick, and Anna Wojciuk. The fellows pursue individual research topics, meet as a cohort several times throughout the year and contribute to public and policy debates through publications, events and media engagement.
