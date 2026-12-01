@@ -1,6 +1,6 @@
 SOURCE: Reuters Institute — Journalist Fellowships
 URL: https://reutersinstitute.politics.ox.ac.uk/journalist-fellowship-programme
-FETCHED: 2026-10-19T09:11:34.753Z
+FETCHED: 2026-12-01T21:47:13.507Z
 TITLE: Our Journalist Fellowship Programme | Reuters Institute for the Study of Journalism
 
 === MAIN PAGE ===
@@ -326,7 +326,6 @@ A one-page motivation statement. Why are you ready for a fellowship? Why do you 
 5 Aug 2025
 1 Aug 2025
 Our Fellowship team
-Associate Director of the Fellowship Programme
 Fellowship Officer
 Funders
 Fellowship
@@ -748,6 +747,7 @@ Fellowship Takeaways podcast series
 Our funders
 "This year will require even more intentional leadership," writes Federica Cherubini, highlighting challenges facing newsrooms in 2022
 20 January 2022
+JournalismAI Festival 2026: Why newsrooms are moving from hype to evaluation, value and survival
 Funders
 Fellowship
 2026

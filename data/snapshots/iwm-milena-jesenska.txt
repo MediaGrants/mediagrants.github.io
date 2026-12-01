@@ -1,6 +1,6 @@
 SOURCE: IWM Vienna — Milena Jesenská Fellowships
 URL: https://www.iwm.at/
-FETCHED: 2026-10-19T09:11:35.384Z
+FETCHED: 2026-12-01T21:47:12.268Z
 TITLE: Main | IWM WEBSITE
 
 === MAIN PAGE ===
@@ -10,7 +10,7 @@ Search
 
 Main navigation
 
-Home
+">Home
 
 About
 
@@ -94,51 +94,79 @@ DONATE
 
 Latest News
 
-The Time Has Come. Autopsy of an Outrage: Didier Fassin Delivers IWM Lectures in Human Sciences 2026
+New Fellows Joining the IWM in December
 
-New Fellows Joining the IWM in October
+Patočka, Havel, and Michnik: Read the 2026 Jan Patočka Memorial Lecture by Michael Ignatieff
 
-A Small World War? Editors, Analysts, and Scholars Discuss the Changing Story of Ukraine and the World
+Applications Open: Seven Fellowship Opportunities at the IWM
+
+Across Disciplines: Notes from the Autumn Fellows' Conference
 
 Previous Next
 
 Current Fellows' research
 
-Trust Landscapes in Human–Robot Interaction: Industrial vs. Social Robots and the Emergence of Context-Dependent Trust
+Navigating Digital Booms and Busts on Europe’s Periphery: A Study of IT Outsourcing in Serbia
 
-Magdalena Morze's project seeks to answer the question of whether the way trust in robotic technology is understood is specific to the work environment. In other words, does trust 
+The explosive growth of the digital economy, and the subsequent rise of software development outsourcing to lower-cost regions such as Eastern Europe, has drawn millions of workers into glo
 
 --- relevant lines ---
-The issue of organized crime and corruption arguably remains the greatest stumbling block in convincing the European Union to expand into the Western Balkans, Moldova, and Ukraine. One of the most serious attempts to address these issues in recent years was the establishment in 2015 of the Macedonian Special Public Prosecutor's Office (Специјално јавно обвинителство, SЈO).
-04.09.2026
-Application Deadline: 16 October 2026
-01.10.2026
-This month, 14 fellows are joining the Institute. Learn more about their fellowships and research projects by clicking on their names. For interview requests or media inquiries, please contact [email protected] .
-29.09.2026
-Pankaj Mishra's VHF Keynote on 24 September Moved to MuTh
-23.09.2026
-Due to the unfavorable weather forecast, the venue for Pankaj Mishra's September 24 keynote at the Vienna Humanities Festival—originally planned as an outdoor event—has been changed.
-19 Oct 2026
-20 Oct 2026
-27 Oct 2026
-29 Oct 2026
-30 Oct 2026
-IWM Digital Humanism Conference 2026
-19 Oct 2026
-20 Oct 2026
-27 Oct 2026
-29 Oct 2026
-30 Oct 2026
-IWM Digital Humanism Conference 2026
-01.10.2026
-This month, 14 fellows are joining the Institute. Learn more about their fellowships and research projects by clicking on their names. For interview requests or media inquiries, please contact [email protected] .
-29.09.2026
-Pankaj Mishra's VHF Keynote on 24 September Moved to MuTh
-23.09.2026
-Due to the unfavorable weather forecast, the venue for Pankaj Mishra's September 24 keynote at the Vienna Humanities Festival—originally planned as an outdoor event—has been changed.
-The issue of organized crime and corruption arguably remains the greatest stumbling block in convincing the European Union to expand into the Western Balkans, Moldova, and Ukraine. One of the most serious attempts to address these issues in recent years was the establishment in 2015 of the Macedonian Special Public Prosecutor's Office (Специјално јавно обвинителство, SЈO).
-04.09.2026
-Application Deadline: 16 October 2026
+The Holocaust on the Margins: Representation and Memory of Jewish Catastrophe in Ukrainian and Ukrainian Canadian Fiction, 1945–2020
+Paul Celan Fellowship for Translators
+26.11.2026
+Application Deadline: 20 January 2027
+Milena Jesenská Fellowship for Journalists
+26.11.2026
+Application Deadline: 20 January 2027
+Lesia Ukraїnka Fellowship
+26.11.2026
+Application Deadline: 20 January 2027
+Józef Tischner Fellowship
+26.11.2026
+Application Deadline: 10 February 2027
+01.12.2026
+This month, three fellows are joining the Institute. Learn more about their fellowships and research projects by clicking on their names. For interview requests or media inquiries, please contact [email protected] .
+Patočka, Havel, and Michnik: Read the 2026 Jan Patočka Memorial Lecture by Michael Ignatieff
+30.11.2026
+On 24 November, IWM Distinguished Affiliated Scholar Michael Ignatieff delivered this year's Jan Patočka Memorial Lecture, honoring the work and legacy of the philosopher, co-founder, and spokesman of the civil rights…
+Applications Open: Seven Fellowship Opportunities at the IWM
+26.11.2026
+We are delighted to announce the opening of seven new fellowship application calls for the academic year 2027-2028 aimed at researchers, journalists, and translators. You can find more information on the various…
+2 Dec 2026
+3 Dec 2026
+3 Dec 2026
+7 Dec 2026
+9 Dec 2026
+9 Dec 2026
+Time to Decide Europe Summit 2026
+2 Dec 2026
+3 Dec 2026
+3 Dec 2026
+7 Dec 2026
+9 Dec 2026
+9 Dec 2026
+Time to Decide Europe Summit 2026
+01.12.2026
+This month, three fellows are joining the Institute. Learn more about their fellowships and research projects by clicking on their names. For interview requests or media inquiries, please contact [email protected] .
+Patočka, Havel, and Michnik: Read the 2026 Jan Patočka Memorial Lecture by Michael Ignatieff
+30.11.2026
+On 24 November, IWM Distinguished Affiliated Scholar Michael Ignatieff delivered this year's Jan Patočka Memorial Lecture, honoring the work and legacy of the philosopher, co-founder, and spokesman of the civil rights…
+Applications Open: Seven Fellowship Opportunities at the IWM
+26.11.2026
+We are delighted to announce the opening of seven new fellowship application calls for the academic year 2027-2028 aimed at researchers, journalists, and translators. You can find more information on the various…
+The Holocaust on the Margins: Representation and Memory of Jewish Catastrophe in Ukrainian and Ukrainian Canadian Fiction, 1945–2020
+Paul Celan Fellowship for Translators
+26.11.2026
+Application Deadline: 20 January 2027
+Milena Jesenská Fellowship for Journalists
+26.11.2026
+Application Deadline: 20 January 2027
+Lesia Ukraїnka Fellowship
+26.11.2026
+Application Deadline: 20 January 2027
+Józef Tischner Fellowship
+26.11.2026
+Application Deadline: 10 February 2027
 
 === https://www.iwm.at/calls ===
 Skip to main content
@@ -147,7 +175,7 @@ Search
 
 Main navigation
 
-Home
+">Home
 
 About
 
@@ -231,39 +259,63 @@ DONATE
 
 Open Calls
 
-ERC Mentoring Initiative
-04.09.2026
+Paul Celan Fellowship for Translators
+26.11.2026
 
-Application Deadline: 16 October 2026
+Application Deadline: 20 January 2027
 
 Read more
 
-Institut f r die Wissenschaften vom Menschen Institute for Human Sciences
+Milena Jesenská Fellowship for Journalists
+26.11.2026
 
-Spittelauer L nde 3
-1090 Vienna/Austria
-Phone +43-1-313-58-0
-Fax +43-1-313-58-60
-[email protected]
+Application Deadline: 20 January 2027
 
-Press
-Cookies
-Privacy Policy
-Impressum / Imprint
-IWM Bodies
-Partners and Donors
-Sign up to our Newsletter
-Subscribe to IWM post
-Contact
+Read more
 
-=== https://www.iwm.at/calls/erc-mentoring-initiative ===
+Lesia Ukraїnka Fellowship
+26.11.2026
+
+Application Deadline: 20 January 2027
+
+Read more
+
+Józef Tischner Fellowship
+26.11.2026
+
+Application Deadline: 10 February 2027
+
+Read more
+
+Jerzy Giedroyc Fellowship
+26.11.2026
+
+Application Deadline: 10 February 2027
+
+Read more
+
+Jan Patočka Fellowship
+26.11.2026
+
+Application Deadline: 10 February 2027
+
+Read more
+
+Digital Humanism Fellowship
+26
+
+--- relevant lines ---
+.06.2026
+Application Deadline: 14 January 2027
+
+=== https://www.iwm.at/news/applications-open-seven-fellowship-opportunities-at-the-iwm ===
 Skip to main content
 
 Search
 
 Main navigation
 
-Home
+">Home
 
 About
 
@@ -345,25 +397,510 @@ Open Calls
 
 DONATE
 
-ERC Mentoring Initiative
+Applications Open: Seven Fellowship Opportunities at the IWM
+
+26.11.2026
+
+News
+
+We are delighted to announce the opening of seven new fellowship application calls for the academic year 2027-2028 aimed at researchers, journalists, and translators. You can find more information on the various programs below.
+
+Milena Jesenská Fellowship for Journalists
+The call for applications is open to professional journalists. The fellowship offers journalists from across Europe (including Armenia, Azerbaijan, Georgia, and Turkey) time off from their professional duties to pursue in-depth research on a topic
+
+--- relevant lines ---
+Milena Jesenská Fellowships are intended as an award for excellence and are directed at cultural journalists, with the term cultural being interpreted in a broad sense to encompass a wide variety of intellectual and artistic fields. However, applicants' work may also be related to one of the IWM's main research fields.
+Deadline for applications: 20 January 2027
+Paul Celan Fellowship for Translators
+The call for applications is open to translators working with Eastern European languages. The aim of the fellowship is to overcome deficits and asymmetries in the exchange of ideas and the reception of scholarly literature that result from the division of Europe in the 20th century. Therefore, the program supports translations of canonical texts, as well as key contemporary works in the humanities, social sciences, and cultural studies.
+Deadline for applications: 20 January 2027
+Lesia Ukraїnka Fellowship
+The call for applications is open to scholars in all academic disciplines in the humanities and social sciences. Lesia Ukraїnka Junior Visiting Fellowships are awarded every academic year to outstanding scholars in the social sciences and humanities, to support their research and development. Fellowships are awarded to selected candidates whose scholarship addresses global issues in culture, society, or politics with reference to the Ukrainian past and present. Projects that consider feminism, literary history, anti-imperialism, and illness and disability—key facets of Lesia Ukraїnka’s life and work—are particularly welcome. Preference will be given to candidates currently based in Ukraine.
+Deadline for applications: 20 January 2027
+Digital Humanism Fellowship
+The call for applications is open to all academic disciplines and regions of the world. Digital Humanism is an approach that describes, analyzes, and, most importantly, aims to influence the complex interplay between technology and humankind. From 2027 onward, the program will target three major areas of debate surrounding artificial intelligence and its deployment, and therefore invites submissions of research projects that address one of the following thematic areas: AI and (geo)politics, AI and society, or AI and culture.
+The program’s research area is clearly distinguished from the Digital Humanities. Plea…
+
+=== https://www.iwm.at/calls/paul-celan-fellowship-for-translators ===
+Skip to main content
+
+Search
+
+Main navigation
+
+">Home
+
+About
+
+Toggle
+
+Mission and Vision
+
+Academic Staff
+
+Staff
+
+Careers
+
+Facilities
+
+Former Academic Staff
+
+Insights
+
+Toggle
+
+IWM Podcasts
+
+Made in IWM
+
+Chronicle from Belarus
+
+Focus
+
+Europe's Futures
+
+Programs
+
+Toggle
+
+Foci of the IWM
+
+Honoring the Legacy of
+
+For Journalists and Translators
+
+Fellows
+
+Toggle
+
+Become a Fellow
+
+Current
+
+Upcoming
+
+Alumni
+
+Events
+
+Toggle
+
+Upcoming events
+
+Past events
+
+Publications
+
+Toggle
+
+IWM Books
+
+Books by Fellows
+
+Celan Translations
+
+IWMpost
+
+JVF Conference Proceedings
+
+Transit (1990 – 2017)
+
+Open Calls
+
+DONATE
+
+Paul Celan Fellowship for Translators
 
 FaultierJA
 ,
-04.09.2026
+26.11.2026
 
 CONTACT
 
-In case of any questions, please do not hesitate to contact us at [email protected] .
+Kasper Nowak
+Fellowship Program Coordinator
+[email protected]
 
-The Institute for Human Sciences (IWM Vienna), together with the Polish Academy of Sciences and generously supported by the Polish Ministry of Science and Higher Education, has established a mentoring initiative for applicants for European Research Council (ERC) Starting and Consolidator Grants in the humanities and social sciences from Central, Eastern, and South-Eastern Europe . This mentoring initiative is addressed in particular to researchers in
+Call for Applications for the 2027–2028 Academic Year
+The Paul Celan Fellowship for Translators is part of the Paul Celan Program .
+The call for applications is open to translators working with Eastern European languages. The aim of the Fellowship is to overcome deficits and asymmetries in the exchange of ideas and the reception of scholarly literature that result from the division of Europe in the 20th century. Therefore, the program supports translations of
 
 --- relevant lines ---
- the areas of history, anthropology, political science, sociology, science and technology studies, as well as cultural and literary studies, aiming to submit in 2028 – 2029.
-Internationally established scholars, who have served as members of ERC evaluation panels, or who have held ERC grants themselves, will act as mentors during a workshop. The aim is to give a small group of mentees individualized advice regarding the development of their projects' academic content through intensive discussion with each other and with the mentors. The initiative's workshops focus on the conception and design of the academic research projects and are meant to complement the work of the National Contact Points (NCPs) for the ERC program, who are able to provide detailed information on the ERC's grant schemes and the application process.
-The next workshop will be held remotely on 4–5 December 2026 . Participation is free; the workshop language is English. If you are interested in taking part, please send an email with your application to the email address below. The application should consist of three parts:
-an abstract according to the specifications required for the cover of a B1 application (max. 2,000 characters);
-a two-page short version of the extended synopsis according to the specifications required for the section a of a B1 proposal;
-a curriculum vitae according to the recommended template of the section b of a B1 application.
-Applicants are requested to follow the specified formatting guidelines and hand in their application in one Word document .
-Please note that all participants will be required to present their project proposals to the mentors and other participants.
-As places are limited, please send your applications as soon as possible, but no later than 16 October 2026 . A further workshop is planned for next year.
+The selected candidates will be invited to spend a term of three consecutive months at the IWM in Vienna between September 2027 and June 2028 in order to pursue their projects as Paul Celan Visiting Fellows.
+Fellowships start on the first day of the first month and end on the last day of the last month of the fellowship period.
+Eligibility
+Candidates for the Paul Celan Fellowships for Translators must work on translations of canonical texts, as well as key contemporary works in the humanities, social sciences, and cultural studies. The texts must be translated from an Eastern to a Western European language, a Western to an Eastern European language, or between two Eastern European languages. A contract or a letter of intent from a publisher is required.
+We do not accept multiple fellowship applications from the same candidate within the same academic year. Candidates who were previously awarded a fellowship must wait three academic years before applying for another fellowship.
+How to Apply
+Applications must be submitted through the online application form, which is accessible by clicking on the “Apply” button below. We will not consider applications sent via email.
+A brief letter of motivation that addresses how the project would benefit from time at the IWM, its connection to the IWM’s mission and research, and concrete research/writing goals during the fellowship.
+A project proposal of max. 6,000 characters incl. spaces
+All application materials must be in English.
+Application Deadline: 20 January 2027, 23:59 CET
+Applications that meet the formal and thematic criteria of the call will be evaluated, and the finalists will be selected by a jury of experts. Applicants will be notified of the jury’s decision via email by 30 April 2027. The jury is not required to publicly justify its decisions, nor to provide applicants with individual feedback on their applications.
+Apply Here
+Fellowship Program Coordinator
+
+=== https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists ===
+Skip to main content
+
+Search
+
+Main navigation
+
+">Home
+
+About
+
+Toggle
+
+Mission and Vision
+
+Academic Staff
+
+Staff
+
+Careers
+
+Facilities
+
+Former Academic Staff
+
+Insights
+
+Toggle
+
+IWM Podcasts
+
+Made in IWM
+
+Chronicle from Belarus
+
+Focus
+
+Europe's Futures
+
+Programs
+
+Toggle
+
+Foci of the IWM
+
+Honoring the Legacy of
+
+For Journalists and Translators
+
+Fellows
+
+Toggle
+
+Become a Fellow
+
+Current
+
+Upcoming
+
+Alumni
+
+Events
+
+Toggle
+
+Upcoming events
+
+Past events
+
+Publications
+
+Toggle
+
+IWM Books
+
+Books by Fellows
+
+Celan Translations
+
+IWMpost
+
+JVF Conference Proceedings
+
+Transit (1990 – 2017)
+
+Open Calls
+
+DONATE
+
+Milena Jesenská Fellowship for Journalists
+
+FaultierJA
+,
+26.11.2026
+
+CONTACT
+
+Kasper Nowak
+Fellowship Program Coordinator
+[email protected]
+
+Call for Applications for the 2027–2028 Academic Year
+The Milena Jesenská Fellowship is part of the Milena Jesenská Program .
+The call for applications is open to professional journalists. The Fellowship offers journalists from across Europe (including Armenia, Azerbaijan, Georgia, and Turkey) time off from their professional duties to pursue in-depth research on a topic of their choice.
+Milena Jesenská Fellowships are intended as an award for excellence
+
+--- relevant lines ---
+The selected candidates will be invited to spend a term of three consecutive months at the IWM in Vienna between September 2027 and June 2028 in order to pursue their projects as Milena Jesenská Visiting Fellows.
+Fellowships start on the first day of the first month and end on the last day of the last month of the fellowship period.
+Eligibility
+Candidates for the Milena Jesenská Fellowship for Journalists must have worked in print, broadcast, or online journalism for several years and must have an outstanding professional record. Applications by entry-level journalists or students will be rejected.
+We do not accept multiple fellowship applications from the same candidate within the same academic year. Candidates who were previously awarded a fellowship must wait three academic years before applying for another fellowship.
+How to Apply
+Applications must be submitted through the online application form, which is accessible by clicking on the “Apply” button below. We will not consider applications sent via email.
+A brief letter of motivation that addresses how the project would benefit from time at the IWM, its connection to the IWM’s mission and research, and concrete research/writing goals during the fellowship.
+A project proposal of max. 7,500 characters incl. spaces, containing: a) a description of the project’s objectives
+Two letters of recommendation are required. At least one must be from an editor, fellow journalist, or publisher. If applicable, one recommendation letter can also be provided by a scholar familiar with the applicant's work. Please note that the letters of recommendation need to be submitted directly by your recommenders before the application deadline. Your recommenders will receive an automatic email with a link to a webform after you have submitted your application.
+All application materials must be in English.
+Application Deadline: 20 January 2027, 23:59 CET
+Applications that meet the formal and thematic criteria of the call will be evaluated, and the finalists will be selected by a jury of experts. Applicants will be notified of the jury’s decision via email by 30 April 2027. The jury is not required to publicly justify its decisions, nor to provide applicants with individual feedback on their applications.
+Apply Here
+Fellowship Progra…
+
+=== https://www.iwm.at/calls/lesia-ukrainka-fellowship ===
+Skip to main content
+
+Search
+
+Main navigation
+
+">Home
+
+About
+
+Toggle
+
+Mission and Vision
+
+Academic Staff
+
+Staff
+
+Careers
+
+Facilities
+
+Former Academic Staff
+
+Insights
+
+Toggle
+
+IWM Podcasts
+
+Made in IWM
+
+Chronicle from Belarus
+
+Focus
+
+Europe's Futures
+
+Programs
+
+Toggle
+
+Foci of the IWM
+
+Honoring the Legacy of
+
+For Journalists and Translators
+
+Fellows
+
+Toggle
+
+Become a Fellow
+
+Current
+
+Upcoming
+
+Alumni
+
+Events
+
+Toggle
+
+Upcoming events
+
+Past events
+
+Publications
+
+Toggle
+
+IWM Books
+
+Books by Fellows
+
+Celan Translations
+
+IWMpost
+
+JVF Conference Proceedings
+
+Transit (1990 – 2017)
+
+Open Calls
+
+DONATE
+
+Lesia Ukraїnka Fellowship
+
+FaultierJA
+,
+26.11.2026
+
+CONTACT
+
+Kasper Nowak
+Fellowship Program Coordinator
+[email protected]
+
+Call for Applications for the 2027–2028 Academic Year
+The Lesia Ukraїnka Fellowship is part of the Ukraine and the World Program .
+The call for applications is open to scholars in all academic disciplines in the humanities and social sciences. Lesia Ukraїnka Junior Visiting Fellowships are awarded every academic year to outstanding scholars in the social sciences and humanities, to support their research and development.
+Fellowships are awarded to selected candidates who
+
+--- relevant lines ---
+se scholarship addresses global issues in culture, society, or politics with reference to the Ukrainian past and present. Projects that consider feminism, literary history, anti-imperialism, and illness and disability—key facets of Lesia Ukraїnka’s life and work—are particularly welcome. Preference will be given to candidates currently based in Ukraine. For one of the fellowships in this application cycle, preference will be given to work that engages topics of transformation, historical change, recovery and reconstruction.
+The selected candidates will be invited to spend a term of four consecutive months at the IWM in Vienna between September 2027 and June 2028 in order to pursue their research projects as Lesia Ukraїnka Junior Visiting Fellows.
+Postdoctoral candidates who have defended their PhD by the date of the fellowship application deadline will receive a stipend of EUR 3,400 per month; candidates currently pursuing their doctoral degree will receive a stipend of EUR 2,750 per month. From the stipend, visiting fellows are responsible for covering all living expenses during their research term, including travel to and from Vienna, accommodation costs, health insurance, utilities, local transport, telecommunications, etc., as well as research costs (i.e., for literature, conference fees).
+Fellowships start on the first day of the first month and end on the last day of the last month of the fellowship period.
+Eligibility
+Candidates for the Lesia Ukraїnka Junior Visiting Fellowship must be enrolled in a doctoral program in the humanities or social sciences, or have obtained a PhD in the same fields not longer than four years previously at the time of the application deadline (not before 20 January 2023).
+We do not accept multiple fellowship applications from the same candidate within the same academic year. Candidates who were previously awarded a fellowship must wait three academic years before applying for another fellowship.
+How to Apply
+Applications must be submitted through the online application form, which is accessible by clicking on the “Apply” button below. We will not consider applications sent via email.
+A brief letter of motivation that addresses how the project would benefit from time at the IWM, its connection to the IWM’s mission and researc…
+
+=== https://www.iwm.at/calls/jozef-tischner-fellowship ===
+Skip to main content
+
+Search
+
+Main navigation
+
+">Home
+
+About
+
+Toggle
+
+Mission and Vision
+
+Academic Staff
+
+Staff
+
+Careers
+
+Facilities
+
+Former Academic Staff
+
+Insights
+
+Toggle
+
+IWM Podcasts
+
+Made in IWM
+
+Chronicle from Belarus
+
+Focus
+
+Europe's Futures
+
+Programs
+
+Toggle
+
+Foci of the IWM
+
+Honoring the Legacy of
+
+For Journalists and Translators
+
+Fellows
+
+Toggle
+
+Become a Fellow
+
+Current
+
+Upcoming
+
+Alumni
+
+Events
+
+Toggle
+
+Upcoming events
+
+Past events
+
+Publications
+
+Toggle
+
+IWM Books
+
+Books by Fellows
+
+Celan Translations
+
+IWMpost
+
+JVF Conference Proceedings
+
+Transit (1990 – 2017)
+
+Open Calls
+
+DONATE
+
+Józef Tischner Fellowship
+
+FaultierJA
+,
+26.11.2026
+
+CONTACT
+
+Kasper Nowak
+Fellowship Program Coordinator
+[email protected]
+
+Call for Applications for the 2027–2028 Academic Year
+The Józef Tischner Fellowship is part of the Józef Tischner Program .
+The call for applications is open to scholars in all academic disciplines in the humanities and social sciences; a thematic relation of the proposed project to one of the Institute's research fields is strongly encouraged.
+Conditions
+The selected candidates will be invited to spend a term of four consecutive months at the IWM in Vienna between Septe
+
+--- relevant lines ---
+mber 2027 and June 2028 in order to pursue their research projects as Józef Tischner Junior Visiting Fellows.
+Postdoctoral candidates who have defended their PhD by the date of the fellowship application deadline will receive a stipend of EUR 3,400 per month; candidates currently pursuing their doctoral degree will receive a stipend of EUR 2,750 per month. From the stipend, visiting fellows are responsible for covering all living expenses during their research term, including travel to and from Vienna, accommodation costs, health insurance, utilities, local transport, telecommunications, etc., as well as research costs (i.e., for literature, conference fees).
+Fellowships start on the first day of the first month and end on the last day of the last month of the fellowship period.
+Eligibility
+Candidates for the Józef Tischner Junior Visiting Fellowships must be Polish citizens or permanently reside in Poland.
+Candidates for the Józef Tischner Junior Visiting Fellowship must be enrolled in a doctoral program in the humanities or social sciences, or have obtained a PhD in the same fields not longer than four years previously at the time of the application deadline (not before 10 February 2023).
+We do not accept multiple fellowship applications from the same candidate within the same academic year. Candidates who were previously awarded a fellowship must wait three academic years before applying for another fellowship.
+How to Apply
+Applications must be submitted through the online application form, which is accessible by clicking on the “Apply” button below. We will not consider applications sent via email.
+A brief letter of motivation that addresses how the project would benefit from time at the IWM, its connection to the IWM’s mission and research, and concrete research/writing goals during the fellowship.
+A project proposal of max. 7,500 characters incl. spaces, containing: a) a description of the project’s objectives
+Two letters of recommendation from scholars familiar with the applicant’s academic work. Please note that the letters of recommendation need to be submitted directly by your recommenders before the application deadline. Your recommenders will receive an automatic email with a link to a webform after you have submitted your application.
+All applicat…

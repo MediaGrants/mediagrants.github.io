@@ -1,6 +1,6 @@
 SOURCE: Splice Media
 URL: https://www.splicemedia.com/
-FETCHED: 2026-10-19T09:11:33.994Z
+FETCHED: 2026-12-01T21:47:13.773Z
 TITLE: Splice: media viability consulting, coaching, community
 
 === MAIN PAGE ===
@@ -8,7 +8,7 @@ TITLE: Splice: media viability consulting, coaching, community
 
 Skip to Content
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -31,7 +31,7 @@ Subscribe
 Open Menu
 Close Menu
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -54,7 +54,7 @@ Subscribe
 Open Menu
 Close Menu
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -79,13 +79,6 @@ Let’s build you a viable media business.
 We’ll help you build a media business that serves a user need, creates value, and ultimately makes money.
 So what can you do with Splice? Take your pick below.
 
-Splice Beta 2026: Fork It
-Splice Beta 2026: Fork It is a community takeover, and it's happening this November in Chiang Mai.
-Sign up for updates here.
-Why does this community make me so happy?”
-— Catur Ratna Wulandari,
-digitalMamaiID
-
 Hire us as your consultants.
 
 We’ll show you how to build a newsroom, a business or product strategy, an AI chatbot, a team, a workflow, or an audience.
@@ -94,7 +87,8 @@ Browse our services.
 
 Get coaching and mentorship
 
-Journalism
+Journalism is hard. We can help.
+We’re trained coaches and mentors with decades of experience. We can help you see things more clearly towards a path of change, or help you build a product, career, business, or strategy that works fo
 
 --- relevant lines ---
 Thinking of funding or investing in a new market?
@@ -104,6 +98,7 @@ Philippine journalist Beatrice Go launched Atleta Filipina in January 2024 — a
 Splice Beta 2023
 Mongolia: Codifying and funding the media ecosystem
 We do this by working with the global media ecosystem to discover, document, teach, accelerate, advise, transform, fund, and celebrate journalism creators and organisations.
+Beta 2026: Fork It
 Beta 2025
 Beta Fund
 
@@ -112,7 +107,7 @@ Beta Fund
 
 Skip to Content
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -135,7 +130,7 @@ Subscribe
 Open Menu
 Close Menu
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -158,7 +153,7 @@ Subscribe
 Open Menu
 Close Menu
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -182,7 +177,7 @@ Mongolia: Codifying and funding the media ecosystem
 
 7 Jan
 
-Written By Alan Soon and Rishad Patel
+Written by Alan Soon and Rishad Patel
 
 A Splice Media report for Nest Center for Journalism, Innovation and Development and People in Need .
 
@@ -191,7 +186,7 @@ Introduction
 — Borgilmaa Zagdsuren,
 Confederation of Mongolian Journalists
 Mongolia’s media industry is a story of too many undifferentiated players chasing a market that’s too small to support mass advertising. On the surface of it, a market with about 500 media companies would be heralded as a success in diversity and access to information.
-However, in the case of Mongolia, media ownership is concentrated in the hands of politicians and business interests. Media, politics, business — these overlap in Mongolia. As a result, many media companies are run as market
+However, in the case of Mongolia, media ownership is concentrated in the hands of politicians and business interests. Media, politics, business — these overlap in Mongolia. As a result, many media companies are r
 
 --- relevant lines ---
 We believe there’s an opportunity to catalyze this change towards a generation of digital-first media organizations through funding, coaching and certification — a two-step process that, if delivered well, could improve the function of the media ecosystem, as well as add credibility and value to its practitioners.
@@ -209,7 +204,7 @@ The sad state of funding also reflects the weak development of talent. Newsrooms
 
 Skip to Content
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -232,7 +227,7 @@ Subscribe
 Open Menu
 Close Menu
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -255,7 +250,7 @@ Subscribe
 Open Menu
 Close Menu
 
-Splice Beta 2025
+Splice Beta: Fork It
 
 Coaching
 
@@ -300,7 +295,7 @@ Singapore
 PumaPodcast
 Philippines
 
-“We're creating a popular writing online course, with instructional learning v
+“We're creating a popular writing online course, with instructiona
 
 --- relevant lines ---
 Here's how we want to help with the Splice Beta Fund

@@ -1,6 +1,6 @@
 SOURCE: JSK Journalism Fellowships, Stanford
 URL: https://jsk.stanford.edu/
-FETCHED: 2026-10-19T09:11:33.088Z
+FETCHED: 2026-12-01T21:47:11.637Z
 TITLE: John S. Knight Journalism Fellowships
 
 === MAIN PAGE ===
@@ -55,7 +55,7 @@ Each year, we invite up to 20 journalists from around the world to join us for n
 --- relevant lines ---
 e you to apply.
 The JSK Fellowships offers room to dig in, examine your assumptions and pursue a question that matters to you and to journalism. What would you explore? Apply for the next cohort.
-The application is open for the next JSK cohort and we know you have a lot of questions. To help you, we have several webinars coming up where you can ask us anything. Sign up now to save your spot.
+Longtime editor and executive had lasting impact beyond the newsrooms he led, including on the John S. Knight Journalism Fellowships.
 If you're ready to take a step back from your current role and dedicate yourself to this mission, our fellowship offers the support you need to develop leadership resilience. This includes personalized mentorship, specialized programming, and a collaborative environment designed to cultivate your skills and confidence.
 We are committed to the many dimensions of diversity — professional and personal background, experience and thought — and work to ensure a welcoming and inclusive fellowship experience. We seek fellows who share our dedication to these ideals.
 What happens after the fellowship year matters just as much as the year itself. The JSK Alumni Initiatives exist to keep former fellows connected to each other, plugged into new opportunities, and part of a network that understands the work.

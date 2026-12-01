@@ -1,6 +1,6 @@
 SOURCE: Fundación Gabo
 URL: https://fundaciongabo.org/es/convocatorias
-FETCHED: 2026-10-19T09:11:32.926Z
+FETCHED: 2026-12-01T21:47:11.499Z
 TITLE: Convocatorias | Fundación Gabo
 
 === MAIN PAGE ===
@@ -115,6 +115,72 @@ Fundación Gabo
 Fundador
 ©Fundación Gabo
 2026
+
+=== https://fundaciongabo.org/es/convocatorias/2027-michael-jacobs-travel-writing-grant ===
+Ir al contenido principal
+
+Pasar al contenido principal
+
+Menu auxiliar
+
+Centro Gabo
+
+Festival Gabo
+
+Premio Gabo
+
+Red Ética
+
+Toggle navigation
+
+Menu principal
+
+Quiénes somos
+
+Nuestro propósito
+
+Líneas de acción
+
+Convocatorias y recursos
+
+Convocatorias
+
+Relatorías
+
+Blogs
+
+Publicaciones
+
+Pódcast
+
+Noticias
+
+Tienda
+
+Contacto
+
+Dona aquí
+
+2027 Michael Jacobs Travel Writing Grant
+
+Following Michael Jacobs' passing in 2014, the Gabo Foundation and the Hay Festival Cartagena de Indias established the Michael Jacobs Travel Writing Grant. This year, a new edition of the call for applications is open, funded by the Michael Jacobs Foundation for Travel Writing, a non-profit organization founded by Michael's widow and brother to honor his legacy and promote travel writing in Spain and Latin America.
+Apply here
+The grant, now in its 13th edition, aims to encourage travel chronicles and will award USD 10,000 for a book project or travel article about Latin America or Spain, to be published in Spanish or English.
+The jury will consider the narrative quality and journalistic depth of the projects when selecting the winner. For Michael Jacobs, travel journalism went beyond mere anecdotal experiences; 
+
+--- relevant lines ---
+The official announcement of the winner will be made at the Hay Festival Cartagena de Indias 2027, taking place from 28 to 31 January.
+» The Grant
+The amount of USD 10,000 as an incentive to support the research and writing of their article or book. This amount will be paid, after applicable taxes have been deducted. The grant will be distributed as follows: the first half ($5,000) upon the announcement of the winner, and the remaining half ($5,000) upon the project's completion and submission for publication.
+The winner will also be invited to serve as a judge for the next edition of the Michael Jacobs Travel Writing Grant.
+» How to Apply?
+To apply for this grant, you must complete this application form by the deadline of November 27 at 11:59 p.m. (Colombian time), in which you will also be required to provide the following information:
+b. An autobiography of no more than 400 words (in Spanish or English) describing your experience as a travel journalist and your motivation for applying for the grant. Traditional resumes or CVs will not be considered.
+c. One piece of writing published by the author in print or digital media (in English or Spanish). Applicants must have published at least one article or book at the time of application.
+d. The submitted work must focus on travel journalism in Latin America or Spain. The language of the work may be Spanish or English, and journalists or writers of any nationality may apply.
+Important: The project does not need to be fully completed, as the grant is intended to support an ongoing project. However, when presenting the project, the applicant should provide evidence of having researched or investigated the location they wish to report on.
+Project proposals submitted to the Michael Jacobs Travel Writing Grant must be original and developed entirely by the applicant, without the use of generative artificial intelligence tools. This restriction applies to all stages of the project’s creation, including the conception and development of the idea, research, outlining and the writing of the texts to be published.
+Applications that include content generated, developed, rewritten, translated and/or edited, in whole or in part, by means of generative artificial intelligence tools will not be accepted, regardless of the exten…
 
 === https://fundaciongabo.org/institucion/mision-y-valores ===
 Ir al contenido principal
@@ -315,68 +381,3 @@ Dos años después, en enero de 1950, comenzó a publicar su columna “La Jiraf
 En 1961, animado por el triunfo de la Revolución Cubana, formó parte del grupo de periodistas a favor de la revolución que integraron la oficina de Prensa Latina en Nueva York. Este periodismo militante llegaría a su clímax con Alternativa, una revista quincenal fundada en 1974 por García Márquez, Enrique Santos Calderón, Orlando Fals Borda y Antonio Caballero que invitaba a reflexionar sobre las crisis políticas de América Latina. Desde 1980 a 1984, sin embargo, escribió artículos culturales que moderaban su activismo político y que fueron publicados de forma simultánea en El País de España y El Espectador. Su faceta como reportero y cronista de largo aliento incluye libros como La aventura de Miguel Littín clandestino en Chile (1986) y Noticia de un secuestro (1996).
 Después del Premio Nobel, el escritor colombiano siguió construyendo obras de ficción. Esta segunda etapa comprende las novelas El amor en los tiempos del cólera (1985), El general en su laberinto (1989), Del amor y otros demonios (1994) y Memoria de mis putas tristes (2004). Doce cuentos peregrinos –publicado el 20 de julio de 1992– es su último libro de cuentos y Diatriba de amor contra un hombre sentado (1988) su única obra de teatro.
 En el 2002, de forma parale…
-
-=== https://fundaciongabo.org/es/politica-de-privacidad-y-tratamiento-de-informacion-personal-fundacion-gabo ===
-Ir al contenido principal
-
-Pasar al contenido principal
-
-Menu auxiliar
-
-Centro Gabo
-
-Festival Gabo
-
-Premio Gabo
-
-Red Ética
-
-Toggle navigation
-
-Menu principal
-
-Quiénes somos
-
-Nuestro propósito
-
-Líneas de acción
-
-Convocatorias y recursos
-
-Convocatorias
-
-Relatorías
-
-Blogs
-
-Publicaciones
-
-Pódcast
-
-Noticias
-
-Tienda
-
-Contacto
-
-Dona aquí
-
-Política de privacidad y tratamiento de información personal Fundación Gabo
-
-Objetivo
-En la presente Política de Privacidad y Tratamiento de Información Personal (la “Política”) se establecen los derechos y responsabilidades de los Titulares de la información, así como los deberes y compromisos de la Fundación Gabo en la utilización de dicha información.
-Asimismo, esta Política contiene los principios y parámetros generales que deben observarse en el Tratamiento de datos personales por parte de la Fundación Gabo o de cualquier funcionario y/o colaborador de ésta o de terceros que esta designe como encargado.
-Por lo anterior, los Titulares deben leer previo a entregar su información personal, detallada y cuidadosamente esta Política. Los términos y condiciones señalados en la presente aplicarán para los datos personales suministrados físicamente así como 
-
---- relevant lines ---
-a través de mecanismos no presenciales (el sitio web, sistemas de información, correos electrónicos, etc.) de la Fundación Gabo, razón por la cual se recomienda estar al tanto de los mismos antes de utilizar o consultar con la Fundación Gabo; de no estar de acuerdo con la presente Política, los Titulares deberán abstenerse de utilizar los sistemas de información de Fundación Gabo o de proporcionar sus datos a la Fundación.
-La presente Política será aplicable al tratamiento de datos de proveedores, contratistas, colaboradores, beneficiarios y/o terceros cuyos datos personales hayan sido recolectados por la Fundación Gabo a través de diferentes medios que podrán ser mecanismos presenciales o no presenciales.
-Base de Datos: Conjunto organizado de datos personales que sea objeto de Tratamiento por parte de la Fundación Gabo o de un tercero encargado por ésta.
-Encargado del Tratamiento: Persona natural o jurídica, pública o privada, que por sí misma o en asocio con otros, realice el Tratamiento de datos personales por cuenta de la Fundación Gabo.
-Información/Datos Personales/Datos : Se refiere a cualquier información procesada por la Fundación Gabo que identifica a una persona, o que puede razonablemente ser utilizada para identificar una persona, ya sea directa o indirectamente, sola o combinada con otros datos.
-Responsable del Tratamiento: Es la Fundación Gabo
-Tercero. La persona física o moral, nacional o extranjera distinta del Titular o de la Fundación.
-Titular : Persona natural cuyos datos personales sean objeto de Tratamiento. La presente Política se referirá al Titular como el Usuario cuando se trata de información personal recopilada a través de la página web de la Fundación Gabo.
-El Tratamiento de Datos Personales se regirá, además de lo establecido en este documento, por los principios generales de tratamiento de datos personales consagrados en la Ley 1581 de 2012, los cuales se describen continuación:
-Principio de finalidad: El Tratamiento de Datos Personales que realice la Fundación Gabo, o cualquiera de los terceros a los que se refiere la presente Política, deberá obedecer a una finalidad legítima de acuerdo con la regulación aplicable, y ser en todo momento informada al titular de la información.
-Principio de veracidad o calidad: Toda la información…

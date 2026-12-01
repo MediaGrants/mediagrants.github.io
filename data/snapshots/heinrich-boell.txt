@@ -1,6 +1,6 @@
 SOURCE: Heinrich Böll Stiftung
 URL: https://www.boell.de/en
-FETCHED: 2026-10-19T09:11:34.671Z
+FETCHED: 2026-12-01T21:47:12.111Z
 TITLE: Heinrich Böll Stiftung
 
 === MAIN PAGE ===
@@ -81,35 +81,33 @@ Staff and Departments
 
 Recent Articles
 
-The Values We Refuse to Abandon: What Navi Pillay’s Nobel Peace Prize Means for Our World
-
-Commentary
-
-At a time when international law is under attack, democracy is increasingly challenged and geopolitical power threatens to prevail over universal principles, the recognition of a South African human rights champion offers something profoundly important: a reason to hold on to hope.
-
-Paula Assubuji
-
-Moving Beyond the Implementation Gap at CBD COP17
+How Brazil’s 2026 Elections Shape the Future of Women and Democracy
 
 Analysis
 
-The 2026 UN Biodiversity Conference convenes in Yerevan, Armenia, in mid-October. The key question: will Parties to the Convention on Biological Diversity (CBD), meeting at their Conference of the Part
+Women play a decisive role in Brazil’s political life, yet remain underrepresented in elected office and institutional decision-making. Meanwhile, progressive and conservative forces increasingly mobilize women through distinct political agendas.
+
+COP31: The Double Failure
+
+Commentary
+
+COP31 ended earlier this week without an agreement or significant progress in tackling the climate crisis. Linda Schneider was in Antalya and argues that the petrostates are not alone in bearing responsibility for the failure.
+
+Linda Schneider
+
+CBD COP17: Key decisions adopted, stronger commitments
 
 --- relevant lines ---
-The 30th UN Climate Change Conference (COP30) took place in Belém, Brazil, from November 10 to 21, 2025. This dossier compiles analyses and background information on key debates at COP30
-Thursday, October 29, 2026
-Saturday, October 31, 2026
-Monday, November 2, 2026
-SCIENCE AT RISK-Monitoring-Bericht 2026
-Thursday, November 5, 2026
-Tuesday, November 10, 2026 – Wednesday, November 11, 2026
-Wednesday, November 11, 2026
-Event as part of the Afrikamera 2026 Film Festival
-Agribusiness Atlas 2026
-A handful of corporations dominate our food system, setting prices, profiting from crises, and driving relentless pressure on the environment, farmers, and consumers alike. The Agribusiness Atlas 2026 traces how this concentration of power took hold, and charts the political pathways toward a fairer food system built around the common good.
+COP31 in Antalya, Turkey: Our dossier on the UN Climate Change Conference in November 2026 provides facts, information, and analyses.
+CBD-COP17 Yerevan | UN Convention on Biological Diversity 2026
+Thursday, December 10, 2026
+Friday, December 11, 2026
+Tuesday, January 12, 2027
+Tuesday, January 26, 2027
+Summary: European by Default 2026
 Agriculture Atlas 2019
 
-=== https://www.boell.de/en/2026/06/30/the-orange-grove-that-stopped-blooming ===
+=== https://www.boell.de/en/2026/10/29/european-by-default-2026 ===
 Skip to main content
 
 EN
@@ -167,40 +165,29 @@ Flickr
 
 RSS
 
-Intro
+Summary: European by Default 2026
 
-Egypt
+Dr. Maria Skóra ,
 
-Tunisia
+Georg McCutcheon
 
-Morocco
+28 October 2026
 
-EN
-DE
+Reading time: 6 minutes
 
-Hannah El-Hitami
-
-Reading time: 7 minutes
-
-Tunisia
-
-The Orange Grove That Stopped Blooming
-
-Tunisia is one of the most water-scarce countries in the world. Activists are fighting against political silence and calling for greater ecological awareness.
-
-Hannah El-Hitami
+Overview
+The majority of respondents want a Europe that is more independent of the US and forges new international partnerships. There is also broad support for a stronger European economy, even if this comes at a higher cost. These are among the findings of this year’s edition of our study on Germany’s role in the EU.
 
 Share
 
 PDF
 
-When Rawè Kefi was born, her parents named her after a very special phenomenon. In Tunisia, Rawè is the name given to the first rain after a long drought. Rawè Kefi's father runs an orange farm in Menzel Bouzelfa in north-eastern Tunisia. Rawè Kefi remembers how when she was little, he and the other farmers would call each other as soon as the long-awaited rain arrived in December. "May the first rain bless you," they said, giving each other sweets and celebrating together.
-
-"I remember those days in winter wh
+The European Union (EU) faces a number of pressing challenges. It must enhance the competitiveness of its existing industries and invest in the technologies of the future, strengthen its defence capabilities, agree on its long-term budget, forge new partnerships and step up efforts to combat climate change. Germany has a pivotal role to play in addressing these challenges. The Federal 
 
 --- relevant lines ---
-The already scarce water resources are increasingly threatened by the climate crisis. Since 2017, there have been more frequent droughts with serious consequences for water and food security. Since President Kais Saied took power in 2019, he has isolated the country leading it into an economic crisis that leaves little room for modernizing agriculture or adapting to climate change. "People need to hear that we are in a state of national emergency," says Rawè Kefi. She wants to raise public awareness of the water crisis among Tunisians. She believes that each and every one should feel responsible – and that every individual can make a difference.
-Listening to Rawè Kefi, it's hard not to feel hopeful. She talks fast but in a structured way, smiles a lot and gestures energetically. She has just submitted her doctoral thesis, which deals with art and culture in the context of nature and climate. She recently began teaching environmental humanities at a university in Tunis. This new interdisciplinary research field uses social science perspectives to rethink environmental issues.
-She is also a member of the Tunisian Young Climate Change Negotiators. The initiative was founded in 2021 by the Tunisian Ministry of Environment and was the first of its kind in West Asia and North Africa. In order to involve young people in decisions on climate change, participants learn how climate policy works and how it is negotiated at the international level. Once a year, they accompany the Tunisian delegation to international climate summits.
-Protests over water shortages have become a defining feature of the country’s summer months – in 2024 alone, 186 protests were recorded .
-30 June 2026
+Call for proactive approach; majority supports compromises and pioneer coalitions : 68 per cent of respondents believe that the German Government should play an active role within the EU. Also, 59 per cent support joint decision-making to ensure a strong Europe, even if this requires Germany to make compromises. In addition, 72 per cent favour the option of ‘pioneer coalitions’ when vetoes lead to deadlock.
+Shifting priorities for additional EU investment : less emphasis on defence, greater support for climate action and social protection: Although respondents remain sceptical about the level of Germany ’ s contribution to the EU budget, they support increased joint spending in specific policy areas, particularly internal security (41 per cent). Support for additional defence spending has fallen from 52 per cent in 2025 to 31 per cent. By contrast, support for spending on social security has risen from 23 per cent to 39 per cent, and on climate and environmental protection from 25 per cent to 37 per cent.
+Build European sovereignty through cooperation : The call for European sovereignty is a recurring theme throughout the findings, encompassing the EU’s capacity to act, industrial resilience and independence from the US. Germany ’ s European policy should seek to build a cooperative European sovereignty, not by pursuing isolationism, but by forging diversified partnerships guided by shared values and interests.
+Focus the EU budget on EU added value : Rather than focusing on Germany ’ s net contribution to the EU budget, the German Government should highlight the benefits of joint investment, explain the need to fund solutions at EU level and ensure that funds are spent efficiently, with a clear focus on EU added value.
+1 For this study, pollytix strategic research GmbH conducted an online survey of 3,023 people on behalf of the Heinrich Böll Foundation between 27 August and 4 September 2026. The results are representative of voting-eligible citizens aged 18 and over. The margin of statistical error for the overall results ranges from ±1.1 to ±1.8 percentage points.
+28 October 2026
