@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-11-30T04:15:57.338Z",
+  "generatedAt": "2026-12-01T04:15:41.363Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -1079,19 +1079,6 @@
       "status": "new"
     },
     {
-      "name": "Media Forward Fund",
-      "url": "https://www.mediaforwardfund.org",
-      "why": "A transnational fund (launched July 2024, ~EUR 9m, backed by Allianz Foundation, ERSTE Foundation, Rudolf Augstein Stiftung and others) making grants up to EUR 400,000 to media organisations in Germany/Austria/Switzerland for public-interest journalism and sustainable business models.",
-      "seenAt": [
-        "allianz-foundation",
-        "gfmd-fundings"
-      ],
-      "firstSeen": "2026-10-07",
-      "lastSeen": "2026-11-25",
-      "timesSeen": 7,
-      "status": "new"
-    },
-    {
       "name": "Springer Nature (Nature Middle East)",
       "url": "https://www.springernature.com/",
       "why": "Co-funds/partners with MIT's Knight Science Journalism Program on the Fellowship for Advancing Science Journalism in Africa and the Middle East, created in memory of its former Nature Middle East editor Mohammed Yahia.",
@@ -2069,20 +2056,6 @@
       "status": "new"
     },
     {
-      "name": "German Marshall Fund / Balkan Trust for Democracy - Media Fund Serbia",
-      "url": "https://gmfus.org/media-fund-serbia",
-      "why": "Administers Swiss- and Norwegian-funded investigative-journalism grants for Serbian media associations and media-focused civil society organisations under the 'Support to Improved Media Environment in Serbia' project (part of the Swiss Embassy Belgrade's cooperation programme), running recurring open calls; worth tracking as its own funder since the Swiss Embassy itself does not appear to run or publish the call directly.",
-      "seenAt": [
-        "ch-embassy-serbia",
-        "uk-embassy-belgrade",
-        "au-embassy-belgrade"
-      ],
-      "firstSeen": "2026-11-08",
-      "lastSeen": "2026-11-28",
-      "timesSeen": 2,
-      "status": "new"
-    },
-    {
       "name": "Communication Foundation — Climate Communication Fund",
       "url": "https://communicationfoundation.org/climate-communication-fund",
       "why": "Runs a recurring EUR 10,000 grant explicitly open to climate-focused civil society organisations, and per at least one call text, freelance journalists/writers and media startups, for climate communications capacity-building — a plausible adjacent-track media funder not currently tracked.",
@@ -2922,10 +2895,59 @@
       "url": "https://rudolf-augstein-stiftung.de/en/journalism/",
       "why": "German foundation with a dedicated journalism-funding stream (training/fellowship support for investigative reporting), surfaced while researching Journalismfund Europe scholarships; not tracked under any existing source id.",
       "seenAt": [
-        "journalismfund-scholarships"
+        "journalismfund-scholarships",
+        "erste-stiftung"
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
+      "timesSeen": 2,
+      "status": "new"
+    },
+    {
+      "name": "Earth Journalism Network (Internews)",
+      "url": "https://earthjournalism.net/",
+      "why": "An Internews programme running recurring environmental/human-rights journalism story grants and training workshops across Africa and Asia (e.g. the 2027 Africa mining/environment/human-rights story grants found today); not yet tracked as its own funding source.",
+      "seenAt": [
+        "gfmd-fundings"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Vital Impacts",
+      "url": "https://vitalimpacts.org/",
+      "why": "Runs an annual environmental/conservation photography fellowship and grant programme for individual photographers; surfaced via the Terra Viva Grants directory, not currently a tracked source.",
+      "seenAt": [
+        "terra-viva-grants"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "International Center for Journalists (ICFJ)",
+      "url": "https://www.icfj.org/",
+      "why": "Administers and funds its own journalism fellowships and awards (e.g. the Hans Staiger Investigative Reporting Award tracked under OCCRP) and runs other grant/fellowship programmes for journalists worldwide; not currently tracked as its own source.",
+      "seenAt": [
+        "occrp"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Overseas Press Club Foundation",
+      "url": "https://www.overseaspressclubfoundation.org/",
+      "why": "Runs a Reporting Grants Program (roughly $1,000-$5,000 seed funding) for freelance journalists pursuing international reporting projects.",
+      "seenAt": [
+        "occrp"
+      ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
       "timesSeen": 1,
       "status": "new"
     }
