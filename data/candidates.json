@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-01T04:15:41.363Z",
+  "generatedAt": "2026-12-02T04:17:37.320Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -2948,6 +2948,18 @@
       ],
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-01",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Science Journalists Association of Australia (SJAA)",
+      "url": "https://sjaa.org.au/",
+      "why": "Runs an annual Australian Science Journalism Grants round (partly supported by the Judith Neilson Institute), awarding individual grants (8 grants / $15,000 in the 2026 round) to journalists for science reporting.",
+      "seenAt": [
+        "judith-neilson"
+      ],
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
       "timesSeen": 1,
       "status": "new"
     }
