@@ -1,6 +1,6 @@
 SOURCE: IJ4EU — Investigative Journalism for Europe
 URL: https://investigativejournalismforeu.net/grants/
-FETCHED: 2026-11-23T04:03:27.859Z
+FETCHED: 2026-12-03T02:53:08.805Z
 TITLE: Grants - IJ4EU
 
 === MAIN PAGE ===
@@ -11,6 +11,8 @@ About
 About IJ4EU
 
 Juries
+
+The Collaborative Desk
 
 Grants
 
@@ -30,9 +32,9 @@ Grants
 
 IJ4EU supports cross-border investigative journalism in Europe with direct funding to collaborative projects through two grant schemes.
 
-PAUSED
+OPEN
 
-The next call will open on December 1, 2026
+Deadline for applications: February 2, 2027
 
 Freelancer Support Scheme
 
@@ -46,9 +48,9 @@ IJ4EU s Freelancer Support Scheme provides teams of journalists working outside 
 
 Apply Now
 
-PAUSED
+OPEN
 
-The next call will open on December 1, 2026
+Deadline for applications: February 2, 2027
 
 Investigation Support Scheme
 
@@ -70,7 +72,7 @@ Be the first to get informed about grant deadlines
 
 Catch up on most recent supported projects
 
-Follow the latest developments in investigative jour
+Follow the latest developments i
 
 --- relevant lines ---
 IJ4EU (Investigative Journalism for Europe) is a fund for cross-border investigative journalism in the EU. We provide grants to teams of journalists or news organisations in Europe investigating topics of public interest.
@@ -85,6 +87,8 @@ About
 About IJ4EU
 
 Juries
+
+The Collaborative Desk
 
 Grants
 
@@ -106,8 +110,9 @@ Freelancer Support Scheme
 
 IJ4EU s Freelancer Support Scheme provides teams of journalists working outside of newsroom structures with grants of up to €20,000 plus an extra cushion of tailored assistance including training, mentoring and networking opportunities.
 
-paused
-The next call will open on December 1, 2026
+open
+Deadline for applications: February 2, 2027
+Apply here
 
 IJ4EU’s Freelancer Support Scheme provides grants to cross-border teams of journalists made up predominantly of freelancers and who can benefit from an extra layer of tailored support. The scheme will provide around €400,000 in grants in 2026-27, along with training, mentoring and networking opportunities. It is managed by the European Journalism Centre (EJC).
 
@@ -119,7 +124,7 @@ The second opens on December 1, 2026 .
 
 The deadline for applications will be nine weeks from the launch of each call.
 
-The scheme is designed to support journalists operating outside of newsroom structures who may be underserved by other journalism support schemes and who are willing and able to colla
+The scheme is designed to support journalists operating outside of newsroom structures who may be underserved by other journalism support schemes and 
 
 --- relevant lines ---
 Investigations developed for all formats — including print, broadcast, online media, documentary filmmaking, and multi-platform storytelling — are eligible for support.
@@ -143,6 +148,8 @@ About IJ4EU
 
 Juries
 
+The Collaborative Desk
+
 Grants
 
 Projects
@@ -163,8 +170,9 @@ Investigation Support Scheme
 
 IJ4EU’s Investigation Support Scheme provides financial support to cross-border journalistic teams working on investigations of public interest in Europe.
 
-paused
-The next call will open on December 1, 2026
+open
+Deadline for applications: February 2, 2027
+Apply here
 
 IJ4EU’s Investigation Support Scheme provides grants of between €5,000 and €50,000 to support cross-border investigative projects in Europe. The scheme will provide €1.2 million in grants in the 2026-27 funding cycle. It is managed by the International Press Institute (IPI).
 
@@ -182,9 +190,10 @@ Applications must be submitted via our secure Good Grants platform . Applicants 
 
 General eligibility
 
-To be eligible under the Investigation Support Scheme, applic
+To be eligible under the Inv
 
 --- relevant lines ---
+estigation Support Scheme, applications must be sent by teams of journalists and/or news organisations that meet the following criteria.
 Teams must have members based in at least two European countries that have signed up to the full cross-sectoral strand of the European Union’s Creative Europe Programme , which provides core funding for IJ4EU.
 Eligible countries include all 27 EU member states and the following non-EU countries: Albania, Bosnia and Herzegovina, Georgia , Iceland, Liechtenstein, Montenegro, North Macedonia, Norway, Serbia and Ukraine .
 Eligibility is based on residency (where you live and work) and not nationality (citizenship).
@@ -198,4 +207,4 @@ Funding details
 The IJ4EU grant may cover any percentage of a project’s costs , up to 100 percent of the total. Co-funding is encouraged but not mandatory. Teams must declare any existing sources of funding on their application.
 Applicants to the Investigation Support Scheme can request grants of between €5,000 and €50,000 .
 To ensure that IJ4EU can fund as many high-quality projects as possible — and recognising that cross-border projects don’t necessarily have to involve many countries to have an impact — we encourage applicants to think in terms of the following informal tier system, which is aimed at encouraging a diversity of budget sizes:
-The IJ4EU grant may be used to cover nearly any costs necessary for the production of journalistic content. This includes, but is not limited to, salary and human resource costs for both employed journalists and freelance journalists, research- and production-related costs, travel costs and translation cost…
+The IJ4EU grant may be used to cover nearly any costs necessary for the production of journalistic content. This includes, but is not limited to, salary and human resource…

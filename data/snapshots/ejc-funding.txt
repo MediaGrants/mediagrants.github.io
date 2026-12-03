@@ -1,6 +1,6 @@
 SOURCE: European Journalism Centre — Funding
 URL: https://ejc.net/funding
-FETCHED: 2026-11-23T04:03:27.483Z
+FETCHED: 2026-12-03T02:53:08.216Z
 TITLE: Funding | EJC.net
 
 === MAIN PAGE ===

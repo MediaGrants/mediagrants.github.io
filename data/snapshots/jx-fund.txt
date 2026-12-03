@@ -1,6 +1,6 @@
 SOURCE: JX Fund — European Fund for Journalism in Exile
 URL: https://jx-fund.org/
-FETCHED: 2026-10-12T03:49:13.518Z
+FETCHED: 2026-12-03T02:53:14.295Z
 TITLE: JX Fund – European Fund for Journalism in Exile
 
 === MAIN PAGE ===
@@ -72,13 +72,11 @@ News and press releases
 
 CURRENT DEVELOPMENTS AND UPDATES
 
-Register Now: Webinar Series on Digital Resilience
-
-Deadline 08/10/2026
-Together with ASL19 and as part of the Digital Future Dialogue (DFD), JX Fund is launching a series of online webinars focused on the technical challenges faced by independent exiled media organization
+Report: Independent Exiled Media Continue Reaching Audiences at Home
+Authoritarian regimes block, persecute, and pursue independent journalists across borders. How do exiled media still reach audiences at home? Based on monitoring 246 outlets in eight countries and a surve
 
 --- relevant lines ---
-September 16, 2026
+November 12, 2026
 JX Fund
 September 16, 2026
 JX Fund

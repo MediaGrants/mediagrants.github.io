@@ -1,9 +1,18 @@
 SOURCE: GFMD — Fellowships archive
 URL: https://gfmd.info/type_fund/fellowship/feed/
-FETCHED: 2026-11-23T04:03:28.779Z
+FETCHED: 2026-12-03T02:53:09.487Z
 TITLE: (feed)
 
 === FEED ITEMS ===
+Call for Applications – The Rest Resilience Fellowship 2027
+Thu, 26 Nov 2026 16:01:32 +0000
+The taz Panter Foundation—the nonprofit foundation linked to the German newspaper taz—invites two journalists from countries with restricted press and information freedom to spend six months in Berlin for rest, recovery, and professional development. The programme, held annually since 2015, provides a temporary safe space for journalists who have experienced threats, censorship, harassment, or other [ ]
+
+The post Call for Applications – The Rest Resilience Fellowship 2027 appeared first on GFMD .
+
+]]>
+https://gfmd.info/fundings/call-for-applications-the-rest-resilience-fellowship-2027/
+
 RSF Berlin Fellowship Program
 Fri, 20 Nov 2026 12:29:52 +0000
 Eligibility: Journalists operating in dangerous areas Target region: Global Application language: English Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for their annual fellowship program. The RSF Fellowship Program is designed to provide a safe space for journalists: Fellows will be able to take time [ ]
@@ -103,14 +112,43 @@ The post AI Accountability Fellowships appeared first on GFMD .
 ]]>
 https://gfmd.info/fundings/ai-accountability-fellowships/
 
-USC Annenberg Center for Health Journalism Data Fellowship
-Fri, 12 Jun 2026 11:28:54 +0000
-Eligibility: USA journalists Target Region: United States Application Language: English The USC Annenberg Centre for Health Journalism runs a five-month Data Fellowship that trains U.S. journalists to acquire, clean and analyse data, then mentors them as they produce a major investigative or explanatory health reporting project (National and California tracks). Eligibility The Data Fellowship is [ ]
+=== https://gfmd.info/fundings/call-for-applications-the-rest-resilience-fellowship-2027/ ===
+Support journalism GFMD IMPACT
+Policy and Advocacy
+Briefings
+Tech and Journalism Mechanism
+Journalism Cloud Alliance
 
-The post USC Annenberg Center for Health Journalism Data Fellowship appeared first on GFMD .
+Find Funding Funding Opportunities
+Fundraising Guide
+Funder Profiles
 
-]]>
-https://gfmd.info/fundings/usc-annenberg-center-for-health-journalism-data-fellowship/
+GFMD community Our Members
+Engagement Opportunities
+Career Opportunities
+Events
+
+News
+About How to Join GFMD
+Who is Who
+Partner with us
+
+Subscribe
+
+« Back to all Fundings Call for Applications – The Rest Resilience Fellowship 2027
+Organisation: German taz Panter Foundation
+
+Status: Open
+Type: Fellowship
+
+Theme: Emergency support
+
+Funding Size: Fully funded
+Deadline: 06/12/2026
+
+The taz Panter Foundation—the nonprofit foundation linked to the German newspaper taz—invites two journalists from countries with restricted press and information freedom to spend six months in Berlin for rest, recovery, and professional development. The programme, held annually since 2015, provides a temporary safe space for journalists who have experienced threats, censorship, harassment, or other serious professional risks, giving them time to step away from immediate pressures, reflect on their work, and strengthen their resilience for continued reporting.
+Eligibility
+Journalists facing threats, persecution, censorship,
 
 === https://gfmd.info/fundings/rsf-berlin-fellowship-program/ ===
 Support journalism GFMD IMPACT
@@ -179,7 +217,7 @@ Subscribe
 « Back to all Fundings The Gordon N. Fisher / Journalists for Human Rights Fellowship
 Organisation: Journalists for Human Rights
 
-Status: Open
+Status: Closed
 Type: Fellowship
 
 Theme: Media support
@@ -194,7 +232,7 @@ The Gordon N. Fisher / JHR Journalism Fellowship runs in tandem with the William
 Eligibility
 The fellowship is offered to one journalist from Sub-Saharan Africa or the Middle East.
 Fellows must be proficient in spoken and written English, the language of instruction at the University of Toronto.
-The program carries n
+The program carries
 
 === https://gfmd.info/fundings/international-nieman-fellowship/ ===
 Support journalism GFMD IMPACT
@@ -222,7 +260,7 @@ Subscribe
 « Back to all Fundings International Nieman Fellowship
 Organisation: Nieman Foundation
 
-Status: Open
+Status: Closed
 Type: Fellowship
 
 Theme: Media support
@@ -237,7 +275,7 @@ The Nieman Fellowship gives working journalists a year at Harvard to pursue a se
 Eligibility
 All Nieman Fellowship applicants must be working journalists with at least five years of full-time media experience.
 The International Nieman Fellowship is for non-U.S. citizens, including those working in the U.S.
-If you’re a national of a country where the U.S. has suspended issuance of nonimmigrant vi
+If you’re a national of a country where the U.S. has suspended issuance of nonimmigrant 
 
 === https://gfmd.info/fundings/knight-wallace-fellowship-international-applicants/ ===
 Support journalism GFMD IMPACT
@@ -265,7 +303,7 @@ Subscribe
 « Back to all Fundings Knight-Wallace Fellowship (International Applicants)
 Organisation: Wallace House Center for Journalists
 
-Status: Open
+Status: Closed
 Type: Fellowship
 
 Theme: Media support
@@ -278,7 +316,7 @@ Application Language: Not Specified
 The Knight-Wallace Journalism Fellowships offer an academic year of study, collaborative learning and access to the resources of the University of Michigan for selected journalists to pursue ambitious journalism projects.
 Eligibility
 Qualified applicants must have a minimum of five years of experience and be currently working in some aspect of journalism for a news organization or as an independent journalist.
-The programme is looking for a diverse range of journalists, including reporters, editors, d
+The programme is looking for a diverse range of journalists, including reporters, editors,
 
 === https://gfmd.info/fundings/the-equality-fund-global-journalism-fellowship-2026/ ===
 Support journalism GFMD IMPACT
@@ -555,45 +593,3 @@ Eligibility: reporters from all beats, desks, and formats who want to broaden, d
 Target Region: Global
 Application Language: English
 The AI Accountability Fellowships support journalists and newsrooms producing in-depth, accountability-focused reporting on governments and corporations use of predictive, generative, and surveillance AI technologies in areas such as policing, medicine, social welfare, criminal justice, and hiring. The 10-month Fellowship includes funding, mentorship, and training to develop and execute both the reporting project and an accompanying engag
-
-=== https://gfmd.info/fundings/usc-annenberg-center-for-health-journalism-data-fellowship/ ===
-Support journalism GFMD IMPACT
-Policy and Advocacy
-Briefings
-Tech and Journalism Mechanism
-Journalism Cloud Alliance
-
-Find Funding Funding Opportunities
-Fundraising Guide
-Funder Profiles
-
-GFMD community Our Members
-Engagement Opportunities
-Career Opportunities
-Events
-
-News
-About How to Join GFMD
-Who is Who
-Partner with us
-
-Subscribe
-
-« Back to all Fundings USC Annenberg Center for Health Journalism Data Fellowship
-Organisation: USC Annenberg School for Communication and Journalism
-
-Status: Closed
-Type: Fellowship
-
-Theme: Health and covid-reporting
-
-Funding Size: $2,000-$4,000
-Deadline: 22/07/2026
-
-Eligibility: USA journalists
-Target Region: United States
-Application Language: English
-The USC Annenberg Centre for Health Journalism runs a five-month Data Fellowship that trains U.S. journalists to acquire, clean and analyse data, then mentors them as they produce a major investigative or explanatory health reporting project (National and California tracks).
-Eligibility
-The Data Fellowship is designed for U.S. journalists seeking to hone their data-analysis skills, who will produce a major investigative or explanatory health reporting project or a series of data-driven health stories.
-

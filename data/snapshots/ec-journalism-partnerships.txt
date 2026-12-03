@@ -1,6 +1,6 @@
 SOURCE: European Commission — Journalism Partnerships (CREA)
 URL: https://digital-strategy.ec.europa.eu/en/policies/funding-news-media-sector
-FETCHED: 2026-11-08T10:39:25.973Z
+FETCHED: 2026-12-03T02:53:11.778Z
 TITLE: EU funding opportunities for the news media sector | Shaping Europe’s digital future
 
 === MAIN PAGE ===
@@ -173,15 +173,15 @@ AI Office
 Възможности за финансиране от ЕС за сектора на новинарските медии
 
 Close Information notification
-This is a machine translation provided by the European
-Commission's eTranslation service to help you understand this page.
-Please
-read the conditions of use . To read the original version,
-access the source page .
+Това е машинен превод, предоставен от услугата
+eTranslation на Европейската комисия, за да ви помогне да разберете тази страница.
+Моля,
+прочетете условията за използване . За да прочетете оригиналната версия,
+вижте страницата на изходния език .
 
 Европейската комисия има за цел да подкрепя проекти, които насърчават свободна, разнообразна и плуралистична медийна среда и/или са насочени към структурните предизвикателства пред медийния сектор.
 
-На тази страница са представени бе
+На 
 
 --- relevant lines ---
 Свободата и плурализмът на медиите са основни принципи, залегнали в Хартата на основните права на Европейския съюз. Инструментите за финансиране включват пилотни проекти и подготвителни действия, а от 2021 г. насам — чрез програмата „Творческа Европа“.
@@ -271,13 +271,13 @@ Oportunidades de financiación de la UE para el sector de los medios informativo
 Oportunidades de financiación de la UE para el sector de los medios informativos
 
 Close Information notification
-This is a machine translation provided by the European
-Commission's eTranslation service to help you understand this page.
-Please
-read the conditions of use . To read the original version,
-access the source page .
+Esto es una traducción automática facilitada por el servicio eTranslation
+de la Comisión Europea para ayudarle a comprender esta página.
+Por favor,
+lea las condiciones de uso . Para leer la versión original,
+acceda a la página fuente .
 
-La Comisión Europea tiene por objeto apoyar proyectos que promuevan un entorno mediático libre, diverso y plural o aborden los retos estructurales de l
+La Comisión Europea tiene por objeto apoyar proyectos que promuevan un entorno mediático libre, diverso y plural o aborden los re
 
 --- relevant lines ---
 La libertad y el pluralismo de los medios de comunicación son principios esenciales consagrados en la Carta de los Derechos Fundamentales de la Unión Europea. Los instrumentos de financiación incluyen proyectos piloto y acciones preparatorias, y desde 2021 a través del programa Europa Creativa.
@@ -369,18 +369,18 @@ Možnosti financování odvětví zpravodajských médií ze strany EU
 Možnosti financování odvětví zpravodajských médií ze strany EU
 
 Close Information notification
-This is a machine translation provided by the European
-Commission's eTranslation service to help you understand this page.
-Please
-read the conditions of use . To read the original version,
-access the source page .
+Toto je strojový překlad vygenerovaný službou eTranslation provozovanou Evropskou komisí.
+Jeho účelem je pomoci vám porozumět obsahu této stránky.
+Přečtěte si
+prosím podmínky . Text v původním jazyce
+je k dispozici na stránce se zdrojovým textem .
 
 Cílem Evropské komise je podporovat projekty, které prosazují svobodné, rozmanité a pluralitní mediální prostředí a/nebo řeší strukturální výzvy mediálních odvětví.
 
-Na této stránce jsou uvedeny granty EU pro odvětví zpravodajských médií v
+Na této stránce jsou uvedeny granty EU 
 
 --- relevant lines ---
-e třech hlavních kategoriích: „svoboda a pluralita sdělovacích prostředků“, „spolupráce a inovace“ a „zapojení občanů a veřejná sféra“. V příslušných případech Komise do podepsaných grantů zahrne doložku o nezávislosti, aby příjemci působili s plnou redakční nezávislostí.
+pro odvětví zpravodajských médií ve třech hlavních kategoriích: „svoboda a pluralita sdělovacích prostředků“, „spolupráce a inovace“ a „zapojení občanů a veřejná sféra“. V příslušných případech Komise do podepsaných grantů zahrne doložku o nezávislosti, aby příjemci působili s plnou redakční nezávislostí.
 Informace o podpoře, kterou Evropská komise poskytuje odvětví zpravodajských médií nad rámec grantů, naleznete na stránce „Nová iniciativa“.
 Svoboda a pluralita sdělovacích prostředků jsou základními zásadami zakotvenými v Listině základních práv Evropské unie. Finanční nástroje zahrnují pilotní projekty a přípravné akce a od roku 2021 prostřednictvím programu Kreativní Evropa.
 Výzva k předkládání návrhů: Partnerství v oblasti žurnalistiky – pluralita (2027)
@@ -404,7 +404,7 @@ V návaznosti na výzvu k předkládání návrhů v roce 2022 jedno celoevropsk
 Doba trvání : od 1. října 2023 do 30. září 2026
 Partnerství v oblasti žurnalistiky – spolupráce (2024)
 Partnerství v oblasti žurnalistiky – spolupráce (2025)
-Evropský televizní a video zpravodajský portál zaměřený na občany (…
+Evropský televizní a video zpravo…
 
 === https://digital-strategy.ec.europa.eu/da/policies/funding-news-media-sector ===
 Skip to main content
@@ -461,15 +461,15 @@ EU-finansieringsmuligheder for nyhedsmediesektoren
 EU-finansieringsmuligheder for nyhedsmediesektoren
 
 Close Information notification
-This is a machine translation provided by the European
-Commission's eTranslation service to help you understand this page.
-Please
-read the conditions of use . To read the original version,
-access the source page .
+Dette er en maskinoversættelse, der stilles til rådighed af Europa-
+Kommissionens eTranslationstjeneste for at hjælpe dig med at forstå denne side.
+Du bedes
+læse brugsbetingelserne . Du kan læse originalversionen
+på startsiden .
 
 Europa-Kommissionen sigter mod at støtte projekter, der fremmer et frit, mangfoldigt og pluralistisk mediemiljø og/eller tackler strukturelle udfordringer i mediesektorerne.
 
-Denne side præsenterer EU-tilskud til nyhedsmediesektoren under tre hovedkategorier: "medief
+Denne side præsenterer EU-tilskud til nyhedsmediesektoren under tre hovedkate
 
 --- relevant lines ---
 Mediefrihed og -pluralisme er væsentlige principper, der er nedfældet i Den Europæiske Unions charter om grundlæggende rettigheder. Finansieringsinstrumenterne omfatter pilotprojekter og forberedende foranstaltninger og siden 2021 gennem programmet Et Kreativt Europa.

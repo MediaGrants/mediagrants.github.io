@@ -1,6 +1,6 @@
 SOURCE: Media Freedom Rapid Response
 URL: https://www.mfrr.eu/
-FETCHED: 2026-11-08T10:39:27.688Z
+FETCHED: 2026-12-03T02:53:14.172Z
 TITLE: Media Freedom Rapid Response
 
 === MAIN PAGE ===
@@ -23,28 +23,27 @@ About
 MFRR Summit
 
 MFRR - Media Freedom Rapid Response
-Serbia’s elections could mark a turning point for media freedom and pluralism
+Ukraine: MFRR condemns killing of TV producer Khrystyna Lysenko in Russian strike in Odessa
 
 Recent updates
 
-06 November 2026
-Advocacy missions
+30 November 2026
 Statements
 
-Hungary: Media freedom mission welcomes initial reforms, calls for consultations and safeguards for second phase
-Media freedom in Hungary has seen significant and rapid changes in the first six months of the new government, marking a historic break with one of the worst crackdowns on…
+Austria: MFRR partners urge stronger anti-SLAPP law before adoption
+Dear Members of the Austrian Government, Dear Members of the Austrian Parliament, The undersigned media freedom and journalists organisations are writing to you regarding the draft anti-SLAPP bill put forward…
 
-05 November 2026
-Article
+23 November 2026
+Articles
 
-Montenegro: the unusual protest of a photojournalist under threat
-Dismayed by a court decision to reduce a sentence — already considered lenient — handed down to someone who had threatened his life, Boris Pejović, a photojournalist for the Podgorica-based…
+SLAPPs in Bosnia and Herzegovina: a coalition is needed
+SLAPPs target journalists and civil society activists, while the legal framework offers no protection. A coalition to counter these lawsuits could produce the momentum needed for the adoption of the…
 
-05 November 2026
-Article
+19 November 2026
+Statements
 
-Serbia, journalists under pressure
-Ljubomir Stefanović, a journalist and founder of the portal Slavija Info, has left Serbia and requested asylum in Montenegro. He claims to be the target of systematic pe
+Ukraine: MFRR condemns killing of TV producer Khrystyna Lysenko in Russian strike in Odessa
+The undersigned partners of the Media Freedom Rapid Response (MFRR) jointly condemn the tragic killing of Ukrainian telev
 
 --- relevant lines ---
 Led by European Centre for Press and Media Freedom and implemented with ARTICLE 19 Europe , European Federation of Journalists , International Press Institute , Free Press Unlimited and Osservatorio Balcani e Caucaso Transeuropa , the consortium monitors violations, supports journalists at risk and drives coordinated advocacy.
