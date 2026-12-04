@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json \u2014 an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-03T04:19:15.262Z",
+  "generatedAt": "2026-12-04T04:17:53.681Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -2701,11 +2701,12 @@
         "irf-ukraine",
         "luminate",
         "osf",
-        "irex"
+        "irex",
+        "sida"
       ],
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-12-03",
-      "timesSeen": 15,
+      "lastSeen": "2026-12-04",
+      "timesSeen": 16,
       "status": "new",
       "evidence": "ifpim.org and gfmd.info funding archive; IFJ (ifj.org) press release, 1 Aug 2026, on the IFPIM-funded $1m Palestine media fund it distributes through the Palestinian Journalists Syndicate. Also surfaced today (2026-11-04) via WebSearch while researching Norad's current calls. Read September 2026.  Surfaced again 2026-11-21 while researching osf's Independent Journalism and Innovation Grant; duplicate candidate entries merged today."
     },
@@ -2894,18 +2895,6 @@
       "status": "new"
     },
     {
-      "name": "Earth Journalism Network (Internews)",
-      "url": "https://earthjournalism.net/",
-      "why": "An Internews programme running recurring environmental/human-rights journalism story grants and training workshops across Africa and Asia (e.g. the 2027 Africa mining/environment/human-rights story grants found today); not yet tracked as its own funding source.",
-      "seenAt": [
-        "gfmd-fundings"
-      ],
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
-      "timesSeen": 1,
-      "status": "new"
-    },
-    {
       "name": "Vital Impacts",
       "url": "https://vitalimpacts.org/",
       "why": "Runs an annual environmental/conservation photography fellowship and grant programme for individual photographers; surfaced via the Terra Viva Grants directory, not currently a tracked source.",
@@ -2962,6 +2951,18 @@
       ],
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Arena for Journalism in Europe",
+      "url": "https://journalismarena.eu/",
+      "why": "Runs the annual Dataharvest European Investigative Journalism Conference and its own European Collaborative Journalism Programme, and co-administers BIRN's Dataharvest 2026 travel/participation grants alongside ERSTE Foundation, Zeit Stiftung and Fritt Ord.",
+      "seenAt": [
+        "birn"
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
       "timesSeen": 1,
       "status": "new"
     }
