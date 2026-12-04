@@ -1,6 +1,6 @@
 SOURCE: Hubert H. Humphrey Fellowship Program
 URL: https://www.humphreyfellowship.org/
-FETCHED: 2026-11-05T11:20:37.822Z
+FETCHED: 2026-12-04T04:41:21.486Z
 TITLE: Home - The Hubert H. Humphrey Fellowship Program
 
 === MAIN PAGE ===
@@ -18,6 +18,8 @@ Fields of Study
 
 Our Network
 
+Professional Affiliation Hosts
+
 Host Universities
 
 Other Partners
@@ -25,8 +27,6 @@ Other Partners
 Distinguished Humphrey Fellowship Program
 
 Associate Campus Partners
-
-Professional Affiliation Hosts
 
 How To Apply
 
@@ -110,6 +110,8 @@ Fields of Study
 
 Our Network
 
+Professional Affiliation Hosts
+
 Host Universities
 
 Other Partners
@@ -117,8 +119,6 @@ Other Partners
 Distinguished Humphrey Fellowship Program
 
 Associate Campus Partners
-
-Professional Affiliation Hosts
 
 How To Apply
 
@@ -181,6 +181,8 @@ Fields of Study
 
 Our Network
 
+Professional Affiliation Hosts
+
 Host Universities
 
 Other Partners
@@ -188,8 +190,6 @@ Other Partners
 Distinguished Humphrey Fellowship Program
 
 Associate Campus Partners
-
-Professional Affiliation Hosts
 
 How To Apply
 
@@ -261,6 +261,8 @@ Fields of Study
 
 Our Network
 
+Professional Affiliation Hosts
+
 Host Universities
 
 Other Partners
@@ -268,8 +270,6 @@ Other Partners
 Distinguished Humphrey Fellowship Program
 
 Associate Campus Partners
-
-Professional Affiliation Hosts
 
 How To Apply
 
@@ -317,7 +317,7 @@ Impact Areas
 
 Human & Institutional Capacity
 
-Field of 
+Human & I
 
 --- relevant lines ---
 Eligibility Requirements
@@ -348,6 +348,8 @@ Fields of Study
 
 Our Network
 
+Professional Affiliation Hosts
+
 Host Universities
 
 Other Partners
@@ -355,8 +357,6 @@ Other Partners
 Distinguished Humphrey Fellowship Program
 
 Associate Campus Partners
-
-Professional Affiliation Hosts
 
 How To Apply
 
@@ -425,6 +425,8 @@ Fields of Study
 
 Our Network
 
+Professional Affiliation Hosts
+
 Host Universities
 
 Other Partners
@@ -432,8 +434,6 @@ Other Partners
 Distinguished Humphrey Fellowship Program
 
 Associate Campus Partners
-
-Professional Affiliation Hosts
 
 How To Apply
 
@@ -501,6 +501,8 @@ Fields of Study
 
 Our Network
 
+Professional Affiliation Hosts
+
 Host Universities
 
 Other Partners
@@ -508,8 +510,6 @@ Other Partners
 Distinguished Humphrey Fellowship Program
 
 Associate Campus Partners
-
-Professional Affiliation Hosts
 
 How To Apply
 

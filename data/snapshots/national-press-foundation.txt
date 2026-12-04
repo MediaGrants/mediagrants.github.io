@@ -1,6 +1,6 @@
 SOURCE: National Press Foundation
 URL: https://www.nationalpress.org/
-FETCHED: 2026-10-22T08:49:34.129Z
+FETCHED: 2026-12-04T04:41:23.889Z
 TITLE: National Press Foundation | NPF
 
 === MAIN PAGE ===
@@ -27,38 +27,40 @@ Annual Report
 
 Donate
 
-APPLY by Oct. 22: 2026 Rare Disease Reporting Fellowship and Grants
+Rare Diseases
 
-Business
+When Researchers Race To Save Their Own Lives
 
-Being Fearless : A Conversation with the Chicago Tribune s Mitch Pugh
+Rare Diseases
 
-Public Health
+Carrie Ostrea: How Little Miss Hannah s Story Helps Other Families
 
-Dr. Ezekiel Emanuel on Fixing American Healthcare: Prognosis Grim
+Rare Diseases
 
-Public Health
+Navigating the Global Gap in Sickle Cell Treatment Access
 
-Dr. Georges C. Benjamin: Health For All Is True National Security
+Rare Diseases
 
-Leveraging the Local Angle of Midterm Coverage
-Widening the Pipeline
+The FDA Rare Disease Framework: What Journalists Need to Know
 
-Local Journalists Are On the Front Lines of Midterm Analysis
+A Daughter s Diagnosis, A Mother s Determination
+Rare Diseases
 
-While national pundits prognosticate, local journalists like Briah Lumpkins of KFF Health News and former Miami Herald reporter Raisa Habersham capture what communities are really saying.
+How Nell Choi and Maggie Kang Support Rare Disease Families
 
-Building an Evidence-Based Midterm Reporting Strategy
-Widening the Pipeline
+After Nell Choi's rare disease diagnosis, her physician mother Maggie Kang used the lessons learned to coach other parents through the diagnostic odyssey. Meanwhile, Nell produced two books about navigating life with a rare disease.
 
-Audiences Need Solid Evidence to Combat Midterm Election Uncertainty
+Why Access to Rare Disease Clinical Trials Matters
+Rare Diseases
 
-SciLine editorial consultant Carmen Nobel advised Widening the Pipeline fellows on using a scientific lens to scrutin
+Lack of Data, Operational Barriers Block Access to Clinical Trials for Rare Disease Treatments
+
+Researcher Miro Pastrnak has spent years helping design and implement clinical tr
 
 --- relevant lines ---
-Rural Health Transformation Fund: RX or Placebo?
-APPLY by Oct. 22: 2026 Rare Disease Reporting Fellowship and Grants
+Jean Saslawsky, CEO of EURORDIS, launched the 2026 NPF Rare Disease Reporting Fellowship by outlining his organization's collaborative strategy for scaling rare disease advocacy.
 2027 NPF Journalism Awards Dinner – Feb. 25, 2027
+NPF Selects 82 Journalists Worldwide for 2026 Rare Disease Reporting Fellowship
 NPF Names 32 Journalists for October 2026 Local Business Journalism Fellowship
 NPF Names 26 Journalists for 2026 Diagnosing the U.S. Healthcare System Fellowship
 NPF Selects 25 Journalists for 2026 International Trade Reporting Fellowship in Singapore
@@ -80,7 +82,6 @@ FOX 9 Minneapolis, CT Mirror Win 2025 AARP Awards for Excellence in Journalism o
 Bob Costas Wins 2025 National Press Foundation Taishoff Award
 Jennifer Shutt of States Newsroom Wins 2025 Dirksen Award
 NPF Selects More Than 60 International Journalists for 2025 Rare Disease Reporting Fellowship
-NPR CEO Katherine Maher Wins NPF’s 2025 Kiplinger Award
 I received a raise since I began the fellowship. I ve also applied for – and received – a reporting grant. The Widening the Pipeline fellowship helped me advocate for myself and push myself to be a better journalist who trusts her skills and abilities.
 Widening the Pipeline, 2024
 This was an excellent fellowship, and I connected with some of the people I met the next week Thank you so much for bringing us together and creating a space where I felt comfortable raising questions and concerns with the speakers.
@@ -209,7 +210,7 @@ During the first three years of the Widening the Pipeline Fellowship, journalist
 2024 fellows were the first to attend the NPF Annual Awards Dinner, where they met journalism legend Dorothy Gilliam, the 2023 W.M. Kiplinger Distinguished Contributions to Journalism Award winner. They also heard from Editor of the Year Manny Garcia and Sol Taishoff Award for Broadcast excellence winner Robin Roberts.
 2025 fellows also attended the Annual Awards dinner and met 2024 Taishoff winner Christiane Amanpour and Kiplinger winner Maria Hinojosa. During their final in-person training, they toured WUSA Channel 9 in DC, led by award-winning weeknight anchor Lesli Foster who had also briefed 2024 fellows. Their training culminated in a session with veteran journalist Richard Prince , who challenged them to leverage the lessons from historic challenges to diversity and inclusion in journalism to fuel their career goals.
 Widening the Pipeline fellows said training sessions gave them a new take on their career paths and provided them with tools to reset and plan for new opportunities. Among the first 45 fellows, 87 percent of fellows were promoted within their news organizations or attained a better position at another news outlet. Twenty percent received a journalism award for work published since joining the fellowship, and 94 percent stayed in journalism.
-October 16, 2026 Local Journa…
+November 10, 2026 Former Bide…
 
 === https://nationalpress.org/fellowships/paul-miller-washington-reporting-fellowship-journalism-training/ ===
 National Press
@@ -365,7 +366,7 @@ Awards
 Fellowships Widening the Pipeline Fellowship
 Paul Miller Washington Reporting Fellowship
 
-=== https://nationalpress.org/training/apply-2026-rare-disease-reporting-fellowship-and-grants/ ===
+=== https://nationalpress.org/topic/a-daughters-diagnosis-a-mothers-determination/ ===
 National Press
 Foundation Upcoming
 Fellowships Widening the Pipeline
@@ -389,84 +390,27 @@ Annual Report
 
 Donate
 
-APPLY by Oct. 22: 2026 Rare Disease Reporting Fellowship and Grants
-
-Online Journalism Training, Nov. 16-20: Leveraging the Promise of Biotechnology for Rare Disease Patients and Families Worldwide
-
-Updated Wed Sep 23, 2026
-
-As biotechnology continues its march toward revolutionary treatments and cures for complex medical conditions, the daily realities for people living with rare diseases and their families can dampen hope. Worldwide, the relentless cycle of caregiving, stress and hypervigilance only deepens the challenges for the 300 million people living with one of more than 7,000 confirmed rare diseases.
-While advocacy and research merge to yield solutions, the need for increased visibility about rare diseases is becoming more urgent. In many countries, healthcare infrastructure and policies must be strengthened to address persistent gaps in access and knowledge.
-To help internatio
-
---- relevant lines ---
-nal journalists amplify these issues, the National Press Foundation is providing a week of free online training for professional journalists in any medium. This fifth in a series of journalism fellowships, made possible with support from Fondation Ipsen, will consist of on-the-record briefings and question-and-answer sessions with top experts, including topics such as rare disease research on the African continent, AI-driven drug development, childhood genetic testing and screening, and the need for more inclusive clinical trials. Journalists will also hear from leaders of global patient advocacy groups and veteran journalists in the field.
-In addition, NPF will offer up to $2,000 in reporting grants to 20 journalists to cover travel expenses and time in executing a rare disease project of their choosing.
-Application Deadline: Oct. 22, 2026
-Apply Here
-All accepted fellows will receive the training. Fellows who require and qualify for a reporting grant will receive $1,000 upon completion of the training and another $1,000 upon submission of their work, which must be published no later than March 1, 2027.
-For fellows who receive a grant, their work will be published first in the journalists’ chosen outlets, then reprinted in a compilation book produced by Fondation Ipsen , a Paris-based nonprofit that focuses on rare diseases, detection, inclusion and disability. The compilation book of 2023 NPF fellows’ work is available for free download here .
-This is a competitive fellowship open to professional journalists based in any country, but attendance at all sessions is mandatory. Sessions will run from 8 a.m. to 12 p.m. ET, Nov. 16-20. Journalists may work in any medium (print, broadcast, online, social) and any language but must have fluency in English, as the training will be conducted in English.
-The application deadline is 11:59 p.m. ET Oct. 22, 2026 . Employed journalists will need a letter of support from their editor, including a commitment to allow four hours off work each day from Nov. 16-20 to accommodate the fellowship hours. This is to ensure full participation. Freelance journalists should submit a letter from an editor indicating an interest in publishing their work on this topic.
-Rare Disease Funding Called Modern-Day Civil Rights Issue
-Widening the …
-
-=== https://nationalpress.org/topic/rural-health-transformation-fund-rx-or-placebo/ ===
-National Press
-Foundation Upcoming
-Fellowships Widening the Pipeline
-Paul Miller for D.C. Press
-All Fellows
-
-Awards Editor of the Year
-Kiplinger Winner
-Taishoff Winner
-
-Resources Beats
-Skills
-Training Videos
-Newsletter
-
-About About NPF
-Staff Board
-NPF AI Principles
-Funding FAQ
-Annual Report
-
-Donate
-
-Government
-Health
-Poverty & Inequality
+Children & Families
 Public Health
+Rare Diseases
+Science
 
-Rural Health Transformation Fund: RX or Placebo?
+A Daughter s Diagnosis, A Mother s Determination
 
-Rural Healthcare Access Issues Continue Despite Federal Transformation Program
+How Nell Choi and Maggie Kang Support Rare Disease Families
 
-NORC Walsh Center for Rural Health Analysis Director Alana Knudson and Virginia's Director of Rural Health Transformation Heidi Hertz briefed NPF fellows about the obstacles and opportunities in federal rural health policy.
+After Nell Choi's rare disease diagnosis, her physician mother Maggie Kang used the lessons learned to coach other parents through the diagnostic odyssey. Meanwhile, Nell produced two books about navigating life with a rare disease.
 
-Program Date: Sept. 23, 2026
+Program Date: Nov. 18, 2026
 
 By Rachel Jones
-Updated Thu Oct 01, 2026
+Updated Wed Dec 02, 2026
 
-When the Trump administration’s One Big Beautiful Bill Act (HR-1) was signed into law on July 4, 2025, the legislation highlighted the creation of the Rural Health Transformation Program (RHTP) .
-It’s a $50 billion federal fund administered by the Centers for Medicare and Medicaid Services , intended to strengthen rural hospitals, expand access to health care, address workforce shortages and modernize rural health 
+During the recent National Family Caregivers Month, 18-year-old Nell Choi and her mother Maggie Kang balked at being described as rare disease awareness superheroes. When Nell was diagnosed with neuromyelitis optica spectrum disorder (NMOSD) at age nine, her physician mother was far from fearless and stoic.
+“Honestly, we were just a scared mom and sick kid team trying to figure it out, and we did figure some things out alo
 
 --- relevant lines ---
-systems. But as journalists participating in the NPF Diagnosing the U.S. Healthcare System Fellowship learned on Sept. 23, the central role rural America plays isn t fully appreciated by the public-nor are the barriers to quality care that millions of rural Americans face.
-50% of funding was distributed equally to states; the remaining 50% was application-based
-States had approximately seven weeks to submit applications, which is considered extremely compressed
-The program runs through 2030, with annual re-scoring determining continued funding levels
-Only 15% of the fund can be used to offset revenue losses from Medicaid cuts
-Virginia received $189.5 million in RHTP funds for year one, Hertz said. But that led to another observation: there’s a discrepancy between the RHTP funding and other parts of the HR-1 policy. The Congressional Budget Office’s latest estimate says the law will reduce federal Medicaid outlays by roughly $1.2 trillion between 2026–2035.
-The math doesn t math, right? Hertz said. The amount that Virginia is losing is in no way compared to the Rural Transformation Funds. Still, she believes there’s a story to tell about how states are seizing the opportunity to strengthen rural health infrastructure.
-“We have currently executed contracts for $122 of $189.5 million. Any director of rural health transformation across the Commonwealth will be confident, as confident as I am, that we re going to meet that obligation deadline. There s a specific story for Virginia. We have one initiative that s our largest funding that we re in the process of getting five contracts out. Once we do that, we will have obligated our funds.”
-This fellowship is sponsored by UnitedHealth Group. The National Press Foundation is solely responsible for the content.
-The Rural Health Transformation Fund
-Unpacking the Rural Health Transformation Fund Created by Congress to Soften Impact of Medicaid Cuts on Rural Hospitals , Georgetown University
-Comparing States’ Rural Health Fund Allotments to Medicaid Spending Cuts Can be Misleading , KFF
+In January 2021, Nell’s journal entries became her first published book, “My Hospital Story.” She shared her month-long experience of testing and treatment for her illness, an autoimmune central nervous system condition that causes inflammation and nerve damage primarily in the optic nerves, spinal cord, and brainstem. Nell’s book is used in pediatric residency training at Children s National Hospital to help clinicians empathize with their young patients.
 Widening the Pipeline Fellowship
 Paul Miller Washington Fellowship
 Awards Editor of the Year
@@ -475,7 +419,7 @@ Awards
 Fellowships Widening the Pipeline Fellowship
 Paul Miller Washington Reporting Fellowship
 
-=== https://nationalpress.org/newsfeed/npf-names-32-journalists-for-october-2026-local-business-journalism-fellowship-2/ ===
+=== https://nationalpress.org/topic/building-strength-in-community-online-and-beyond/ ===
 National Press
 Foundation Upcoming
 Fellowships Widening the Pipeline
@@ -499,21 +443,82 @@ Annual Report
 
 Donate
 
-NPF Names 32 Journalists for October 2026 Local Business Journalism Fellowship
+Children & Families
+Health
+Public Health
+Rare Diseases
 
-Updated Mon Aug 24, 2026
+Building Strength in Community — Online and Beyond
 
-The National Press Foundation has selected 32 journalists from across the country to participate in the October 2026 Local Business Journalism Fellowship. Fellows will travel to Chicago, Illinois, Oct. 5-8, and have exclusive briefings with economists, small business owners and other experts. This four-day training will allow local reporters to dive into the business infrastructure across America today and into the policies and practices that fuel stability and growth for companies large and small in their own communities.
-The fellows report in over 20 states and represent public media, nonprofit newsrooms, business journals and major metro dailies.
+How Rare Disease Parents Worldwide Navigate Systemic Healthcare Caps
 
-The journalists are:
-Lian Bunny | Buffalo Business First | New York
-Michael Butler | Miami Herald | Florida
-Janet H. Cho | Barron s
-Re
+Christine Mutena, co-founder of Rare Disorders Kenya, briefed NPF fellows about challenges for parents seeking information and community support. Journalists should highlight the whole journey, not just the drama of a diagnosis.
+
+Program Date: Nov. 19, 2026
+
+By Rachel Jones
+Updated Thu Dec 03, 2026
+
+Parents of children living with rare diseases often say that they have no choice but to become quasi-experts on their often deadly, complex medical conditions.
+That’s especially true for people like Christine Mutena . The Kenyan mother of two daughters born with rare genetic conditions joined the NPF Rare Disease Reporting fellowship on Nov. 19 to discuss her advocacy as a co-founder of Rare Disorders Kenya (RDK), a 
 
 --- relevant lines ---
-This fellowship is sponsored by the U.S. Chamber of Commerce as a continuation of a journalism training and award program launched in 2025. The National Press Foundation is solely responsible for its content.
+Widening the Pipeline Fellowship
+Paul Miller Washington Fellowship
+Awards Editor of the Year
+2026 National Press Foundation. All Rights Reserved
+Awards
+Fellowships Widening the Pipeline Fellowship
+Paul Miller Washington Reporting Fellowship
+
+=== https://nationalpress.org/topic/eurordis-crafting-an-action-plan-for-rare-disease-advocacy-in-europe/ ===
+National Press
+Foundation Upcoming
+Fellowships Widening the Pipeline
+Paul Miller for D.C. Press
+All Fellows
+
+Awards Editor of the Year
+Kiplinger Winner
+Taishoff Winner
+
+Resources Beats
+Skills
+Training Videos
+Newsletter
+
+About About NPF
+Staff Board
+NPF AI Principles
+Funding FAQ
+Annual Report
+
+Donate
+
+Health
+Public Health
+Rare Diseases
+Science
+
+EURORDIS: Crafting an Action Plan for Rare Disease Advocacy in Europe
+
+Building Rare Disease Policy Networks Takes Time and Focus, EURORDIS CEO Explained
+
+Jean Saslawsky, CEO of EURORDIS, launched the 2026 NPF Rare Disease Reporting Fellowship by outlining his organization's collaborative strategy for scaling rare disease advocacy.
+
+Program Date: Nov. 16, 2026
+
+By Rachel Jones
+Updated Wed Nov 25, 2026
+
+When a whole continent collaborates for rare disease advocacy, the rest of the world gets a master class in strategic planning.
+That was the message delivered by Jean Saslawsky , CEO of EURORDIS (Rare Diseases Europe) , during the launch of the 2026 NPF Rare Disease Reporting Fellowship on Nov. 16.
+“When you want to have things moving in Europe, a little bit like in the U.S.,you have to act at national level in the member states, but also at EU 
+
+--- relevant lines ---
+EURORDIS represents over 1,000 patient organizations across 48 European countries, working to strengthen national alliances and drive policy change at both national and EU levels. Saslawsky said key priorities include reducing the average five-year diagnostic journey for rare disease patients and caregivers, improving access to treatment (currently available for only 5% of the 30 million European patients), and securing an EU-wide action plan on rare diseases.
+Saslawsky emphasized the critical mental health burden on patients and families, with seven out of ten reporting poor mental health, and highlighted how psychological support can shorten diagnosis times. The organization has successfully established European Reference Networks connecting 400 hospitals to share expertise across borders, though significant barriers remain in funding, regulation, and equitable access to medicines. Saslawsky stressed the essential role of journalism in raising awareness about rare diseases, noting that increased public understanding helps families recognize symptoms earlier and prompts healthcare providers to consider rare disease diagnoses.
+The presentation included a discussion of global advocacy efforts through Rare Diseases International, emerging applications of AI to accelerate diagnosis, and the importance of combining patient lived experience with policy expertise to achieve meaningful change.
 Widening the Pipeline Fellowship
 Paul Miller Washington Fellowship
 Awards Editor of the Year

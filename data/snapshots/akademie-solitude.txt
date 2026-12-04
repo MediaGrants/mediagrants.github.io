@@ -1,6 +1,6 @@
 SOURCE: Akademie Schloss Solitude — residencies
 URL: https://www.akademie-solitude.de/en/fellowship/
-FETCHED: 2026-11-05T11:20:40.227Z
+FETCHED: 2026-12-04T04:41:20.474Z
 TITLE: Fellowship - Akademie Schloss Solitude
 
 === MAIN PAGE ===

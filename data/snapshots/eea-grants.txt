@@ -1,7 +1,7 @@
 SOURCE: EEA & Norway Grants — civil society funds
 URL: https://eeagrants.org/
-FETCHED: 2026-10-09T03:45:15.501Z
-TITLE: FMO
+FETCHED: 2026-12-04T04:41:18.454Z
+TITLE: EEA & Norway Grants
 
 === MAIN PAGE ===
 Skip to main content
@@ -112,7 +112,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -123,8 +123,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -152,35 +150,37 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
-Polish cities can apply for over PLN 700 million from the Norway Grants
+Every step of the way
 
-06/10/2026
-
-Three calls under Poland's Local Development Progra
+Laws to protect women and girls subjected to violence matter, but justice depends just as much on the people a
 
 --- relevant lines ---
-mme opened on 23 October. They will fund projects that make Polish cities more sustainable, smarter and better prepared for crises.
-30/09/2026
-24/09/2026
-The EEA and Norway Grants express condolences upon the passing of King Harald V of Norway
-08/09/2026
-Norway bid farewell today to King Harald V, as a state funeral was held in Oslo. The EEA and Norway Grants join in mourning a king whose reign left a mark well beyond Norway's borders.
-17/08/2026
+nd systems that make them work. For 20 years, Iceland, Liechtenstein and Norway have supported this work through the EEA and Norway Grants. Meet a crisis centre manager in Norway, a civil
+30/10/2026
+Floods, fires, conflict, industrial accidents: Europe’s disaster challenges don’t stop at borders, and neither should the solutions. That was the message this week, when 50 EEA and Norway Grants partners from across the continent gathered in Stavanger to swap ideas, compare notes and plan what comes...
+25/10/2026
+Today, Iceland, Liechtenstein and Norway have signed agreements with Hungary under the EEA and Norway Grants funding period 2021–2028. The signing of the Memoranda of Understanding marks a new chapter of cooperation between Hungary and Iceland, Liechtenstein and Norway.
+21/10/2026
+Through the EEA and Norway Grants, Croatia, Iceland, Liechtenstein and Norway are joining forces to speed up Croatia’s green transition, strengthen local communities and improve access to justice. With €133.1 million in place and the agreements now signed, the first calls for projects are expected...
+20/10/2026
+Croatia is taking further steps towards a cleaner, more resilient energy system. A new €30.5 million Green Transition Programme, funded by the EEA and Norway Grants, will support the development and testing of renewable energy solutions, strengthen local energy systems and build the knowledge and...
 Submission Deadline
-17/12/2026
+08/02/2027
 Call for projects
 Submission Deadline
-10/10/2026
+06/03/2027
 Call for projects
-Call for bilateral initiatives
+Submission Deadline
+22/01/2027
+Call for projects
 Apply for funding
 Access grants that support projects reducing social and economic disparities in Europe. Funding is awarded through open calls managed in each country, open to public bodies, NGOs, businesses and research institutions.
 Apply
 Partnerships between organisations in donor and beneficiary countries are central to the Grants. They foster knowledge sharing, joint solutions and stronger bilateral relations across Europe.
 The Grants are funded by Iceland, Liechtenstein and Norway and support 15 EU Member States. Funding levels reflect each country’s needs, ensuring balanced growth and inclusion.
-The Grants focus on key priorities such as the green transition, innovation, education, culture, good governance, public health, justice and civil society. Each programme is tailored to national needs and European priorities.
+A deep-dive into the EEA and Norway Grants funding, bilateral partnerships, projects and results in all Beneficiary States.
 Do you have general enquiries about the EEA and Norway Grants?
 Stay updated on the EEA and Norway Grants' new funding opportunities and news directly in your inbox!
 Copyright 2026. All rights reserved.
@@ -294,7 +294,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -305,8 +305,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -334,13 +332,13 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
 Partnership opportunities
 
 Partnership opportunities
 
-Partnerships under the EEA and Norway Grants offer a unique opportunity to tackle 
+Partnerships under the EEA and Norway Grants offer a unique opportunity to tack
 
 --- relevant lines ---
 Do you have general enquiries about the EEA and Norway Grants?
@@ -456,7 +454,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -467,8 +465,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -496,7 +492,7 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
 Partnership guide
 
@@ -508,7 +504,7 @@ General introduction
 
 Are you interested in bilateral cooperation?
 
-Wondering w
+Wonderin
 
 --- relevant lines ---
 Through the EEA and Norway Grants, cooperation is encouraged between entities in Iceland, Liechtenstein and Norway and the 15 Beneficiary States. As bilateral project partners, you take part in hands-on cooperation built on shared values and mutual learning.
@@ -630,7 +626,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -641,8 +637,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -670,7 +664,7 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
 Partnership guide
 
@@ -680,15 +674,19 @@ Donor programme partners
 
 Arts and Culture Norway
 
+Country:
+
+Norway
+
 Website:
 
-https://kulturdirektoratet.no/
+https://k
 
 --- relevant lines ---
 https://www.innovasjonnorge.no/en/start-page/eea-norway-grants/
 https://www.eeagrants-li.com/
-https://www.udi.no/om-udi/internasjonalt-arbeid/eea-grants/
 https://www.riksantikvaren.no/en/eea-and-norway-grants/
+https://www.udi.no/om-udi/internasjonalt-arbeid/eea-grants/
 https://www.forskningsradet.no/en/apply-for-funding/international-funding/eos-m…
 Do you have general enquiries about the EEA and Norway Grants?
 Stay updated on the EEA and Norway Grants' new funding opportunities and news directly in your inbox!
@@ -803,7 +801,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -814,8 +812,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -843,7 +839,7 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
 Partnership guide
 
@@ -851,7 +847,7 @@ International Partner Organisations
 
 International Partner Organisations
 
-International Partner Organisations and ins
+International Partner Organisations and 
 
 --- relevant lines ---
 The Fund for Capacity Building and Cooperation with International Partner Organisations and Institutions contributes to strengthened capacity and cooperation in the Beneficiary States and across the region to promote democracy, the rule of law, human rights, social inclusion, resilience and the European green transition.
@@ -977,7 +973,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -988,8 +984,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -1017,7 +1011,7 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
 Partnership guide
 
@@ -1029,7 +1023,7 @@ Filters
 
 Type in your keywords
 
-International Partner Organis
+International Partner Orga
 
 --- relevant lines ---
 European Union Agency for Fundamental Rights
@@ -1186,7 +1180,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -1197,8 +1191,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -1226,7 +1218,7 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
 Funding
 
@@ -1236,10 +1228,10 @@ Funding
 
 How to apply
 
-Do you want to apply for EEA and Norway Grants funding but don‘t know what steps to take? The followi
+Do you want to apply for EEA and Norway Grants funding but don‘t know what steps to take? The foll
 
 --- relevant lines ---
-ng section answers some key questions about the Grants and how to apply.
+owing section answers some key questions about the Grants and how to apply.
 We fund projects in 15 countries in Europe. This means you need to be based in one of them in order to apply. The countries are:
 What is funded
 We fund a large variety of topics, ranging from climate change and energy to cultural cooperation and civil society support. However, we do not cover all of them in every country. Instead, we prioritise the funding to what is most relevant in each country. This means that in order to be eligible for funding, your project idea needs to fit into one of the programmes in your country and contribute to its overall objective.
@@ -1360,7 +1352,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -1371,8 +1363,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -1400,7 +1390,7 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
 Funding
 
@@ -1425,50 +1415,64 @@ No Items Selected
 
 Poland
 
-Slovakia
+Greece
 
-G
+
 
 --- relevant lines ---
 Civil Society Fund
 Call for projects
 Call for bilateral initiatives
+Call for proposals - Medium & large projects and thematic networks
+Civil Society Fund
+Submission Deadline:
+01/02/2027
+Call for projects
+Is open for applications
+Open Call for Bilateral Initiatives
+Call for bilateral initiatives
+Is open for applications
+Submission Deadline:
+16/03/2027
+Call for projects
+Is open for applications
+Submission Deadline:
+16/02/2027
+Call for projects
+Is open for applications
+Submission Deadline:
+08/02/2027
+Call for projects
+Is open for applications
 Submission Deadline:
 06/03/2027
 Call for projects
+Is open for applications
 Submission Deadline:
 22/01/2027
 Call for projects
+Is open for applications
 Submission Deadline:
 22/01/2027
 Call for projects
+Is open for applications
 Submission Deadline:
 22/01/2027
 Call for projects
+Is open for applications
 Small Project Emergency Grants
+Civil Society Fund
 Call for projects
+Is open for applications
 Submission Deadline:
 18/01/2027
 Call for projects
+Is open for applications
+Civil Society Fund
 Submission Deadline:
 15/12/2026
 Call for projects
-Submission Deadline:
-15/12/2026
-Call for projects
-Organisational Grants to CSOs that promote democracy, the rule of law, and human rights
-Submission Deadline:
-15/12/2026
-Call for projects
-Submission Deadline:
-15/12/2026
-Call for projects
-Active Communities, Protected Rights, Sustainable Future - project grants
-Submission Deadline:
-16/11/2026
-Call for projects
-Rolling Call for Projects “For Ukraine”
-Call for projects
+Is open for applications
 Funding
 Do you have general enquiries about the EEA and Norway Grants?
 Stay updated on the EEA and Norway Grants' new funding opportunities and news directly in your inbox!
@@ -1583,7 +1587,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -1594,8 +1598,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -1618,6 +1620,18 @@ toggle menu item
 Go back
 
 Report fraud and irregularities
+
+Breadcrumb
+
+Home
+
+EEA & Norway Grants
+
+Funding
+
+Call subscriptions
+
+Call subscriptions
 
 Subscribe to new call announcements
 
@@ -1629,24 +1643,7 @@ All countries
 
 Close
 
-Select all
-Clear
-
-Bulgaria
-
-Croatia
-
-Cyprus
-
-Czechia
-
-Estonia
-
-Greece
-
-Hungary
-
-
+Selec
 
 --- relevant lines ---
 Bilateral Fund
@@ -1654,12 +1651,11 @@ Civil Society Fund
 Fund for Capacity Building and Cooperation with International Partner Organisations and Institutions
 Fund for Social Dialogue and Decent Work
 By checking this box, you consent to receive periodic email newsletters and updates from the EEA & Norway Grants regarding Calls. Your data will be processed in accordance with our Privacy Policy . You can unsubscribe at any time using the link in our emails.
-Funding
 Do you have general enquiries about the EEA and Norway Grants?
 Stay updated on the EEA and Norway Grants' new funding opportunities and news directly in your inbox!
 Copyright 2026. All rights reserved.
 
-=== https://eeagrants.org/en/fmo/funding/projects ===
+=== https://eeagrants.org/en/fmo/funding/projects-initiatives ===
 Skip to main content
 
 Menu
@@ -1768,7 +1764,7 @@ Calls
 
 Call subscriptions
 
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -1779,8 +1775,6 @@ Go back
 News
 
 Events
-
-Newsletters
 
 Subscribe to our newsletter
 
@@ -1808,68 +1802,72 @@ Breadcrumb
 
 Home
 
-FMO
+EEA & Norway Grants
 
 Funding
 
-Projects and Initiatives
+Projects and initiatives
 
-Projects and Initiatives
+Projects and initiatives
 
 Bilateral Initiatives and projects are displayed below.
 
 Filters
 
-Type in y
+Type i
 
 --- relevant lines ---
-EEA Civil Society Fund in Slovakia
-Grant amount:
-€70,000
-EEA Civil Society Fund in Slovakia
-Grant amount:
-€69,980
-EEA Civil Society Fund in Slovakia
-Grant amount:
-€69,790
 EEA Civil Society Fund in Hungary
 Grant amount:
-€24,538
+€93561.00
+EEA Civil Society Fund in Hungary
 Grant amount:
-€2,200,000
-Bilateral Fund
+€200000.00
+EEA Civil Society Fund in Hungary
 Grant amount:
-€1,500,000
-EEA Civil Society Fund in Slovenia
+€200000.00
 Grant amount:
-€9,978
-EEA Civil Society Fund in Slovenia
+€2383724.00
 Grant amount:
-€7,918
-EEA Civil Society Fund in Slovenia
+€3001.00
 Grant amount:
-€8,560
-EEA Civil Society Fund in Slovenia
+€300000.00
 Grant amount:
-€9,999
-EEA Civil Society Fund in Slovenia
+€2500000.00
 Grant amount:
-€9,999
-EEA Civil Society Fund in Slovenia
+€2426470.00
 Grant amount:
-€9,996
+€1020000.00
+EEA Civil Society Fund in Romania
+Grant amount:
+€992629.00
+EEA Civil Society Fund in Hungary
+Grant amount:
+€24960.00
+EEA Civil Society Fund in Poland
+Grant amount:
+€1215927.00
 Do you have general enquiries about the EEA and Norway Grants?
 Stay updated on the EEA and Norway Grants' new funding opportunities and news directly in your inbox!
 Copyright 2026. All rights reserved.
 
-=== https://eeagrants.org/en/fmo/news/polish-cities-can-apply-over-pln-700-million-norway-grants ===
+=== https://eeagrants.org/en/poland/programmes/justice/calls/public-awareness-and-educational-campaigns-educational-activities ===
 Skip to main content
+
+EEA and Norway Grants
+Poland
 
 Menu
 
+Select language
+
+Polski
+
+English
+
 Search
 
-Main (Group)
+Main (Group parent)
 
 Home
 
@@ -1879,99 +1877,21 @@ toggle menu item
 
 Go back
 
-History
+About the Grants
 
-Organisational structure
+Previous editions
 
-Legal Framework
+Legal Framework and Guidelines
 
-Vacancies
-
-Employees
-
-Junior Professionals Programme
-
-Multisite Privacy Policies
+Accessibility statement
 
 Privacy Policy
 
-Countries
-
-toggle menu item
-
-Go back
-
-Bulgaria
-
-Croatia
-
-Cyprus
-
-Czechia
-
-Estonia
-
-Greece
-
-Hungary
-
-Latvia
-
-Lithuania
-
-Malta
-
-Poland
-
-Portugal
-
-Romania
-
-Slovakia
-
-Slovenia
-
-Areas of work
-
-toggle menu item
-
-Go back
-
-Archive
-
-Partnership opportunities
-
-toggle menu item
-
-Go back
-
-Partnership guide
-
-Donor programme partners
-
-International partner organisations
-
-Mission-Driven Initiatives
-
-Documents Library
-
-toggle menu item
-
-Go back
-
-Document Archive
-
-Funding
-
-toggle menu item
-
-Go back
+Programmes
 
 Calls
 
-Call subscriptions
-
-Projects and Initiatives
+Projects and initiatives
 
 News & events
 
@@ -1985,55 +1905,101 @@ Events
 
 Newsletters
 
-Subscribe to our newsletter
-
-Newsroom
-
-toggle menu item
-
-Go back
-
-Media Library
-
-Data and Results Portal
-
-Branding
-
 Contact us
 
 toggle menu item
 
 Go back
 
-Report fraud and irregularities
+Contact info
+
+Report irregularities
 
 Breadcrumb
 
 Home
 
-FMO
+Poland
 
-News
+Programmes
 
-Polish cities can apply for over PLN 700 million from the Norway Grants
+Justice
 
-Polish cities can apply for over PLN 700 million from the
+Programme calls
+
+Public awareness and educational campaigns, educational activities
+
+Justice
+
+Public awareness and educational campaigns, educational activities
+
+Call for projects
+
+Open
+
+Submission Deadline:
+
+08/02/2027
+
+Thematic scope of activities:
+
+Organisation of educational initiatives and public awareness campaigns aimed at enhancing understanding of the role and importance of an independent judiciary in a democratic state. These activities may address the general public or specific target groups, including young people, students, senior citizens, rural communities, and groups with diverse levels of digital, linguistic, cultural, and social competencies. They may also be tar
 
 --- relevant lines ---
- Norway Grants
-06/10/2026
-From the project "Jarocin-the City of Tomorrow" under the Local Development Program in Poland 2014-2021.
-Three calls under Poland's Local Development Programme opened on 23 October. They will fund projects that make Polish cities more sustainable, smarter and better prepared for crises.
-Local governments in 100 Polish cities can now plan their bids for more than PLN 700 million (EUR 168 million) from the Norway Grants. The funding comes through the Local Development Programme, the largest programme of the 2021–2028 EEA and Norway Grants in Poland.
-Jan Szyszko, Secretary of State at Poland's Ministry of Funds and Regional Policy, announced the calls on 5 October at the Congress of Urban and Regional Policy in Kraków. The Ministry runs the programme and will accept applications from 23 October 2026 to 22 January 2027.
-Jan Szyszko, Secretary of State at Poland's Ministry of Funds and Regional Policy.
-Photo: Ministry of Development Funds and Regional Policy
-"Local development today is not only about infrastructure and public services, but also about a city's ability to respond to new challenges in cooperation with residents and partners," said Aleksandra Wacko, Counsellor for the Norway Grants at the Royal Norwegian Embassy in Warsaw.
-Resilient City has another PLN 199.6 million for the same 32 cities. It funds projects that help cities withstand natural, technological and military threats. Examples include early warning systems, protecting critical infrastructure, upgrading shelters and countering disinformation.
-See the full list of eligible cities for each call
-Full funding and Norwegian partners
-Projects will be 100% funded, so cities do not have to contribute any money of their own. All projects must be finished by 30 April 2031.
-The Local Development Programme continues a programme of the same name from the previous funding period, which supported 29 medium-sized Polish cities that were losing social and economic functions.
-Poland is the largest beneficiary of the EEA and Norway Grants 2021–2028, with EUR 925 million. The Local Development Programme is funded only by Norway, through the Norwegian Financial Mechanism.
-The eligible cities, the call details and the application rules are on the EEA and Norway Grants Poland website.
-Loca…
+Eligible Applicants
+Only applicants able to demonstrate compliance with the values and principles listed in Article 1.3.1 of the Regulation shall be eligible.
+06/11/2026
+Questions deadline date
+25/01/2027
+Submission Deadline
+08/02/2027
+€2,000,000
+Grant amount from
+€50,000
+Grant amount to
+€400,000
+Only partners able to demonstrate full compliance with the values and principles listed in Article 1.3.1 of the Regulation shall be eligible.
+05/11/2026
+2021-2028
+04 C5 Application form
+04/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+04/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+04/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+04/11/2026
+2021-2028
+05/11/2026
+2021-2028
+04/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+05/11/2026
+2021-2028
+Can't find what you are looking for or need further information? Get in touch with the EEA and Norway Grants team in Poland for assistance.
+Stay informed with updates and stories from the EEA and Norway Grants in Poland. News articles and highlights will be published here.
+Copyright 2026. All rights reserved.

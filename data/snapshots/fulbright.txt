@@ -1,7 +1,7 @@
 SOURCE: Fulbright — foreign student and scholar programmes
 URL: https://foreign.fulbrightonline.org/
-FETCHED: 2026-10-09T03:45:14.669Z
-TITLE: Foreign Fulbright Program - New Home Page
+FETCHED: 2026-12-04T04:41:19.071Z
+TITLE: Foreign Fulbright Program - Home Page
 
 === MAIN PAGE ===
 I am:
@@ -133,13 +133,13 @@ Foreign Fulbright Program - FLTA - Thinking of Applying
 FLTA Program FLTA - Thinking of Applying
 FLTA - Thinking of Applying
 Requirements & Eligibility
-In the upcoming academic year, approximately 300 FLTAs will live, study and teach at American colleges and universities across the United States. IIE invites institutions to join hundreds of other colleges and universities across the U.S. which are enjoying the enriching, rewarding and beneficial experience of hosting an FLTA. The institutional application for academic year 2027-28 is expected to launch in fall 2026.
+In the upcoming academic year, approximately 300 FLTAs will live, study and teach at American colleges and universities across the United States. IIE invites institutions to join hundreds of other colleges and universities across the U.S. which are enjoying the enriching, rewarding and beneficial experience of hosting an FLTA. The institutional application for academic year 2027-28 is available here . Colleges and universities are encouraged to submit the application by February 19, 2027 for consideration.
 Serve as the instructor of a language course or serve in a more traditional assistant role. If they will serve as the primary instructor for a language course, at least one hour per week should be scheduled with the supervisor/mentor for planning and to review performance and address any concerns. FLTAs must serve as instructors for the language in which they received their Fulbright grant. For example, Arabic language FLTAs who may be fluent in French cannot teach a French language course. FLTAs cannot teach other courses (history, business, political science, international relations). They may guest lecture in these courses but their primary role must be the instruction of the language. Please describe the duties and expectations you have for your FLTA in as much detail as possible on the application form.
 All accredited degree-granting colleges and universities in the U.S. are eligible to host. Host institutions represent the breadth of American higher education institutions.
 Fulbright FLTAs are funded for one academic year. There are no renewals permitted for individual FLTAs.
 Fulbright FLTAs are sponsored as J-1 non-degree students. Sponsorship cannot be transferred to host institutions when their Fulbright grant is complete. We request that host institutions honor this program requirement and not offer FLTAs an additional year as an assistant. We make every effort to ensure that qualified host institutions receive a new FLTA each year.
 Benefits & Applying
-It is hoped that host institutions will re-apply each year and receive an FLTA in the same language(s) for which they hosted the previous year. However, IIE's ability to…
+It is hoped that host institutions will re-apply each year and receive an FLTA…
 
 === https://foreign.fulbrightonline.org/alumni/grantee-directory?view=granteedirectory ===
 I am:
@@ -179,6 +179,7 @@ Alumni Grantee Directory
 Grantee Directory
 Fulbright Grantee Directory
 Grantee Type
+2026
 2025
 2024
 2023
@@ -284,6 +285,7 @@ Alumni Grantee Directory
 Grantee Directory
 Fulbright Grantee Directory
 Grantee Type
+2026
 2025
 2024
 2023

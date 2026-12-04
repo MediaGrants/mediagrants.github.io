@@ -1,11 +1,11 @@
 SOURCE: ICORN — International Cities of Refuge Network
 URL: https://www.icorn.org/
-FETCHED: 2026-10-22T08:49:29.964Z
+FETCHED: 2026-12-04T04:41:22.452Z
 TITLE: Home - ICORN - International Cities of Refuge Network
 
 === MAIN PAGE ===
 About Writers, Artists, Journalists Cities of Refuge Stories Resources Contact Support Us
-I am at risk
+Link I am at risk
 Menu
 
 Improving conditions for freedom of expression worldwide
@@ -33,11 +33,11 @@ City Membership in ICORN See the Cities of Refuge >
 
 Latest Stories
 
-SEX, POWER & BELONING: A lecture by Jude Dibia
+A Global Network for Freedom of Expression
 
-Musician Omer Khedr is the new ICORN resident in Piteå
+Mark Municipality joins ICORN
 
-Poet, writer, journalist, and performance art concept developer Farzaneh Moradi is the ICORN resident in Stockholm
+Metamorphosis: Jannatun Nayeem Prity’s residency project at Association des Centres culturels de rencontre (ACCR)
 
 More Stories >
 Safe
@@ -49,26 +49,21 @@ icorn@icorn.org Donate to ICORN
 About Writers, Artists, Journalists Cities of Refuge Stories Resources Contact
 
 This website does not use cookies or any other tracking technologies.
-Terms & Con
+Terms & Conditions Privacy Policy
 
 === https://www.icorn.org/donate ===
 About Writers, Artists, Journalists Cities of Refuge Stories Resources Contact Support Us
-I am at risk
+Link I am at risk
 Menu
 
-Support ICORN
+Donate to ICORN
 Join trusts, foundations, and public and private funders in protecting and promoting freedom of expression worldwide.
 
 Zineb El Rhazoui, Journalist, Writer, Human Rights Activist (Morocco/Paris). During her work at Charlie Hebdo. Photo: Savage Film ‍
-Interested in funding ICORN?
-Please contact ICORN s Executive Director Helge Lunde.
-Email: helge@icorn.org
-‍
 Donate
 If you wish to directly support ICORN, you can make a donation to the organisation.
 Any donations go directly to our Emergency Fund which is used to help writers, artists, and journalists who are waiting to arrive in an ICORN City of Refuge.
 The Emergency Fund helps cover basic needs such as shelter, food, medicine, communication and transportation means.
-‍
 Bank account details:
 Bank : DNB BANK ASA
 Account IBAN : NO1315201307470
@@ -81,11 +76,12 @@ International Cities of Refuge Network
 icorn@icorn.org Donate to ICORN
 About Writers, Artists, Journalists Cities of Refuge Stories Resources Contact
 
-This website d
+This website does not use cookies or any other tracking technologies.
+Terms & Conditions Privacy Policy
 
 === https://www.icorn.org/apply ===
 About Writers, Artists, Journalists Cities of Refuge Stories Resources Contact Support Us
-I am at risk
+Link I am at risk
 Menu
 
 A call for applications to ICORN will be announced early 2027
@@ -96,7 +92,7 @@ ICORN will be issuing a call for applications early 2027. Please check in then f
 Any additional conditions beyond our regular requirements will be indicated when the call for applications is announced.
 ‍
 The call will be open to writers, artists, and journalists, including:
-- Creative and Non-Fiction Writers (novelists, poets, short story writers, lyricists, playwrights, screenwriters, journali
+- Creative and Non-Fiction Writers (novelists, poets, short story writers, lyricists, playwrights, screenwriters, jou
 
 --- relevant lines ---
 ICORN is not an urgent response organisation, and we cannot confirm if or when an eligible candidate for residency will receive an offer. We strongly encourage you to continue to search for alternative options to safety.

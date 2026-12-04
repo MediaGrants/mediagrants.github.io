@@ -1,6 +1,6 @@
 SOURCE: DAAD — German Academic Exchange Service
 URL: https://www.daad.de/en/
-FETCHED: 2026-09-20T12:15:08.134Z
+FETCHED: 2026-12-04T04:41:18.571Z
 TITLE: German Academic Exchange Service - DAAD
 
 === MAIN PAGE ===
@@ -53,8 +53,11 @@ Contact
 ©
 Homepage of the German Academic Exchange Service
 ©
-DAAD Annual Report 2025
-The DAAD looks back on its centenary year. In the English Annual Report 2025, learn more about the topics, developments and activities that shaped our work in the pas
+My GUIDE is now Study Guide Germany
+The DAAD platform for international students and for German higher education institutions now comes with a new look and enhanced features.
+Explore now!
+
+U
 
 --- relevant lines ---
 Strategy 2030

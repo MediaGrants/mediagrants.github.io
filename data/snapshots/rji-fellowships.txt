@@ -1,6 +1,6 @@
 SOURCE: Reynolds Journalism Institute — fellowships
 URL: https://www.rjionline.org/fellowships/
-FETCHED: 2026-10-22T08:49:34.284Z
+FETCHED: 2026-12-04T04:41:26.474Z
 TITLE: Fellowships - RJI
 
 === MAIN PAGE ===
@@ -250,17 +250,17 @@ The Reynolds Journal
 --- relevant lines ---
 ism Institute invites proposals from individuals and organizations who wish to build practical and innovative resources for community-centered news, journalists and the communities they serve.
 The 2025 RJI Fellows present their resources, tools and platforms built during the Fellowship! All these resources are free for any journalist or newsroom to utilize.
-Applications for the 2027 RJI Professional Innovation Fellows will open November 2, 2026.
+Applications for the 2027 RJI Professional Innovation Fellows are now open. Deadline is January 8th.
 Fellowship Q&A Webinars:
-October 14 @ 11am CT: Register to join us
 November 10 @ 1pm CT: Register to join us
+January 6 @ 11am CT: Register to join us
 All fellowship projects are built, tested and launched to the public within the span of the fellowship and must be free, accessible and open-source for journalists, newsrooms and the public to utilize.
 Our 2026 RJI Professional Innovation Fellows are building:
 Whatever your idea, it will be built, tested and launched to be utilized by other news organizations, journalists and the people who depend on them by the end of your fellowship. You will publish articles , build fundraising strategy, create social logo & branding standards, host webinars and other public facing deliverables to share what you re learning for newsrooms and journalists, prepare for launch and ensure the long-term sustainability of your tool. When launched your tool will need to be immediately available to any journalist in the US to utilize (global is great too!) and free to use. Tools/resources/platforms focused on only one state or city are unlikely to be funded.
 The final deliverable of your fellowship will be a publicly available resource that journalists and newsrooms can utilize whether it s a tool, platform, or workshop .
 Types of RJI Professional Innovation Fellowships:
 Institutional Fellowship: A RJI Fellow embedded at an organization to build out a specific resource, tool, program or product that addresses a current need, gap or challenge for that organization but is also applicable to other journalists and organizations in the industry.
-This Fellowship is for individuals who want to work within an organization’s environment to collaborate across teams and benefit from the support and partnership of the organization. This fellow can be currently employed with the organization or engage in a mutually agreed upon partnership to work …
+This Fellowship is for individuals who want to work within an organization’s environment to collaborate across teams and benefit from the support and partnership of the organization. This fellow can be currently employed with the organization or engage in a mutually agreed upon partnershi…
 
 === https://rjionline.org/fellowship-class/2026-2027/ ===
 Skip to Content
@@ -528,17 +528,17 @@ The Reynolds Journal
 --- relevant lines ---
 ism Institute invites proposals from individuals and organizations who wish to build practical and innovative resources for community-centered news, journalists and the communities they serve.
 The 2025 RJI Fellows present their resources, tools and platforms built during the Fellowship! All these resources are free for any journalist or newsroom to utilize.
-Applications for the 2027 RJI Professional Innovation Fellows will open November 2, 2026.
+Applications for the 2027 RJI Professional Innovation Fellows are now open. Deadline is January 8th.
 Fellowship Q&A Webinars:
-October 14 @ 11am CT: Register to join us
 November 10 @ 1pm CT: Register to join us
+January 6 @ 11am CT: Register to join us
 All fellowship projects are built, tested and launched to the public within the span of the fellowship and must be free, accessible and open-source for journalists, newsrooms and the public to utilize.
 Our 2026 RJI Professional Innovation Fellows are building:
 Whatever your idea, it will be built, tested and launched to be utilized by other news organizations, journalists and the people who depend on them by the end of your fellowship. You will publish articles , build fundraising strategy, create social logo & branding standards, host webinars and other public facing deliverables to share what you re learning for newsrooms and journalists, prepare for launch and ensure the long-term sustainability of your tool. When launched your tool will need to be immediately available to any journalist in the US to utilize (global is great too!) and free to use. Tools/resources/platforms focused on only one state or city are unlikely to be funded.
 The final deliverable of your fellowship will be a publicly available resource that journalists and newsrooms can utilize whether it s a tool, platform, or workshop .
 Types of RJI Professional Innovation Fellowships:
 Institutional Fellowship: A RJI Fellow embedded at an organization to build out a specific resource, tool, program or product that addresses a current need, gap or challenge for that organization but is also applicable to other journalists and organizations in the industry.
-This Fellowship is for individuals who want to work within an organization’s environment to collaborate across teams and benefit from the support and partnership of the organization. This fellow can be currently employed with the organization or engage in a mutually agreed upon partnership to work …
+This Fellowship is for individuals who want to work within an organization’s environment to collaborate across teams and benefit from the support and partnership of the organization. This fellow can be currently employed with the organization or engage in a mutually agreed upon partnershi…
 
 === https://rjionline.org/student-innovation-fellowships/ ===
 Skip to Content
