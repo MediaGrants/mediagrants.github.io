@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json \u2014 an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-04T04:17:53.681Z",
+  "generatedAt": "2026-12-05T04:30:00.000Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -894,8 +894,8 @@
         "scholars-at-risk"
       ],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-20",
-      "timesSeen": 5,
+      "lastSeen": "2026-12-05",
+      "timesSeen": 6,
       "status": "new"
     },
     {
@@ -1250,8 +1250,8 @@
         "gijn-grants"
       ],
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-27",
-      "timesSeen": 3,
+      "lastSeen": "2026-12-05",
+      "timesSeen": 4,
       "status": "new"
     },
     {
