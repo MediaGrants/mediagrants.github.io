@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json \u2014 an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-05T04:30:00.000Z",
+  "generatedAt": "2026-12-06T04:30:00.000Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -99,8 +99,8 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-25",
-      "timesSeen": 20,
+      "lastSeen": "2026-12-06",
+      "timesSeen": 21,
       "status": "new"
     },
     {
@@ -362,8 +362,8 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-11-25",
-      "timesSeen": 13,
+      "lastSeen": "2026-12-06",
+      "timesSeen": 14,
       "status": "new",
       "evidence": "Re-seen today via the GFMD funding feed (Gordon N. Fisher / JHR Fellowship listing)."
     },
@@ -456,8 +456,8 @@
         "ijnet-opportunities"
       ],
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-25",
-      "timesSeen": 34,
+      "lastSeen": "2026-12-06",
+      "timesSeen": 35,
       "status": "new"
     },
     {
@@ -2296,8 +2296,8 @@
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-06",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -2553,8 +2553,8 @@
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-18",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-06",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -2705,10 +2705,10 @@
         "sida"
       ],
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-12-04",
-      "timesSeen": 16,
+      "lastSeen": "2026-12-06",
+      "timesSeen": 17,
       "status": "new",
-      "evidence": "ifpim.org and gfmd.info funding archive; IFJ (ifj.org) press release, 1 Aug 2026, on the IFPIM-funded $1m Palestine media fund it distributes through the Palestinian Journalists Syndicate. Also surfaced today (2026-11-04) via WebSearch while researching Norad's current calls. Read September 2026.  Surfaced again 2026-11-21 while researching osf's Independent Journalism and Innovation Grant; duplicate candidate entries merged today."
+      "evidence": "ifpim.org and gfmd.info funding archive; IFJ (ifj.org) press release, 1 Aug 2026, on the IFPIM-funded $1m Palestine media fund it distributes through the Palestinian Journalists Syndicate. Also surfaced today (2026-11-04) via WebSearch while researching Norad's current calls. Read September 2026.  Surfaced again 2026-11-21 while researching osf's Independent Journalism and Innovation Grant; duplicate candidate entries merged today. Surfaced again 2026-12-06 while researching unesco-ipdc and osf."
     },
     {
       "name": "JaBiHEU Regional Small Grants Scheme (#CredibleMedia4StrongSocieties)",

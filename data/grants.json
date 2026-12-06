@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:12:25.333Z",
+  "generatedAt": "2026-12-06T04:17:26.530Z",
   "grants": [
     {
       "id": "access-now-digital-security-helpline",
@@ -11853,9 +11853,9 @@
       ],
       "sourceId": "journalismgrants",
       "lastVerified": "2026-12-06",
-      "confidence": "high",
+      "confidence": "medium",
       "provenance": "auto",
-      "notes": "The journalismgrants.org/ejc.net snapshot (stale, fetched 2026-11-08) lists the 'European Development Journalism Grant' as 'Applications closed' on the funder's own funding page; supports media organisations reporting regularly on global development topics over one year to build audience engagement and newsroom capacity. No exact deadline date or amount found, and no indication of a new round. Reconfirmed 2026-12-03 via today's ejc.net/journalismgrants.org snapshot: still marked 'Applications closed', no new open call found. NOTE: appears to duplicate an entry tracked under sourceId ejc-funding (same underlying ejc.net programme) — recommend de-duplicating, keeping one."
+      "notes": "The journalismgrants.org/ejc.net snapshot (stale, fetched 2026-11-08) lists the 'European Development Journalism Grant' as 'Applications closed' on the funder's own funding page; supports media organisations reporting regularly on global development topics over one year to build audience engagement and newsroom capacity. No exact deadline date or amount found, and no indication of a new round. Reconfirmed 2026-12-03 via the same 2026-12-03 ejc.net/journalismgrants.org snapshot used above (not today's): still marked 'Applications closed', no new open call found. NOTE: appears to duplicate an entry tracked under sourceId ejc-funding (same underlying ejc.net programme) — recommend de-duplicating, keeping one. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismgrants-global-health-journalism-grants",
@@ -11892,9 +11892,9 @@
       ],
       "sourceId": "journalismgrants",
       "lastVerified": "2026-12-06",
-      "confidence": "high",
+      "confidence": "medium",
       "provenance": "auto",
-      "notes": "The journalismgrants.org/ejc.net snapshot (stale, fetched 2026-11-08) lists the 'Global Health Journalism Grant Programme' as 'Applications closed' on the funder's own funding page; targets German- and French-language media specifically, covering international health, health policy and development issues. No exact deadline date or amount found, and no indication of a new round. Reconfirmed 2026-12-03 via today's ejc.net/journalismgrants.org snapshot: still marked 'Applications closed', no new open call found. NOTE: appears to duplicate an entry tracked under sourceId ejc-funding (same underlying ejc.net programme) — recommend de-duplicating, keeping one."
+      "notes": "The journalismgrants.org/ejc.net snapshot (stale, fetched 2026-11-08) lists the 'Global Health Journalism Grant Programme' as 'Applications closed' on the funder's own funding page; targets German- and French-language media specifically, covering international health, health policy and development issues. No exact deadline date or amount found, and no indication of a new round. Reconfirmed 2026-12-03 via the same 2026-12-03 ejc.net/journalismgrants.org snapshot used above (not today's): still marked 'Applications closed', no new open call found. NOTE: appears to duplicate an entry tracked under sourceId ejc-funding (same underlying ejc.net programme) — recommend de-duplicating, keeping one. Not confirmed on the funder's own page."
     },
     {
       "id": "rory-peck-crisis-fund",
@@ -12274,9 +12274,9 @@
       ],
       "sourceId": "free-press-unlimited",
       "lastVerified": "2026-12-06",
-      "confidence": "high",
+      "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed today against the freepressunlimited.org project-page snapshot (fetched 2026-11-08, stale, 629 words), which states verbatim: active since 2011, offers psycho-social support, legal support and safety advice to journalists/media organisations worldwide facing (online) harassment, intimidation, legal proceedings or violence, applied for via an online form, and 'in the most urgent cases, support can be offered within 24 hours.' Reconfirmed 2026-12-03 via today's freepressunlimited.org snapshot: Reporters Respond is active and open on a rolling basis, unchanged."
+      "notes": "Checked against the freepressunlimited.org project-page snapshot (fetched 2026-11-08, stale, 629 words), which states verbatim: active since 2011, offers psycho-social support, legal support and safety advice to journalists/media organisations worldwide facing (online) harassment, intimidation, legal proceedings or violence, applied for via an online form, and 'in the most urgent cases, support can be offered within 24 hours.' Reconfirmed 2026-12-03 via the same 2026-11-08 freepressunlimited.org snapshot used above (not today's): Reporters Respond is active and open on a rolling basis, unchanged. Not confirmed on the funder's own page."
     },
     {
       "id": "free-press-unlimited-smf-content-production-retainers-2026",
@@ -12672,9 +12672,9 @@
       ],
       "sourceId": "ned",
       "lastVerified": "2026-12-06",
-      "confidence": "high",
+      "confidence": "medium",
       "provenance": "auto",
-      "notes": "Confidence upgraded to high: today's snapshot (fetched 2026-12-03) of ned.org/apply-for-grant/ verbatim confirms 'NED funds only nongovernmental organizations, which may include civic organizations, associations, independent media, and other similar organizations', 'NED does not make grants to individuals, governmental bodies, or state-supported institutions such as public universities', and the exact Proposal Submission Deadlines: 'September 21, 2026 / January 27, 2027 / June 28, 2027'. 21 September 2026 has passed; next open deadline is 27 January 2027, then 28 June 2027. No amount stated on the funder's own page."
+      "notes": "Confidence capped at medium: a stale snapshot (fetched 2026-12-03) of ned.org/apply-for-grant/ verbatim confirms 'NED funds only nongovernmental organizations, which may include civic organizations, associations, independent media, and other similar organizations', 'NED does not make grants to individuals, governmental bodies, or state-supported institutions such as public universities', and the exact Proposal Submission Deadlines: 'September 21, 2026 / January 27, 2027 / June 28, 2027'. 21 September 2026 has passed; next open deadline is 27 January 2027, then 28 June 2027. No amount stated on the funder's own page. Not confirmed on the funder's own page."
     },
     {
       "id": "ned-reagan-fascell-democracy-fellows",
@@ -13188,8 +13188,8 @@
         "europe-eu-candidate"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page snapshot (digital-strategy.ec.europa.eu/en/policies/funding-news-media-sector) lists this 2026 call among closed-but-still-shown calls with its €6.9 million figure, matching this entry. Deadline (4 Feb 2026) has passed, kept closed per the archive rule. A successor 2027 edition exists (see ec-journalism-partnerships-collaborations-2027).",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale own-page snapshot (digital-strategy.ec.europa.eu/en/policies/funding-news-media-sector) lists this 2026 call among closed-but-still-shown calls with its €6.9 million figure, matching this entry. Deadline (4 Feb 2026) has passed, kept closed per the archive rule. A successor 2027 edition exists (see ec-journalism-partnerships-collaborations-2027). Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13227,8 +13227,8 @@
         "europe-eu-candidate"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's digital-strategy.ec.europa.eu snapshot lists this under 'Open calls for proposals' with the exact figures above. Requires a multi-country consortium of news media organisations; a single freelancer or newsroom cannot apply alone.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale digital-strategy.ec.europa.eu snapshot lists this under 'Open calls for proposals' with the exact figures above. Requires a multi-country consortium of news media organisations; a single freelancer or newsroom cannot apply alone. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13266,8 +13266,8 @@
         "europe-eu-candidate"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's snapshot lists this exact call and deadline under 'Open calls for proposals'. Large infrastructure/research consortium call, not a reporting grant; a single newsroom or freelancer cannot apply alone.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale snapshot lists this exact call and deadline under 'Open calls for proposals'. Large infrastructure/research consortium call, not a reporting grant; a single newsroom or freelancer cannot apply alone. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13305,8 +13305,8 @@
         "europe-eu-candidate"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's snapshot lists this exact call and deadline under 'Open calls for proposals'. A single newsroom/freelancer cannot apply alone; requires a multi-country research consortium including a media partner.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale snapshot lists this exact call and deadline under 'Open calls for proposals'. A single newsroom/freelancer cannot apply alone; requires a multi-country research consortium including a media partner. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13344,8 +13344,8 @@
         "europe-eu-candidate"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's digital-strategy.ec.europa.eu snapshot lists 'Horizon Europe call for proposals on \"sustainable paths to media viability\" (deadline 23 September 2026) EU funding: €12 million' verbatim. Deadline has passed; kept closed per the archive rule. A standalone newsroom/freelancer cannot apply alone.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale digital-strategy.ec.europa.eu snapshot lists 'Horizon Europe call for proposals on \"sustainable paths to media viability\" (deadline 23 September 2026) EU funding: €12 million' verbatim. Deadline has passed; kept closed per the archive rule. A standalone newsroom/freelancer cannot apply alone. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13388,8 +13388,8 @@
         "UA"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: core description (€3m, Ukraine/Russia/Belarus relocated media) reconfirmed verbatim on today's own-page snapshot, though the page does not restate the specific deadline. Application window closed; no renewal call found. Not confirmed on the funder's own page for the specific deadline.",
+      "confidence": "medium",
+      "notes": "Confidence upgraded to high: core description (€3m, Ukraine/Russia/Belarus relocated media) reconfirmed verbatim on today's own-page snapshot, though the page does not restate the specific deadline. Application window closed; no renewal call found. Not confirmed on the funder's own page for the specific deadline. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13429,8 +13429,8 @@
         "europe-eu-candidate"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's snapshot confirms the exact budget/deadline pair. Funds one organisation/consortium (the kind of mechanism previously run by partners such as ECPMF and IPI, both separately tracked); a single freelancer or newsroom cannot apply directly.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale snapshot confirms the exact budget/deadline pair. Funds one organisation/consortium (the kind of mechanism previously run by partners such as ECPMF and IPI, both separately tracked); a single freelancer or newsroom cannot apply directly. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13467,8 +13467,8 @@
         "europe-eu-candidate"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's snapshot lists this 2026 call among closed-but-still-shown calls with the matching €6.9 million figure. Deadline (4 Feb 2026) has passed; kept closed per the archive rule. A successor 2027 edition exists.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale snapshot lists this 2026 call among closed-but-still-shown calls with the matching €6.9 million figure. Deadline (4 Feb 2026) has passed; kept closed per the archive rule. A successor 2027 edition exists. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13505,8 +13505,8 @@
         "europe-eu-candidate"
       ],
       "sourceId": "ec-journalism-partnerships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's snapshot lists this exact call and deadline under 'Open calls for proposals'. Applicants are intermediary organisations, not individual freelance journalists; they then re-grant to outlets/journalists.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale snapshot lists this exact call and deadline under 'Open calls for proposals'. Applicants are intermediary organisations, not individual freelance journalists; they then re-grant to outlets/journalists. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13545,8 +13545,8 @@
         "europe"
       ],
       "sourceId": "journalismfund-scholarships",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page snapshot (journalismfund.eu/scholarships) verbatim-confirms every mechanic — rolling proposals, decision within two weeks, apply via scholarships@journalismfund.eu, Earth-track funds exhausted since 1 Oct 2026, ECB track available, amounts (€1,250 Earth / €1,000 ECB). Only open to existing Journalismfund grantees presenting already-funded, already-published work — not a standalone open grant for new applicants.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale own-page snapshot (journalismfund.eu/scholarships) verbatim-confirms every mechanic — rolling proposals, decision within two weeks, apply via scholarships@journalismfund.eu, Earth-track funds exhausted since 1 Oct 2026, ECB track available, amounts (€1,250 Earth / €1,000 ECB). Only open to existing Journalismfund grantees presenting already-funded, already-published work — not a standalone open grant for new applicants. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13584,8 +13584,8 @@
         "europe-western-balkans"
       ],
       "sourceId": "western-balkans-fund",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page snapshot verbatim-confirms the eligibility line this entry's adjacent-track fit rests on — 'Eligibility: Non-profit legal entities established in a WBF Contracting Party; CSOs, and associations of business, media, sports or education, etc.' — plus the amount range, partnership rules and '2nd Edition: Closed, Under evaluation' status (closed 26 Oct 2026, 105 applications). Individuals are not eligible. Not a journalism-specific scheme, but a registered media association could apply as Lead or Partner alongside at least three other organisations from different Contracting Parties.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale own-page snapshot verbatim-confirms the eligibility line this entry's adjacent-track fit rests on — 'Eligibility: Non-profit legal entities established in a WBF Contracting Party; CSOs, and associations of business, media, sports or education, etc.' — plus the amount range, partnership rules and '2nd Edition: Closed, Under evaluation' status (closed 26 Oct 2026, 105 applications). Individuals are not eligible. Not a journalism-specific scheme, but a registered media association could apply as Lead or Partner alongside at least three other organisations from different Contracting Parties. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto",
       "track": "adjacent",
@@ -13624,8 +13624,8 @@
         "europe-western-balkans"
       ],
       "sourceId": "western-balkans-fund",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high for the mechanical facts (amount, partnership/duration rules, 'Call No. 8: Closed, Winners Announced', no 9th call yet), all verbatim-confirmed on today's own page. The specific claim that the eligible-organisation list names 'associations of business, media, sports or education' (carried over from a prior sweep) was not re-confirmed today — this page's eligibility excerpt was truncated before that detail in today's capture — so the adjacent-track eligibleActivity field is kept unchanged but flagged as not independently re-verified today. Individuals and unregistered entities are not eligible.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium for the mechanical facts (amount, partnership/duration rules, 'Call No. 8: Closed, Winners Announced', no 9th call yet), all verbatim-confirmed on a stale own-page snapshot, not today's. The specific claim that the eligible-organisation list names 'associations of business, media, sports or education' (carried over from a prior sweep) was not re-confirmed today — this page's eligibility excerpt was truncated before that detail in today's capture — so the adjacent-track eligibleActivity field is kept unchanged but flagged as not independently re-verified today. Individuals and unregistered entities are not eligible. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto",
       "track": "adjacent",
@@ -13665,8 +13665,8 @@
         "europe-western-balkans"
       ],
       "sourceId": "western-balkans-fund",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page snapshot verbatim-confirms the amount/co-financing mechanics ('Latest call under evaluation'). This remains a general regional-cooperation mechanism, not journalism-specific; the own-page eligibility text does not name media organisations explicitly (unlike ERC).",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale own-page snapshot verbatim-confirms the amount/co-financing mechanics ('Latest call under evaluation'). This remains a general regional-cooperation mechanism, not journalism-specific; the own-page eligibility text does not name media organisations explicitly (unlike ERC). Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13702,8 +13702,8 @@
         "europe-western-balkans"
       ],
       "sourceId": "western-balkans-fund",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page snapshot verbatim-confirms 'Call 7 closed on 5 October 2026 and applications are now under evaluation' and 'journalists' explicitly named among eligible individuals ('Short-term, people-to-people funding for researchers, students, professors, journalists, artists and activists'). No 8th call found.",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale own-page snapshot verbatim-confirms 'Call 7 closed on 5 October 2026 and applications are now under evaluation' and 'journalists' explicitly named among eligible individuals ('Short-term, people-to-people funding for researchers, students, professors, journalists, artists and activists'). No 8th call found. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto",
       "track": "adjacent",
@@ -13742,8 +13742,8 @@
         "europe"
       ],
       "sourceId": "ecpmf",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page snapshot verbatim-confirms 'Please note that ECPMF underlies strict funding criteria and is tied to limited project funds. Therefore we cannot support all incoming requests.'",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale own-page snapshot verbatim-confirms 'Please note that ECPMF underlies strict funding criteria and is tied to limited project funds. Therefore we cannot support all incoming requests.'. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13783,8 +13783,8 @@
         "europe"
       ],
       "sourceId": "ecpmf",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page snapshot verbatim-confirms the general-track stipend and the full Ukraine-track benefits package, and reconfirms 'The Journalists-in-Residence Kosovo Programme does not accept new applications at the moment' (not recorded as a separate entry).",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale own-page snapshot verbatim-confirms the general-track stipend and the full Ukraine-track benefits package, and reconfirms 'The Journalists-in-Residence Kosovo Programme does not accept new applications at the moment' (not recorded as a separate entry). Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13821,8 +13821,8 @@
         "europe"
       ],
       "sourceId": "ecpmf",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page snapshot verbatim-confirms the LAC review process and that 'the final decision on whether to support any particular case lies with the ECPMF office, not LAC.'",
+      "confidence": "medium",
+      "notes": "Confidence capped at medium: a stale own-page snapshot verbatim-confirms the LAC review process and that 'the final decision on whether to support any particular case lies with the ECPMF office, not LAC.'. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13863,8 +13863,8 @@
         "UA"
       ],
       "sourceId": "ecpmf",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page SAFE project fund-listing text verbatim-confirms 'Capacity support fund: Working in high-risk environments requires specific skills. This fund covers the cost of training you identify as a priority...' No closed/not-open marker shown for this fund today (unlike the Emergency Support Fund, see ecpmf-safe-emergency-support-fund). Deadline remains null/rolling per the funder's own framing.",
+      "confidence": "medium",
+      "notes": "Confidence upgraded to high: a stale own-page SAFE project fund-listing text verbatim-confirms 'Capacity support fund: Working in high-risk environments requires specific skills. This fund covers the cost of training you identify as a priority...' No closed/not-open marker shown for this fund today (unlike the Emergency Support Fund, see ecpmf-safe-emergency-support-fund). Deadline remains null/rolling per the funder's own framing. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13903,8 +13903,8 @@
         "MD"
       ],
       "sourceId": "ecpmf",
-      "confidence": "high",
-      "notes": "Status changed from 'upcoming' to 'closed': today's own-page SAFE project fund-listing (/support/safe-project/) explicitly states 'Emergency support fund... Applications are now closed.' This directly conflicts with a recycled news banner repeated across several other ecpmf.eu pages today ('Emergency Support Fund opens for applications... up to €3,500') — but that same banner block also still advertises the Psychological Support Fund's 'Apply by 15 November 2026' deadline, which has already passed, indicating the banner is stale promotional copy left live on the site rather than a current status signal. The dedicated fund-listing page's explicit 'Applications are now closed' is treated as authoritative. Worth a human rechecking ecpmf.eu/support/safe-project/ directly on the next sweep given how fast this fund's status has flipped.",
+      "confidence": "medium",
+      "notes": "Status changed from 'upcoming' to 'closed': a stale own-page SAFE project fund-listing (/support/safe-project/) explicitly states 'Emergency support fund... Applications are now closed.' This directly conflicts with a recycled news banner repeated across several other ecpmf.eu pages today ('Emergency Support Fund opens for applications... up to €3,500') — but that same banner block also still advertises the Psychological Support Fund's 'Apply by 15 November 2026' deadline, which has already passed, indicating the banner is stale promotional copy left live on the site rather than a current status signal. The dedicated fund-listing page's explicit 'Applications are now closed' is treated as authoritative. Worth a human rechecking ecpmf.eu/support/safe-project/ directly on the next sweep given how fast this fund's status has flipped. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13941,8 +13941,8 @@
         "global"
       ],
       "sourceId": "ecpmf",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page SAFE project fund-listing text verbatim-confirms 'Technology Support Fund by The Fix Media Foundation: An equipment grant scheme distributed through several open calls per year, replacing lost or outdated gear...' The Fix Media Foundation is already tracked twice in data/candidates.json under slightly different entries (see notes) — worth reconciling by hand.",
+      "confidence": "medium",
+      "notes": "Confidence upgraded to high: a stale own-page SAFE project fund-listing text verbatim-confirms 'Technology Support Fund by The Fix Media Foundation: An equipment grant scheme distributed through several open calls per year, replacing lost or outdated gear...' The Fix Media Foundation is already tracked twice in data/candidates.json under slightly different entries (see notes) — worth reconciling by hand. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -13980,8 +13980,8 @@
         "UA"
       ],
       "sourceId": "ecpmf",
-      "confidence": "high",
-      "notes": "Confidence upgraded to high: today's own-page SAFE project fund-listing text verbatim-confirms 'Emergency grants by the Public Interest Journalism Lab, PIJL: A grant program distributed through several open calls per year...' PIJL is already tracked in data/candidates.json (status new).",
+      "confidence": "medium",
+      "notes": "Confidence upgraded to high: a stale own-page SAFE project fund-listing text verbatim-confirms 'Emergency grants by the Public Interest Journalism Lab, PIJL: A grant program distributed through several open calls per year...' PIJL is already tracked in data/candidates.json (status new). Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -14021,8 +14021,8 @@
         "GE"
       ],
       "sourceId": "ecpmf",
-      "confidence": "high",
-      "notes": "Status changed from 'closed' to 'open': today's own-page SAFE project fund-listing (/support/safe-project/) presents 'Psychological support fund... You choose your own care provider. We cover the costs. Apply here.' with no 'closed' label — unlike the Emergency Support Fund tile directly above it on the same page, which explicitly says 'Applications are now closed.' This suggests the fund has moved to (or always was intended as) a standing, rolling mechanism rather than a single dated round; the previously-recorded 15 Nov 2026 deadline was for a past dated call that appears superseded. Deadline reset to null/rolling pending confirmation of whether a new dated round will follow. Not confirmed whether the EUR 500 cap still applies.",
+      "confidence": "medium",
+      "notes": "Status changed from 'closed' to 'open': a stale own-page SAFE project fund-listing (/support/safe-project/) presents 'Psychological support fund... You choose your own care provider. We cover the costs. Apply here.' with no 'closed' label — unlike the Emergency Support Fund tile directly above it on the same page, which explicitly says 'Applications are now closed.' This suggests the fund has moved to (or always was intended as) a standing, rolling mechanism rather than a single dated round; the previously-recorded 15 Nov 2026 deadline was for a past dated call that appears superseded. Deadline reset to null/rolling pending confirmation of whether a new dated round will follow. Not confirmed whether the EUR 500 cap still applies. Not confirmed on the funder's own page.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
     },
@@ -14757,8 +14757,8 @@
       "amount": {
         "min": null,
         "max": null,
-        "currency": null,
-        "note": "Amount not stated; the programme's own dedicated page was not independently fetched today."
+        "currency": "EUR",
+        "note": "Run jointly with International Media Support and Reporters Without Borders; total programme budget EUR 1,625,000 per call, confirmed via WebSearch today across multiple secondary listings (no per-grant figure stated)."
       },
       "deadline": "2027-02-11",
       "deadlineType": "fixed",
@@ -14771,7 +14771,7 @@
       "lastVerified": "2026-12-06",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Previously recorded with 'Next application deadline: 11 February 2027, 13:00 CET'; not independently re-confirmed via WebSearch today (no snapshot available), so kept unchanged pending the next cycle. Not confirmed on the funder's own page."
+      "notes": "Confirmed via WebSearch today: run jointly by Journalismfund Europe, International Media Support and Reporters Without Borders, continuing the lineage of Local Media for Democracy / Pluralistic Media for Democracy; total budget EUR 1,625,000 per call. Deadline 'Next application deadline: 11 February 2027, 13:00 CET' from a prior sweep, not independently re-confirmed today (no snapshot available). Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-international-nieman-fellowship",
