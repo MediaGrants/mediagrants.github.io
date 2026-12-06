@@ -1,6 +1,6 @@
 {
-  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json \u2014 an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-06T04:30:00.000Z",
+  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
+  "generatedAt": "2026-12-06T00:00:00.000Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -153,9 +153,9 @@
       "status": "new"
     },
     {
-      "name": "Fundaci\u00f3n Avina",
+      "name": "Fundación Avina",
       "url": "https://www.avina.net/",
-      "why": "Latin American foundation that co-funds Fundaci\u00f3n Gabo's investigative-journalism grants on sustainable-development themes.",
+      "why": "Latin American foundation that co-funds Fundación Gabo's investigative-journalism grants on sustainable-development themes.",
       "seenAt": [
         "fundacion-gabo"
       ],
@@ -189,7 +189,7 @@
       "status": "new"
     },
     {
-      "name": "Reflecta F\u00f6rdermittelkompass",
+      "name": "Reflecta Fördermittelkompass",
       "url": "https://foerdermittelkompass.reflecta.org/",
       "why": "A German funding database that aggregates media/journalism grant and scholarship listings not otherwise indexed by the existing aggregator sources.",
       "seenAt": [
@@ -265,9 +265,9 @@
       "status": "new"
     },
     {
-      "name": "The Fix Media Foundation \u2014 Technology Support Fund",
+      "name": "The Fix Media Foundation — Technology Support Fund",
       "url": "https://www.thefix.foundation/",
-      "why": "Runs an equipment grant scheme replacing lost or outdated gear for journalists working in frontline or high-risk areas in Ukraine/Eastern Europe. Note: a separate URL from the already-tracked 'thefix.media' source (The Fix media innovation programmes) \u2014 may be a related but distinct foundation entity worth checking.",
+      "why": "Runs an equipment grant scheme replacing lost or outdated gear for journalists working in frontline or high-risk areas in Ukraine/Eastern Europe. Note: a separate URL from the already-tracked 'thefix.media' source (The Fix media innovation programmes) — may be a related but distinct foundation entity worth checking.",
       "seenAt": [
         "ecpmf",
         "thefix"
@@ -384,7 +384,7 @@
     {
       "name": "European Media and Information Fund (EMIF)",
       "url": "https://gulbenkian.pt/emifund/grants/",
-      "why": "Gulbenkian-hosted fund running open calls for media literacy, disinformation research and journalism-adjacent projects across Europe; surfaced again while researching open-information-partnership. Not verified in depth \u2014 flagged for a future dedicated check.",
+      "why": "Gulbenkian-hosted fund running open calls for media literacy, disinformation research and journalism-adjacent projects across Europe; surfaced again while researching open-information-partnership. Not verified in depth — flagged for a future dedicated check.",
       "seenAt": [
         "eea-grants",
         "weekly-discovery",
@@ -423,7 +423,7 @@
     {
       "name": "Climate Justice Resilience Fund (CJRF)",
       "url": "https://www.cjrfund.org/",
-      "why": "Explicitly funds documentation, journalism, oral histories and visual storytelling as part of its climate-justice grantmaking to frontline communities \u2014 a much closer match to the 'climate-justice-resilience' source's own name and stated purpose than the currently configured ClimateWorks Foundation URL, which is invitation-only and unrelated to media. Worth tracking as its own source.",
+      "why": "Explicitly funds documentation, journalism, oral histories and visual storytelling as part of its climate-justice grantmaking to frontline communities — a much closer match to the 'climate-justice-resilience' source's own name and stated purpose than the currently configured ClimateWorks Foundation URL, which is invitation-only and unrelated to media. Worth tracking as its own source.",
       "seenAt": [
         "climate-justice-resilience"
       ],
@@ -433,7 +433,7 @@
       "status": "new"
     },
     {
-      "name": "FRIDA \u2014 The Young Feminist Fund",
+      "name": "FRIDA — The Young Feminist Fund",
       "url": "https://youngfeministfund.org/",
       "why": "Global feminist fund listed on Global Fund for Women's own funder-resources page; young-feminist-led groups doing storytelling/media work could plausibly fit the adjacent track.",
       "seenAt": [
@@ -514,7 +514,7 @@
     {
       "name": "UN Trust Fund to End Violence against Women and Girls (UNTF)",
       "url": "https://untf.unwomen.org/en",
-      "why": "The actual grant-making body behind UN Women's largest civil-society calls for proposals (four-year core/flexible grants, up to ~USD 20M per round across two cohorts) \u2014 a more useful source URL than sources.json's current un-women procurement page, which is for vendor procurement, not grants.",
+      "why": "The actual grant-making body behind UN Women's largest civil-society calls for proposals (four-year core/flexible grants, up to ~USD 20M per round across two cohorts) — a more useful source URL than sources.json's current un-women procurement page, which is for vendor procurement, not grants.",
       "seenAt": [
         "un-women"
       ],
@@ -562,7 +562,7 @@
     {
       "name": "Digital Whistleblowing Fund (Hermes Center / Renewable Freedom Foundation)",
       "url": "https://www.whistleblowingfund.org/",
-      "why": "Micro-grants of up to \u20ac3,000 plus IT/advisory support for investigative-journalism groups and human-rights grassroots organisations starting secure digital whistleblowing initiatives, requiring endorsement by a partner such as ICIJ, OCCRP or Transparency International.",
+      "why": "Micro-grants of up to €3,000 plus IT/advisory support for investigative-journalism groups and human-rights grassroots organisations starting secure digital whistleblowing initiatives, requiring endorsement by a partner such as ICIJ, OCCRP or Transparency International.",
       "seenAt": [
         "gijn-grants"
       ],
@@ -585,7 +585,7 @@
       "status": "new"
     },
     {
-      "name": "CIJI \u2014 Collaborative and Investigative Journalism Initiative",
+      "name": "CIJI — Collaborative and Investigative Journalism Initiative",
       "url": "https://www.ciji.info/",
       "why": "EU-funded consortium (partner: Free Press Unlimited) coordinating cross-border investigative journalism grant calls, e.g. the 2026 'cross-border investigations on the impact of AI' grants; may run further calls independently of Free Press Unlimited's own listing.",
       "seenAt": [
@@ -597,7 +597,7 @@
       "status": "new"
     },
     {
-      "name": "E3J \u2014 European Excellence Exchange in Journalism",
+      "name": "E3J — European Excellence Exchange in Journalism",
       "url": "https://www.e3j.eu/",
       "why": "EU-funded project (partner: Free Press Unlimited) that has run small production-grant calls (e.g. EUR 10,000 grants for cross-border stories on climate, migration and public health); last known round closed September 2024, current cycle status unconfirmed.",
       "seenAt": [
@@ -659,9 +659,9 @@
       "status": "new"
     },
     {
-      "name": "Slovak Agency for International Development Cooperation (SlovakAid) \u2014 Small Grants Serbia",
+      "name": "Slovak Agency for International Development Cooperation (SlovakAid) — Small Grants Serbia",
       "url": "https://slovakaid.sk/en/",
-      "why": "Bilateral-embassy-style small-grants programme (up to \u20ac10,000, civil society/governance themes) surfaced while researching UK Embassy Belgrade funding, similar in shape to the AU/US/UK embassy sources already tracked but not itself in the registry.",
+      "why": "Bilateral-embassy-style small-grants programme (up to €10,000, civil society/governance themes) surfaced while researching UK Embassy Belgrade funding, similar in shape to the AU/US/UK embassy sources already tracked but not itself in the registry.",
       "seenAt": [
         "uk-embassy-belgrade",
         "ch-embassy-serbia"
@@ -674,7 +674,7 @@
     {
       "name": "EU Citizens, Equality, Rights and Values Programme (CERV)",
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/cerv",
-      "why": "A distinct EU funding programme from Creative Europe; its CERV-2026-CITIZENS-CIV-ENGAGEMENT-DISINFOFIMI topic funds citizen-engagement work countering disinformation/FIMI (EUR 10M sub-budget), though its own eligible-applicant language does not clearly name news media as a target group \u2014 worth judging as an adjacent-track source on its own terms in a future sweep.",
+      "why": "A distinct EU funding programme from Creative Europe; its CERV-2026-CITIZENS-CIV-ENGAGEMENT-DISINFOFIMI topic funds citizen-engagement work countering disinformation/FIMI (EUR 10M sub-budget), though its own eligible-applicant language does not clearly name news media as a target group — worth judging as an adjacent-track source on its own terms in a future sweep.",
       "seenAt": [
         "eu-funding-portal"
       ],
@@ -725,7 +725,7 @@
     {
       "name": "Black Sea Trust for Regional Cooperation (German Marshall Fund)",
       "url": "https://www.gmfus.org/democracy/black-sea-trust-regional-cooperation",
-      "why": "Runs recurring calls for proposals and travel grants strengthening civil society and regional cooperation across the Black Sea region (Armenia, Azerbaijan, Bulgaria, Georgia, Moldova, Romania, T\u00fcrkiye, Ukraine) \u2014 squarely in OIP's own beat but not currently tracked.",
+      "why": "Runs recurring calls for proposals and travel grants strengthening civil society and regional cooperation across the Black Sea region (Armenia, Azerbaijan, Bulgaria, Georgia, Moldova, Romania, Türkiye, Ukraine) — squarely in OIP's own beat but not currently tracked.",
       "seenAt": [
         "open-information-partnership"
       ],
@@ -737,7 +737,7 @@
     {
       "name": "European Fact-Checking Standards Network (EFCSN)",
       "url": "https://efcsn.com/",
-      "why": "Runs 'Innovation Grants' funding technical tools and disinformation interventions for European fact-checking organisations \u2014 a direct media/verification funder in the information-integrity space OIP covers, missing from the registry.",
+      "why": "Runs 'Innovation Grants' funding technical tools and disinformation interventions for European fact-checking organisations — a direct media/verification funder in the information-integrity space OIP covers, missing from the registry.",
       "seenAt": [
         "open-information-partnership",
         "weekly-discovery",
@@ -847,7 +847,7 @@
       "status": "new"
     },
     {
-      "name": "Inspirit Foundation \u2014 Journalism Futures Fund",
+      "name": "Inspirit Foundation — Journalism Futures Fund",
       "url": "https://inspiritfoundation.org/journalism-futures-fund/",
       "why": "New CAD 3.15 million pooled fund (with the Euphrosine, McConnell and Sonor foundations) giving three-year grants to small independent Canadian newsrooms serving underrepresented communities.",
       "seenAt": [
@@ -860,7 +860,7 @@
       "evidence": "Inspirit Foundation's own announcement (inspiritfoundation.org, Sept 2025 launch, Feb 2026 inaugural winners) and futureofgood.co coverage of the four-foundation pooled fund. Read October 2026."
     },
     {
-      "name": "The Fund for American Studies (TFAS) \u2014 Journalism Excellence Fellowship",
+      "name": "The Fund for American Studies (TFAS) — Journalism Excellence Fellowship",
       "url": "https://tfas.org/programs/center-for-excellence-in-journalism/journalism-excellence-fellowship/",
       "why": "New 2026 fellowship placing early-career journalists for 9-12 months in US newsrooms including The Washington Post, The Boston Globe, The Economist and The Dispatch.",
       "seenAt": [
@@ -1152,7 +1152,7 @@
       "status": "new"
     },
     {
-      "name": "Open Society Institute \u2013 Sofia (OSI-Sofia)",
+      "name": "Open Society Institute – Sofia (OSI-Sofia)",
       "url": "https://osf.bg/en/",
       "why": "A regional OSF national entity running its own Europe-specific (Bulgaria, Croatia, Greece, Hungary, Slovenia) media-resilience call, distinct from the global Open Society Foundations programme already tracked as the 'osf' source.",
       "seenAt": [
@@ -1188,7 +1188,7 @@
       "status": "new"
     },
     {
-      "name": "Goethe-Institut \u2014 Innovation. Media. Minds. (EU-funded Western Balkans media grants)",
+      "name": "Goethe-Institut — Innovation. Media. Minds. (EU-funded Western Balkans media grants)",
       "url": "https://www.goethe.de/",
       "why": "EU-funded media grants (up to EUR 30,000, projects up to 8 months) for independent media across Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia, run by Goethe-Institut with DW Akademie; the current round closed 18 September 2025, found while searching for a successor to eu-delegation-serbia's closed media call.",
       "seenAt": [
@@ -1201,7 +1201,7 @@
       "status": "new"
     },
     {
-      "name": "GIZ / DW Akademie \u2014 Sustain Media (EU & BMZ-funded Western Balkans media grants)",
+      "name": "GIZ / DW Akademie — Sustain Media (EU & BMZ-funded Western Balkans media grants)",
       "url": "https://www.giz.de/en/html/index.html",
       "why": "EU and German BMZ-funded grants (EUR 10,000-80,000) to establish Media Resource Centers supporting small/local media outlets in Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia; the most recent round's deadline (15 March 2026) has passed, found while searching for a successor to eu-delegation-serbia's closed media call.",
       "seenAt": [
@@ -1216,9 +1216,9 @@
       "status": "new"
     },
     {
-      "name": "EU Civil Society Facility and Media Programme (Western Balkans & T\u00fcrkiye, 2025-2027 multiannual action plan)",
+      "name": "EU Civil Society Facility and Media Programme (Western Balkans & Türkiye, 2025-2027 multiannual action plan)",
       "url": "https://enlargement.ec.europa.eu/",
-      "why": "A regional EU multi-country mechanism for civil-society and media grants covering the Western Balkans (including Serbia) and T\u00fcrkiye under a financing decision adopted June 2025 for 2025-2027; no confirmed Serbia-specific call date found yet, so worth re-checking in future sweeps.",
+      "why": "A regional EU multi-country mechanism for civil-society and media grants covering the Western Balkans (including Serbia) and Türkiye under a financing decision adopted June 2025 for 2025-2027; no confirmed Serbia-specific call date found yet, so worth re-checking in future sweeps.",
       "seenAt": [
         "eu-delegation-serbia",
         "eu-civil-society-facility"
@@ -1229,9 +1229,9 @@
       "status": "new"
     },
     {
-      "name": "European Fund for the Balkans (EFB) \u2014 Engaged Democracy Initiative / Opportunity & Innovation Grants",
+      "name": "European Fund for the Balkans (EFB) — Engaged Democracy Initiative / Opportunity & Innovation Grants",
       "url": "https://balkanfund.org/",
-      "why": "Independent regional grantmaker covering the Western Balkans (including Serbia); its listings include small regional investigative-journalism grants (deadline already passed) and 'Opportunity & Innovation Grants' tagged for media & journalism with an aggregator-reported but unverified deadline of 2 November 2026 \u2014 worth checking directly on the funder's own site.",
+      "why": "Independent regional grantmaker covering the Western Balkans (including Serbia); its listings include small regional investigative-journalism grants (deadline already passed) and 'Opportunity & Innovation Grants' tagged for media & journalism with an aggregator-reported but unverified deadline of 2 November 2026 — worth checking directly on the funder's own site.",
       "seenAt": [
         "eu-delegation-serbia",
         "balkan-trust"
@@ -1271,7 +1271,7 @@
     {
       "name": "MEdIA-Lit",
       "url": "https://media.cgo-cce.org/",
-      "why": "Media-literacy and local-media grant programme for Western Balkans CSOs and outlets, run by the Center for Civic Cooperation (CGO), surfaced while researching the EU's Western Balkans/T\u00fcrkiye Civil Society Facility and Media Programme.",
+      "why": "Media-literacy and local-media grant programme for Western Balkans CSOs and outlets, run by the Center for Civic Cooperation (CGO), surfaced while researching the EU's Western Balkans/Türkiye Civil Society Facility and Media Programme.",
       "seenAt": [
         "eu-civil-society-facility"
       ],
@@ -1355,7 +1355,7 @@
     {
       "name": "Prague Civil Society Centre",
       "url": "https://www.praguecivilsociety.org/",
-      "why": "Leads the EU-funded Free Media Hub EAST / Media Freedom Hub re-granting consortium and runs its own direct media grants (average ~\u20ac64,000) for independent outlets across Eastern Europe, the South Caucasus and Central Asia.",
+      "why": "Leads the EU-funded Free Media Hub EAST / Media Freedom Hub re-granting consortium and runs its own direct media grants (average ~€64,000) for independent outlets across Eastern Europe, the South Caucasus and Central Asia.",
       "seenAt": [
         "ec-journalism-partnerships"
       ],
@@ -1401,7 +1401,7 @@
       "status": "new"
     },
     {
-      "name": "Investigative Reporters and Editors (IRE) \u2014 Freelance Fellowship",
+      "name": "Investigative Reporters and Editors (IRE) — Freelance Fellowship",
       "url": "https://www.ire.org/training/fellowships/",
       "why": "Surfaced via WebSearch while researching IREX (a different, similarly-named organisation); IRE's 2026 Freelance Fellowship offers up to US$4,000 for independent investigative reporting projects and does not appear to be tracked elsewhere in this sweep.",
       "seenAt": [
@@ -1514,7 +1514,7 @@
     {
       "name": "Tinker Foundation",
       "url": "https://www.tinker.org/",
-      "why": "US-based foundation that co-funds Fundaci\u00f3n Gabo's Latin American solutions-journalism labs and the drug-policy narratives fund; may run its own applicable grant programmes worth checking separately.",
+      "why": "US-based foundation that co-funds Fundación Gabo's Latin American solutions-journalism labs and the drug-policy narratives fund; may run its own applicable grant programmes worth checking separately.",
       "seenAt": [
         "fundacion-gabo"
       ],
@@ -1524,9 +1524,9 @@
       "status": "new"
     },
     {
-      "name": "European Journalism Fellowships (Freie Universit\u00e4t Berlin)",
+      "name": "European Journalism Fellowships (Freie Universität Berlin)",
       "url": "https://www.polsoz.fu-berlin.de/en/kommwiss/institut/ejf/index.html",
-      "why": "A ten-month, FU-Berlin-hosted journalism fellowship (guest-student status, access to lectures/libraries) co-funded by several donors including the Heinrich B\u00f6ll Foundation, distinct from the boell.de/boell.org-run Transatlantic Media Fellowship already tracked.",
+      "why": "A ten-month, FU-Berlin-hosted journalism fellowship (guest-student status, access to lectures/libraries) co-funded by several donors including the Heinrich Böll Foundation, distinct from the boell.de/boell.org-run Transatlantic Media Fellowship already tracked.",
       "seenAt": [
         "heinrich-boell"
       ],
@@ -1550,7 +1550,7 @@
     {
       "name": "International Journalists' Programmes (IJP)",
       "url": "https://ijp.org/en/programmes/",
-      "why": "Runs recurring German-Northern European and German-British (Weidenfeld) journalist exchange fellowships, each with a \u20ac3,800 scholarship.",
+      "why": "Runs recurring German-Northern European and German-British (Weidenfeld) journalist exchange fellowships, each with a €3,800 scholarship.",
       "seenAt": [
         "gfmd-fellowships",
         "gfmd-fundings"
@@ -1589,7 +1589,7 @@
     {
       "name": "Local News Fund (UK Department for Culture, Media and Sport)",
       "url": "https://www.gov.uk/government/news/local-journalism-to-benefit-from-new-government-funding-to-reach-new-audiences",
-      "why": "UK government fund under the 'Amplify' Local Media Action Plan, giving local newspapers, online publishers and independent local TV/radio in England and Wales grants of up to \u00a3125,000 (plus a separate infrastructure stream up to \u00a3275,000) to move to sustainable digital models, with \u00a36m available in 2026/27 and up to \u00a36m more in 2027/28.",
+      "why": "UK government fund under the 'Amplify' Local Media Action Plan, giving local newspapers, online publishers and independent local TV/radio in England and Wales grants of up to £125,000 (plus a separate infrastructure stream up to £275,000) to move to sustainable digital models, with £6m available in 2026/27 and up to £6m more in 2027/28.",
       "seenAt": [
         "weekly-discovery"
       ],
@@ -1602,7 +1602,7 @@
     {
       "name": "Digital News Transformation Fund (AIP / Google, South Africa)",
       "url": "https://aip.org.za/fund",
-      "why": "South African fund (R114 million over three years) run by the Association of Independent Publishers with Google, administered by Tshikululu Social Investments, giving project-based digital-transformation grants \u2014 including a dedicated 'Ignite' tier of R100,000 grants for early-stage publishers \u2014 to small, local and independent South African news publishers.",
+      "why": "South African fund (R114 million over three years) run by the Association of Independent Publishers with Google, administered by Tshikululu Social Investments, giving project-based digital-transformation grants — including a dedicated 'Ignite' tier of R100,000 grants for early-stage publishers — to small, local and independent South African news publishers.",
       "seenAt": [
         "weekly-discovery"
       ],
@@ -1761,7 +1761,7 @@
       "status": "new"
     },
     {
-      "name": "UNDP \u2014 ReLOaD3 (Regional Programme on Local Democracy in the Western Balkans 3)",
+      "name": "UNDP — ReLOaD3 (Regional Programme on Local Democracy in the Western Balkans 3)",
       "url": "https://www.undp.org/serbia/projects/regional-programme-local-democracy-western-balkans-3-reload3",
       "why": "An EU-funded, UNDP-implemented local-grants mechanism that runs annual CSO calls (USD 5,000-15,000 per project) through partner municipalities in Serbia (and other Western Balkans countries); found while searching for current Serbia grant calls, and this specific UNDP/EU mechanism is not represented in sources.json (the EU Delegation to Serbia entry is a different, broader funding line).",
       "seenAt": [
@@ -1787,7 +1787,7 @@
     {
       "name": "Ethics and Excellence in Journalism Foundation",
       "url": "https://ethicsandexcellence.org/",
-      "why": "A US journalism grant funder (2026 call ran 6 Jul\u201321 Aug 2026, now closed) surfacing in aggregator search results; not a tracked source.",
+      "why": "A US journalism grant funder (2026 call ran 6 Jul–21 Aug 2026, now closed) surfacing in aggregator search results; not a tracked source.",
       "seenAt": [
         "journalismgrants"
       ],
@@ -1797,7 +1797,7 @@
       "status": "new"
     },
     {
-      "name": "Society of Environmental Journalists (SEJ) \u2014 Fund for Investigative/Environmental Journalism",
+      "name": "Society of Environmental Journalists (SEJ) — Fund for Investigative/Environmental Journalism",
       "url": "https://www.sej.org/initiatives/fund-environmental-journalism",
       "why": "A US-based environmental-journalism grant funder offering up to $3,500 for independent/staff journalists; repeatedly surfaces alongside tracked aggregators but has no dedicated source of its own.",
       "seenAt": [
@@ -1835,7 +1835,7 @@
       "status": "new"
     },
     {
-      "name": "Council on Foreign Relations (CFR) \u2014 Edward R. Murrow Press Fellowship",
+      "name": "Council on Foreign Relations (CFR) — Edward R. Murrow Press Fellowship",
       "url": "https://www.cfr.org/fellowships/edward-r-murrow-press-fellowship",
       "why": "A US$100,000, ten-month in-residence fellowship for US foreign-affairs journalists/editors; a stale, undated listing is still syndicated on ijnet.org with no confirmed current-cycle deadline.",
       "seenAt": [
@@ -1896,9 +1896,9 @@
       "status": "new"
     },
     {
-      "name": "Coimisi\u00fan na Me\u00e1n \u2014 Journalism Schemes",
+      "name": "Coimisiún na Meán — Journalism Schemes",
       "url": "https://www.cnam.ie/",
-      "why": "Ireland's media and online-safety regulator runs recurring journalism funding schemes (Local Democracy, Courts Reporting and a newer News Reporting Scheme), awarding over \u20ac10 million a year to Irish newsrooms and freelance journalists, plus a dedicated fact-checking/anti-disinformation training strand opened in 2026.",
+      "why": "Ireland's media and online-safety regulator runs recurring journalism funding schemes (Local Democracy, Courts Reporting and a newer News Reporting Scheme), awarding over €10 million a year to Irish newsrooms and freelance journalists, plus a dedicated fact-checking/anti-disinformation training strand opened in 2026.",
       "seenAt": [
         "weekly-discovery"
       ],
@@ -1906,10 +1906,10 @@
       "lastSeen": "2026-11-01",
       "timesSeen": 1,
       "status": "new",
-      "evidence": "cnam.ie's own Journalism Schemes pages and radiotoday.ie/southeastradio.ie coverage of the August 2025 \u20ac10m scheme opening and a January 2026 announcement of over \u20ac15m in further funding; also educationawards.ie/cnam.ie on a July 2026 fact-checking and anti-disinformation training call. Read November 2026."
+      "evidence": "cnam.ie's own Journalism Schemes pages and radiotoday.ie/southeastradio.ie coverage of the August 2025 €10m scheme opening and a January 2026 announcement of over €15m in further funding; also educationawards.ie/cnam.ie on a July 2026 fact-checking and anti-disinformation training call. Read November 2026."
     },
     {
-      "name": "Pacific Islands News Association (PINA) \u2014 J-PACT Media Anti-Corruption",
+      "name": "Pacific Islands News Association (PINA) — J-PACT Media Anti-Corruption",
       "url": "https://pina.com.fj/",
       "why": "Regional Pacific journalists' association running J-PACT, a media anti-corruption reporting fund for Pacific journalists, implemented with UNODC and financed by the New Zealand Aid Programme.",
       "seenAt": [
@@ -1984,7 +1984,7 @@
       "status": "new"
     },
     {
-      "name": "Dart Center for Journalism and Trauma / Global Center for Journalism and Trauma (GCJT) \u2014 Ochberg Fellowship",
+      "name": "Dart Center for Journalism and Trauma / Global Center for Journalism and Trauma (GCJT) — Ochberg Fellowship",
       "url": "https://dartcenter.org",
       "why": "Runs its own annual Ochberg Fellowship (a week-long trauma-reporting seminar at Columbia University, open to staff and freelance journalists with 5+ years' experience, covering travel/lodging/meals), encountered as the partner organisation behind IWMF's Journalist Trauma Support Network, but not itself tracked as a source; current application cycle/site now also operates under gcjt.org.",
       "seenAt": [
@@ -2020,7 +2020,7 @@
       "status": "new"
     },
     {
-      "name": "ANEM \u2014 Association of Independent Electronic Media (Local Media Support Program)",
+      "name": "ANEM — Association of Independent Electronic Media (Local Media Support Program)",
       "url": "https://anem.org.rs/en/strane/javni-poziv-za-program-podrske-lokalnim-medijima-u-srbiji",
       "why": "EU-funded 'Media Strategy Tailored to Citizens (2026-2031)' program running an open call for local Serbian media support, surfaced while researching eu-mogucnosti; not itself a tracked source.",
       "seenAt": [
@@ -2057,9 +2057,9 @@
       "status": "new"
     },
     {
-      "name": "Communication Foundation \u2014 Climate Communication Fund",
+      "name": "Communication Foundation — Climate Communication Fund",
       "url": "https://communicationfoundation.org/climate-communication-fund",
-      "why": "Runs a recurring EUR 10,000 grant explicitly open to climate-focused civil society organisations, and per at least one call text, freelance journalists/writers and media startups, for climate communications capacity-building \u2014 a plausible adjacent-track media funder not currently tracked.",
+      "why": "Runs a recurring EUR 10,000 grant explicitly open to climate-focused civil society organisations, and per at least one call text, freelance journalists/writers and media startups, for climate communications capacity-building — a plausible adjacent-track media funder not currently tracked.",
       "seenAt": [
         "european-climate-foundation"
       ],
@@ -2069,7 +2069,7 @@
       "status": "new"
     },
     {
-      "name": "Doc Society \u2014 Climate Story Fund",
+      "name": "Doc Society — Climate Story Fund",
       "url": "https://docsociety.org/",
       "why": "Offers grants up to USD 125,000 to independent nonfiction/documentary storytellers on climate themes (2026 round deadline 6 July 2026, already closed); a recurring programme that could suit documentary journalists if it reopens.",
       "seenAt": [
@@ -2118,7 +2118,7 @@
       "status": "new"
     },
     {
-      "name": "EU Delegation to Serbia \u2014 Support to the Independent Media Sector in Serbia",
+      "name": "EU Delegation to Serbia — Support to the Independent Media Sector in Serbia",
       "url": "https://www.euro-access.eu/en/calls/1235/Support-to-the-independent-media-sector-in-Serbia",
       "why": "A recurring EU Delegation call (EuropeAid/185600/DD/ACT/RS) funding Serbian independent media organisations directly (grants cited around EUR 250,000-500,000); 2026 round's deadline was 31 March 2026 (closed) and a guideline document references a further 'Civil Society and Media 2026-2027 (allocation 2027)' tranche. Likely carried on eumogucnosti.rs per that source's own note about EU Delegation calls, but could not confirm it listed there in today's search; a dedicated 'eu-delegation-serbia' source already exists in sources.json and may already cover it.",
       "seenAt": [
@@ -2130,7 +2130,7 @@
       "status": "new"
     },
     {
-      "name": "Innovation. Media. Minds (IMM) \u2014 Western Balkans independent media support",
+      "name": "Innovation. Media. Minds (IMM) — Western Balkans independent media support",
       "url": "https://www.eeas.europa.eu/delegations/montenegro/poziv-za-prijave-finansijska-podr%C5%A1ka-za-nezavisne-medije-i-medijske-organizacije-zapadnog-balkana_me",
       "why": "An EU-backed programme funding independent media organisations across the Western Balkans (including Serbia); search results show it opening a second call for applications. Not currently in sources.json; a clearly media-eligible funder worth adding as its own source.",
       "seenAt": [
@@ -2142,7 +2142,7 @@
       "status": "new"
     },
     {
-      "name": "Coalition for Media Freedom (NUNS et al.) \u2014 Local Media Support Programme / 'Medijska strategija po meri gra\u0111ana 2026-2031'",
+      "name": "Coalition for Media Freedom (NUNS et al.) — Local Media Support Programme / 'Medijska strategija po meri građana 2026-2031'",
       "url": "https://anem.org.rs/en/strane/javni-poziv-za-program-podrske-lokalnim-medijima-u-srbiji",
       "why": "A Serbian local-media grant programme run by the NUNS-led Coalition for Media Freedom, found via general search while looking for eumogucnosti.rs media calls; could not confirm it is actually listed on eumogucnosti.rs itself, so left unrecorded as a grant, but it funds local newsroom reporting projects directly and could be its own source.",
       "seenAt": [
@@ -2242,7 +2242,7 @@
     {
       "name": "EU National Resource Centre for Civil Society Organizations in Serbia",
       "url": "https://proposia.ai/open-calls/eu-national-resource-center-for-civil-society-organizations-in-serbia-7c724e",
-      "why": "A new EU Delegation to Serbia call (EuropeAid/186165/DD/ACT/RS, deadline 5 Oct 2026, now closed) funded under a newly-named 'Action Fiche for Civil Society and Media 2026-2027' \u2014 the Action Fiche's name suggests a future media-specific round from the same funding line may follow; worth re-checking under eu-delegation-serbia in a future sweep.",
+      "why": "A new EU Delegation to Serbia call (EuropeAid/186165/DD/ACT/RS, deadline 5 Oct 2026, now closed) funded under a newly-named 'Action Fiche for Civil Society and Media 2026-2027' — the Action Fiche's name suggests a future media-specific round from the same funding line may follow; worth re-checking under eu-delegation-serbia in a future sweep.",
       "seenAt": [
         "eu-delegation-serbia"
       ],
@@ -2264,7 +2264,7 @@
       "status": "new"
     },
     {
-      "name": "GIZ \u2014 Media Resource Centers (Western Balkans)",
+      "name": "GIZ — Media Resource Centers (Western Balkans)",
       "url": "https://www.giz.de/en/call-project-proposals-establishment-media-resource-centers-support-small-and-local-media-outlets-0",
       "why": "A call to establish media resource centres supporting small and local Western Balkan outlets, grants EUR 10,000-80,000 (up to 15 grants); surfaced while searching for Open Information Partnership content, as a plausible adjacent/media funder for the region not currently in sources.json.",
       "seenAt": [
@@ -2421,7 +2421,7 @@
       "status": "new"
     },
     {
-      "name": "British Council Serbia \u2014 \"Media for Change\" (UK CSSF/ISF-funded)",
+      "name": "British Council Serbia — \"Media for Change\" (UK CSSF/ISF-funded)",
       "url": "https://www.britishcouncil.rs/en/programmes/society/media-for-change",
       "why": "A UK government (Conflict, Stability and Security Fund / now Integrated Security Fund)-funded grants programme delivered by British Council for independent media outlets and journalists in Serbia and the wider Western Balkans, aimed at disinformation resilience and fact-checked content. Surfaced repeatedly while researching uk-embassy-belgrade; confirmed not present in data/sources.json. This may be the more productive thing to track for UK media funding in Serbia, since the embassy's own gov.uk news page carries no dedicated grants listing.",
       "seenAt": [
@@ -2433,7 +2433,7 @@
       "status": "new"
     },
     {
-      "name": "NIAS \u2013 Netherlands Institute for Advanced Study (Safe Haven Fellowship)",
+      "name": "NIAS – Netherlands Institute for Advanced Study (Safe Haven Fellowship)",
       "url": "https://nias.knaw.nl/",
       "why": "Dutch academic institute running a Safe Haven Fellowship with one place per semester reserved for journalists/writers/artists whose work or safety is at risk; surfaced via the gijn-grants aggregator rather than its own dedicated source entry.",
       "seenAt": [
@@ -2445,9 +2445,9 @@
       "status": "new"
     },
     {
-      "name": "Glen Nelson Center at American Public Media Group \u2014 Next Challenge for Media & Journalism",
+      "name": "Glen Nelson Center at American Public Media Group — Next Challenge for Media & Journalism",
       "url": "https://thenextchallenge.com/",
-      "why": "Annual funding competition for early-stage US media/journalism startups (~$200-250k pool, 2026 round), co-funded by Knight/MacArthur/McKnight but administered separately from Knight Foundation; borderline prize/competition structure (applicants pitch, winners are selected) rather than an open grant call \u2014 worth a human look before deciding whether it fits the no-awards rule.",
+      "why": "Annual funding competition for early-stage US media/journalism startups (~$200-250k pool, 2026 round), co-funded by Knight/MacArthur/McKnight but administered separately from Knight Foundation; borderline prize/competition structure (applicants pitch, winners are selected) rather than an open grant call — worth a human look before deciding whether it fits the no-awards rule.",
       "seenAt": [
         "knight-foundation"
       ],
@@ -2471,7 +2471,7 @@
     {
       "name": "David McClure Public Interest Journalism Fellowship (Oxford International Centre for Publishing & Journalism)",
       "url": "https://www.oxfordpublish.org/research/funding_source/david_mcclure_public_interest_journalism_fellowship/",
-      "why": "New five-year (2026-2031) fellowship at Oxford Brookes University's publishing and journalism centre, funded by the David McClure Trust Fund, giving one writer \u00a315,000 a year to produce long-form public-interest journalism.",
+      "why": "New five-year (2026-2031) fellowship at Oxford Brookes University's publishing and journalism centre, funded by the David McClure Trust Fund, giving one writer £15,000 a year to produce long-form public-interest journalism.",
       "seenAt": [
         "weekly-discovery"
       ],
@@ -2479,7 +2479,7 @@
       "lastSeen": "2026-11-15",
       "timesSeen": 1,
       "status": "new",
-      "evidence": "journalism.co.uk ('New \u00a315k fellowship for long-form public interest journalism') and the centre's own funding-source page at oxfordpublish.org, both describing the 2026 launch and the 2026 application round (deadline 31 May 2026). Read November 2026."
+      "evidence": "journalism.co.uk ('New £15k fellowship for long-form public interest journalism') and the centre's own funding-source page at oxfordpublish.org, both describing the 2026 launch and the 2026 application round (deadline 31 May 2026). Read November 2026."
     },
     {
       "name": "Vince Geddes In-Depth Journalism Fund (The Spinoff)",
@@ -2508,7 +2508,7 @@
       "evidence": "Monash University's own news release and fellowship application page, and radioinfo.asia coverage of the inaugural 2026 cohort (19 fellows from Australia, Asia and the Pacific). Read November 2026."
     },
     {
-      "name": "Trans Journalists Association \u2014 Reporting Fellowship",
+      "name": "Trans Journalists Association — Reporting Fellowship",
       "url": "https://www.transjournalists.org/reporting-fellowship/",
       "why": "New fellowship from the Trans Journalists Association, funded by the Burton Finck Family Foundation, giving journalists reporting on trans issues a $5,000 stipend; inaugural 2026 cohort just announced.",
       "seenAt": [
@@ -2534,7 +2534,7 @@
       "evidence": "hrrfjawards.com's own grant page and 'HRRFJ 2026 Now Open' post. Read November 2026."
     },
     {
-      "name": "FWPN \u2014 Journalism Fellowship (Free Word Poland Network)",
+      "name": "FWPN — Journalism Fellowship (Free Word Poland Network)",
       "url": "https://fwpn.org.pl/en/our-programmes/journalism-fellowship/",
       "why": "Runs a journalism fellowship programme (Spring 2026 cycle surfaced via search); not yet verified in depth.",
       "seenAt": [
@@ -2594,9 +2594,9 @@
       "status": "new"
     },
     {
-      "name": "European Media and Information Fund (EMIF) \u2014 SAFE Initiative (Calouste Gulbenkian Foundation)",
+      "name": "European Media and Information Fund (EMIF) — SAFE Initiative (Calouste Gulbenkian Foundation)",
       "url": "https://gulbenkian.pt/emifund/",
-      "why": "A Google-funded European media-support fund managed by the Gulbenkian Foundation; its SAFE Initiative offers emergency legal, digital-security and psychological-support grants (up to \u20ac10,000 per request) to journalists, fact-checkers and media organisations facing threats, overlapping with this slice's journalist-safety/legal-support territory but not currently tracked under any existing source id.",
+      "why": "A Google-funded European media-support fund managed by the Gulbenkian Foundation; its SAFE Initiative offers emergency legal, digital-security and psychological-support grants (up to €10,000 per request) to journalists, fact-checkers and media organisations facing threats, overlapping with this slice's journalist-safety/legal-support territory but not currently tracked under any existing source id.",
       "seenAt": [
         "mfrr",
         "ecpmf"
@@ -2631,7 +2631,7 @@
       "status": "new"
     },
     {
-      "name": "ANEM / Coalition for Media Freedom \u2014 Local Media Support Program ('Tailored to Citizens')",
+      "name": "ANEM / Coalition for Media Freedom — Local Media Support Program ('Tailored to Citizens')",
       "url": "https://anem.org.rs",
       "why": "Regrants an EU-funded 'Media Strategy Tailored to Citizens 2026-2031' project as small grants (reportedly EUR 4,000 each, EUR 80,000 total) directly to local Serbian media outlets; not currently tracked as its own source and its own call page carries no clear deadline.",
       "seenAt": [
@@ -2655,7 +2655,7 @@
       "status": "new"
     },
     {
-      "name": "Sweden Abroad \u2014 Swedish embassy local human-rights & media-freedom project grants",
+      "name": "Sweden Abroad — Swedish embassy local human-rights & media-freedom project grants",
       "url": "https://www.swedenabroad.se/",
       "why": "Swedish embassies (e.g. Istanbul) run their own small human-rights project-grant calls that explicitly name freedom of expression, media freedom and countering disinformation among their themes, separate from Sida's own development-cooperation grant mechanisms.",
       "seenAt": [
@@ -2736,7 +2736,7 @@
       "evidence": "FPL's own site (fondspresselibre.org/en/about, impact report) and Media Defence's announcement that FPL and Media Defence launched the Ripostes legal-aid fund, operational since October 2025 (mediadefence.org/news/fpl-and-media-defence-launch-ripostes-a-legal-aid-fund-for-independent-media-in-france), corroborated by cbnews.fr. Read November 2026."
     },
     {
-      "name": "Human Rights Fund (HRF) \u2014 Netherlands Embassy Serbia",
+      "name": "Human Rights Fund (HRF) — Netherlands Embassy Serbia",
       "url": "https://www.netherlandsandyou.nl/web/serbia/themes/human-rights-fund",
       "why": "A separate Dutch Embassy Serbia civil-society grant instrument distinct from MATRA (its own thematic page, no call details or deadline found yet), surfaced while re-verifying the nl-matra source; not itself in sources.json.",
       "seenAt": [
@@ -2748,7 +2748,7 @@
       "status": "new"
     },
     {
-      "name": "DRL \u2014 Bureau of Democracy, Human Rights and Labor (U.S. State Department)",
+      "name": "DRL — Bureau of Democracy, Human Rights and Labor (U.S. State Department)",
       "url": "https://www.state.gov/bureau-of-democracy-human-rights-and-labor/",
       "why": "Runs a competitive grant programme, surfaced while researching OSF today (\"DRL Independent Journalism in Europe\", reported at USD 1,000,000 with a September 2026 deadline), distinct from Open Society Foundations funding and not currently tracked as its own source.",
       "seenAt": [
@@ -2832,7 +2832,7 @@
       "status": "new"
     },
     {
-      "name": "MacArthur Foundation \u2014 Journalism & Media Program",
+      "name": "MacArthur Foundation — Journalism & Media Program",
       "url": "https://www.macfound.org/programs/enduring-commitments/journalism-media/grant-guidelines",
       "why": "Funds nonpartisan, nonprofit newsrooms doing investigative, enterprising and explanatory reporting, but grantmaking is currently invitation-only with no public open call (its 'Together in Purpose' call seen in the gfmd-fundings feed is a general community-collaboration fund, not journalism-specific, so was excluded as a grant entry); worth tracking for future open calls, including via the Press Forward pooled fund.",
       "seenAt": [
@@ -2856,7 +2856,7 @@
       "status": "new"
     },
     {
-      "name": "Social Finance \u2014 Local News Impact Investment Fund",
+      "name": "Social Finance — Local News Impact Investment Fund",
       "url": "https://socialfinance.org/",
       "why": "US nonprofit impact investor's newly launched $21M fund making $500K-$2M debt/equity investments in nonprofit and for-profit local news outlets to help them grow revenue.",
       "seenAt": [
@@ -2965,6 +2965,19 @@
       "lastSeen": "2026-12-04",
       "timesSeen": 1,
       "status": "new"
+    },
+    {
+      "name": "Journalism Protection Initiative (CUNY Craig Newmark) — Knight Press Freedom Fellowship",
+      "url": "https://www.journalism.cuny.edu/",
+      "why": "Knight Foundation-funded, up-to-one-year fellowship placing journalists facing censorship or repression at partner academic institutions, administered by CUNY's Journalism Protection Initiative.",
+      "seenAt": [
+        "weekly-discovery"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "timesSeen": 1,
+      "status": "new",
+      "evidence": "CUNY Craig Newmark Graduate School of Journalism announcement (journalism.cuny.edu, 16 Dec 2024) of the Knight Press Freedom Fellowship Program, corroborated by Stanford JSK and Wallace House/Michigan partner pages; funded by the Knight Foundation. Read December 2026."
     }
   ]
 }
