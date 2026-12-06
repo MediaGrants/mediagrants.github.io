@@ -1,6 +1,6 @@
 SOURCE: Compagnia di San Paolo
 URL: https://www.compagniadisanpaolo.it/en/
-FETCHED: 2026-11-21T11:33:54.352Z
+FETCHED: 2026-12-06T12:21:51.743Z
 TITLE: Fondazione Compagnia di San Paolo
 
 === MAIN PAGE ===
@@ -49,8 +49,10 @@ Grants Every year,
 
 --- relevant lines ---
 Grants
-The Foundation achieves UNI/PDR 125:2022 certification for its Gender Equality Management System
+New call for proposals to anticipate the local impact of global changes
 We always have lots of new things coming: calls for proposals , events to invite you to, and projects we want to share with you.
+30 November 2026
+New call for proposals to anticipate the local impact of global changes
 5 November 2026
 21 October 2026
 19 October 2026
@@ -61,7 +63,7 @@ The Foundation achieves UNI/PDR 125:2022 certification for its Gender Equality M
 24 September 2026
 11 September 2026
 Philanthropy in international dialogue: Foundations Circle 2026
-10 July 2026
+Grants
 Get updates on our projects and calls for proposals
 Grants
 © 2026 All right reserved
@@ -117,3 +119,59 @@ Home / What we do / Grants
 Every year we support actions that add value to culture, people and the planet . In addition to ordinary grants , aimed at specific needs, our calls for proposals, guidelines and individual closing dates enable us to solicit practical proposals within a specified framework of subject areas, procedures and timetables.
 Grants
 © 2026 All right reserved
+
+=== https://www.compagniadisanpaolo.it/en/news-en/new-call-for-proposals-to-anticipate-the-local-impact-of-global-changes/ ===
+Menu Our challenges For the common good
+We have been working for the common good since 1563, on the strength of our solid assets and stable grant-making capacity.
+
+Culture Goal Building capacity to attract
+
+Developing skills
+
+Preserving beauty
+
+Encouraging active participation
+
+People Goal Reinventing dwelling systems and regenerating neighbourhoods
+
+Promoting decent work
+
+Educating for collective development
+
+Rediscovering community
+
+Working together for inclusion
+
+Planet Goal Harnessing the value of research
+
+Boosting innovation
+
+Local development
+
+Promoting well-being
+
+Protecting the environment
+
+Finance Department A commitment to efficient investment, aimed at increasing the long-term value of FCSP's assets.
+
+Governance Department The Governance Department is the Foundation’s main point of contact for support and institutional relations.
+
+Learning Department A continuous process of integration of innovation, data and skills, at the service of the Foundation's missions.
+
+Operations Department Coordination of the administrative and organisational activities of the Foundation.
+
+What we do Method We pursue our goals by means of asset management and grant-making.
+
+Grants Every year,
+
+--- relevant lines ---
+Grants
+New call for proposals to anticipate the local impact of global changes
+Home / News / New call for proposals to anticipate the local impact of global changes
+The Foundation is launching a call for proposals to anticipate the local impact of geopolitical, demographic and technological changes, with the aim of supporting analysis on the local consequences of major global changes that can help to inform public policy decisions and strengthen long-term resilience.
+30 November 2026
+To help strengthen this capacity for analysis and foresight , Fondazione Compagnia di San Paolo is launching a call for proposals to anticipate the local impact of geopolitical, demographic and technological changes , aimed at national and international partnerships with strategic benefits across Italy.
+The initiative supports multidisciplinary, transnational partnerships (comprising 2 to 4 organisations) led by non-profit organisations with a registered or operational office in Italy. Universities, research centres, think tanks, Third Sector organisations, public bodies and international organisations are eligible to participate as partners.
+Projects must develop strategic analyses of major global trends and their local implications. By way of example, proposals may focus on the geopolitics of semiconductors and the resilience of strategic supply chains; the effects of artificial intelligence and automation in a longevity society; the role of the circular economy in addressing resource scarcity; international competition to attract talent; and demographic change in relation to climate change.
+To encourage dialogue and collaboration at transnational level, the call for proposals is open to universities, research centres, think tanks and non-profit organisations based outside Italy. Although they cannot act as lead applicants, a role reserved for organisations with a registered or operational office in Italy, international organisations may join projects as partners and contribute directly to the analysis. They may also receive a share of the grant awarded by the Foundation and contribute to the project s co-financing.
+The call for proposals is consistent with the Foundation s broader vision, which recognises Science Anticipation as a strategic approach to understanding major globa…

@@ -1,6 +1,6 @@
 SOURCE: MacArthur Foundation
 URL: https://www.macfound.org/grants/info-for-grantseekers
-FETCHED: 2026-11-21T11:33:52.512Z
+FETCHED: 2026-12-06T12:21:50.338Z
 TITLE: Information for Grantseekers - MacArthur Foundation
 
 === MAIN PAGE ===
@@ -63,8 +63,6 @@ Overview
 AI Opportunity
 
 Climate Solutions
-
-Criminal Justice
 
 Local News
 
@@ -172,7 +170,11 @@ Suggested
 
 View All
 
+News
 
+View All
+
+Re
 
 --- relevant lines ---
 Grantee News
@@ -302,8 +304,6 @@ AI Opportunity
 
 Climate Solutions
 
-Criminal Justice
-
 Local News
 
 Awards
@@ -410,7 +410,11 @@ Suggested
 
 View All
 
+News
 
+View All
+
+Re
 
 --- relevant lines ---
 Grantee News
@@ -496,8 +500,6 @@ AI Opportunity
 
 Climate Solutions
 
-Criminal Justice
-
 Local News
 
 Awards
@@ -604,7 +606,11 @@ Suggested
 
 View All
 
+News
 
+View All
+
+Re
 
 --- relevant lines ---
 Grantee News
@@ -690,8 +696,6 @@ AI Opportunity
 
 Climate Solutions
 
-Criminal Justice
-
 Local News
 
 Awards
@@ -798,7 +802,11 @@ Suggested
 
 View All
 
+News
 
+View All
+
+Re
 
 --- relevant lines ---
 Grantee News
@@ -882,8 +890,6 @@ AI Opportunity
 
 Climate Solutions
 
-Criminal Justice
-
 Local News
 
 Awards
@@ -990,7 +996,11 @@ Suggested
 
 View All
 
+News
 
+View All
+
+Re
 
 --- relevant lines ---
 Grantee News
@@ -1074,8 +1084,6 @@ AI Opportunity
 
 Climate Solutions
 
-Criminal Justice
-
 Local News
 
 Awards
@@ -1182,7 +1190,11 @@ Suggested
 
 View All
 
+News
 
+View All
+
+Re
 
 --- relevant lines ---
 Grantee News
@@ -1265,8 +1277,6 @@ AI Opportunity
 
 Climate Solutions
 
-Criminal Justice
-
 Local News
 
 Awards
@@ -1373,7 +1383,11 @@ Suggested
 
 View All
 
+News
 
+View All
+
+Re
 
 --- relevant lines ---
 Grantee News

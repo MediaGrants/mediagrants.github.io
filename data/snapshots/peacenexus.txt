@@ -1,6 +1,6 @@
 SOURCE: PeaceNexus Foundation
 URL: https://peacenexus.org/call-for-proposals/
-FETCHED: 2026-11-21T11:33:54.651Z
+FETCHED: 2026-12-06T12:21:52.549Z
 TITLE: Call for Proposals - PeaceNexus
 
 === MAIN PAGE ===

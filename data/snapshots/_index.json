@@ -1,5 +1,31 @@
 {
-  "generatedAt": "2026-12-05T12:25:00.810Z",
-  "captured": {},
+  "generatedAt": "2026-12-06T12:22:05.355Z",
+  "captured": {
+    "allianz-foundation": {
+      "fetchedAt": "2026-12-06T12:22:05.355Z",
+      "words": 2436,
+      "pages": 6
+    },
+    "compagnia-di-san-paolo": {
+      "fetchedAt": "2026-12-06T12:22:05.355Z",
+      "words": 1026,
+      "pages": 3
+    },
+    "friedrich-naumann": {
+      "fetchedAt": "2026-12-06T12:22:05.355Z",
+      "words": 356,
+      "pages": 1
+    },
+    "macarthur": {
+      "fetchedAt": "2026-12-06T12:22:05.355Z",
+      "words": 2505,
+      "pages": 7
+    },
+    "peacenexus": {
+      "fetchedAt": "2026-12-06T12:22:05.355Z",
+      "words": 2019,
+      "pages": 7
+    }
+  },
   "failed": {}
 }
