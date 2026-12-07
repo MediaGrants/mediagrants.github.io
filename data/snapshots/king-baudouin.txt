@@ -1,6 +1,6 @@
 SOURCE: King Baudouin Foundation
 URL: https://kbs-frb.be/en
-FETCHED: 2026-11-23T04:03:36.534Z
+FETCHED: 2026-12-07T13:58:57.115Z
 TITLE: The King Baudouin Foundation
 
 === MAIN PAGE ===
@@ -159,14 +159,11 @@ Apply for support
 Answer a call for projects
 Fundraising
 International fundraising
-The 2026 Rousseeuw Prize for Statistics was awarded to the builders of R at the University Hall in Leuven. The Belgian science prize, worth $1 million, is regarded as the Nobel Prize of statistics. The international and independent jury, appointed by the King Baudouin Foundation, is honouring five members of the R Core Team for their exceptional contribution to statistical science. For almost three decades, they contributed on an unpaid basis to the development of R, the free software that powers the world of data. R has become indispensable wherever data are used, from clinical trials and central banks to data journalism.
 International newsletter Summer 2026
+The 2026 Rousseeuw Prize for Statistics was awarded to the builders of R at the University Hall in Leuven. The Belgian science prize, worth $1 million, is regarded as the Nobel Prize of statistics. The international and independent jury, appointed by the King Baudouin Foundation, is honouring five members of the R Core Team for their exceptional contribution to statistical science. For almost three decades, they contributed on an unpaid basis to the development of R, the free software that powers the world of data. R has become indispensable wherever data are used, from clinical trials and central banks to data journalism.
 Our impact in 2025
 Active Funds
-Prize Jacqueline Nonkels 2026 - Call for projects for individuals
-The annual Jacqueline Nonkels Prize (€ 10.000) is awarded for the preservation and promotion of Belgian surrealist heritage.
-Prize Jacqueline Nonkels 2026 - Call for projects for organisations
-The annual Jacqueline Nonkels Prize (€ 10.000) is awarded for the preservation and promotion of Belgian surrealist heritage.
+Call for projects supporting purpose-driven start-ups developing affordable hardware solutions to enhance mobility and/or quality of life for people with limited mobility.
 
 === https://kbs-frb.be/en/apply-support ===
 Skip to main content
@@ -331,10 +328,7 @@ Are you, as an organisation, working for the common good in Belgium and/or inter
 The King Baudouin Foundation has a broad network that can help you to raise funds among your supporters in Belgium, Europe, and/or internationally (e.g. in the USA, Canada, Asia, Australia, New Zealand etc.) and this in total transparency. Your project will gain greater visibility and your donors will benefit from tax advantages.
 More information about ways of fundraising
 More information about international fundraising
-Prize Jacqueline Nonkels 2026 - Call for projects for individuals
-The annual Jacqueline Nonkels Prize (€ 10.000) is awarded for the preservation and promotion of Belgian surrealist heritage.
-Prize Jacqueline Nonkels 2026 - Call for projects for organisations
-The annual Jacqueline Nonkels Prize (€ 10.000) is awarded for the preservation and promotion of Belgian surrealist heritage.
+Call for projects supporting purpose-driven start-ups developing affordable hardware solutions to enhance mobility and/or quality of life for people with limited mobility.
 Which option to choose for fundraising?
 There are various philanthropic tools for fundraising for your project. We are here to help you and adapt them to what best meets your needs and wishes.
 Founder of the Audrey Jacobs Fund
@@ -496,10 +490,7 @@ Answer a call for projects
 Fundraising
 International fundraising
 Answer a call for projects
-Prize Jacqueline Nonkels 2026 - Call for projects for individuals
-The annual Jacqueline Nonkels Prize (€ 10.000) is awarded for the preservation and promotion of Belgian surrealist heritage.
-Prize Jacqueline Nonkels 2026 - Call for projects for organisations
-The annual Jacqueline Nonkels Prize (€ 10.000) is awarded for the preservation and promotion of Belgian surrealist heritage.
+Call for projects supporting purpose-driven start-ups developing affordable hardware solutions to enhance mobility and/or quality of life for people with limited mobility.
 2027 Prince Albert Fund
 This fund offers young professionals with a master’s degree a grant to carry out a 12-month business development project outside Europe for a Belgian company.
 Call for projects 2026-2027
@@ -677,167 +668,3 @@ The opening of a “Friends fund” makes it possible to collect donations in Be
 Via Giving Europe and the Myriad alliance for borderless giving , an organisation based in Europe can fundraise from among donors based in Europe, the USA, Canada, Asia, Australia, New Zealand, Singapore etc.
 Via a European Friends Fund , an organisation based outside the EU can fundraise among European donors.
 Founder of the Audrey Jacobs Fund
-
-=== https://kbs-frb.be/en/international-fundraising ===
-Skip to main content
-
-2026 – 50 years of giving together
-
-Member of myriad - Alliance for Borderless Giving
-
-See all KBF-websites
-
-Extra menu
-
-My application
-
-nl
-fr
-de
-en
-
-KBF Africa
-
-Myriad Europe
-
-Myriad CANADA
-
-Myriad USA
-
-Give2Asia
-
-Myriad
-
-Giving Europe
-
-50 years of giving together
-
-BELvue
-
-Fund Dr. Daniël De Coninck
-
-Heritage
-
-Queen Mathilde Fund
-
-Prince Albert Fund
-
-Prince Philip Fund
-
-See our other websites
-
-Search
-
-Close
-
-Open mobile menu
-
-Close
-
-Main navigation
-
-Apply for support
-
-Overview
-
-Answer a call for projects
-
-Fundraising
-
-International fundraising
-
-Your philanthropic engagement
-
-Overview
-
-Centre for Philanthropy
-
-Make a donation
-
-Donations and bequests
-
-International philanthropy
-
-Be Philanthropy
-
-News
-
-Overview
-
-Press releases
-
-Publications and data
-
-Stories
-
-Events
-
-Videos
-
-About us
-
-Overview
-
-Programmes
-
-Financial management
-
-Mission, vision, values
-
-Measure impact
-
-Governance
-
-Working methods
-
-Contact
-
-Staff
-
-KBF WORLDWIDE / MYRIAD
-
-Extra menu
-
-My application
-
-My KBS
-
-nl
-fr
-de
-en
-
-KBF in Belgium
-
-50 years of giving together
-
-BELvue
-
-Fund Dr. Daniël De Coninck
-
-Heritage
-
-Queen Mathilde Fund
-
-Prince Albert Fund
-
-Prince Philip Fund
-
-KBF worldwide
-
-KBF Africa
-
-My
-
---- relevant lines ---
-Apply for support
-Answer a call for projects
-Fundraising
-International fundraising
-International fundraising
-Are you looking to raise funds for a charitable project? Would you welcome support from around the globe?
-The Myriad alliance for borderless giving connects funders and project leaders, wherever they are, to make a better world, together. As a founding partner in this global network, the King Baudouin Foundation can help your organisation draw on the support of thousands of potential donors, notably in North America, Asia, and Australasia, and will package the most efficient legal, fiscal, and administrative structure to channel their support toward your goals, unhindered by frontiers.
-Thanks to Myriad, charities in close to 100 countries can tap into support from donors (private individuals, businesses, and organisations) across four continents. By offering funders international legal and administrative services, as well as many of the tax advantages of domestic giving, Myriad helps grantees secure maximum benefit from the generosity of philanthropists overseas.
-Myriad USA , draws on over two decades of experience in offering advice and made-to-measure solutions for US donors wishing to support good causes abroad, in the Asia-Pacific region, Europe, Africa, and Latin America. In addition to the fiscal facilities it permits, our partner is reputed for its in-depth knowledge of local legislation regarding international donations and the not-for-profit sector in Europe and Africa. Myriad USA also works with universities, museums, and other not-for-profit European and African institutions that wish to raise funds in the United States.
-Myriad CANADA , supports philanthropists – private individuals, families, businesses and foundations – that wish to support good causes throughout the world. Founded in 2017, this philanthropic organisation registered in Canada develops personalised solutions that take account of each donor’s particular wishes. Thanks to Myriad CANADA, donors can fulfil their philanthropic ambitions via international projects conducted throughout the world and can benefit from Myriad CANADA’s knowledge of Canadian legislation and fiscal advantages.
-Give2Asia , a U.S.-based Public Charity that helps donors based across the globe to facilitate …

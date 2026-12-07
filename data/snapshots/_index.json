@@ -1,31 +1,90 @@
 {
-  "generatedAt": "2026-12-06T12:22:05.355Z",
+  "generatedAt": "2026-12-07T13:59:02.738Z",
   "captured": {
-    "allianz-foundation": {
-      "fetchedAt": "2026-12-06T12:22:05.355Z",
-      "words": 2436,
-      "pages": 6
-    },
-    "compagnia-di-san-paolo": {
-      "fetchedAt": "2026-12-06T12:22:05.355Z",
-      "words": 1026,
-      "pages": 3
-    },
-    "friedrich-naumann": {
-      "fetchedAt": "2026-12-06T12:22:05.355Z",
-      "words": 356,
+    "astraea": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 144,
       "pages": 1
     },
-    "macarthur": {
-      "fetchedAt": "2026-12-06T12:22:05.355Z",
-      "words": 2505,
-      "pages": 7
+    "ch-embassy-serbia": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 440,
+      "pages": 2
     },
-    "peacenexus": {
-      "fetchedAt": "2026-12-06T12:22:05.355Z",
-      "words": 2019,
-      "pages": 7
+    "climate-justice-resilience": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 1066,
+      "pages": 3
+    },
+    "de-embassy-belgrade": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 173,
+      "pages": 1
+    },
+    "digital-freedom-fund": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 2403,
+      "pages": 5
+    },
+    "erasmus-plus": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 1073,
+      "pages": 5
+    },
+    "eu-civil-society-facility": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 2688,
+      "pages": 9
+    },
+    "european-climate-foundation": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 1265,
+      "pages": 3
+    },
+    "frontline-defenders": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 1018,
+      "pages": 4
+    },
+    "global-fund-for-women": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 2091,
+      "pages": 5
+    },
+    "global-human-rights-fund": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 2120,
+      "pages": 5
+    },
+    "king-baudouin": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 1368,
+      "pages": 4
+    },
+    "mama-cash": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 2250,
+      "pages": 5
+    },
+    "mott-foundation": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 896,
+      "pages": 3
+    },
+    "no-embassy-belgrade": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 803,
+      "pages": 2
+    },
+    "rockefeller-brothers": {
+      "fetchedAt": "2026-12-07T13:59:02.738Z",
+      "words": 2225,
+      "pages": 5
     }
   },
-  "failed": {}
+  "failed": {
+    "coe-youth-foundation": "HTTP 403",
+    "european-cultural-foundation": "HTTP 404",
+    "ilga-europe": "HTTP 404"
+  }
 }

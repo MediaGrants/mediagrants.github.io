@@ -1,6 +1,6 @@
 SOURCE: Erasmus+ — civic education & youth participation
 URL: https://erasmus-plus.ec.europa.eu/opportunities
-FETCHED: 2026-11-23T04:03:30.944Z
+FETCHED: 2026-12-07T13:58:54.242Z
 TITLE: Opportunities under Erasmus+ - Erasmus+
 
 === MAIN PAGE ===

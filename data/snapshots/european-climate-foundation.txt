@@ -1,6 +1,6 @@
 SOURCE: European Climate Foundation
 URL: https://europeanclimate.org/
-FETCHED: 2026-11-23T04:03:31.720Z
+FETCHED: 2026-12-07T13:58:55.221Z
 TITLE: Homepage | European Climate Foundation
 
 === MAIN PAGE ===
@@ -90,8 +90,9 @@ Annual Report 2025: Keeping the Spirit of the Paris Agreement Alive
 Our 2025 Annual Report reflects on a year that tested the resilience of climate action while still reaffirming its direction. Marking ten years since the Paris Agreement, this edition highlights how progress continues in a more complex and contested political…
 06.10.2026
 6 October 2026 | The Supervisory Board has appointed Jochen Flasbarth as the European Climate Foundation’s next Chief Executive Officer. Jochen has accepted the role, and the necessary arrangements relating to his transition from German public service are now being…
-28.05.2026
-24.02.2026
+28.07.2026
+Ukraine’s reconstruction needs remain immense, with recovery costs estimated at more than €500 billion over the coming decade. While national funding and international support are essential, many of the most important rebuilding decisions are being made locally, by municipalities, schools,…
+25.06.2026
 2026 European Climate Foundation
 
 === https://europeanclimate.org/our-funding-partners/ ===

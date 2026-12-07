@@ -1,6 +1,6 @@
 SOURCE: Digital Freedom Fund
 URL: https://digitalfreedomfund.org/
-FETCHED: 2026-11-23T04:03:31.250Z
+FETCHED: 2026-12-07T13:58:54.889Z
 TITLE: Digital Freedom Fund Digital Rights are Human Rights
 
 === MAIN PAGE ===
@@ -122,17 +122,20 @@ DFF faci
 
 --- relevant lines ---
 Our Grantmaking Case Studies
+Irídia is taking legal action to challenge the Spanish state’s failure to preserve and disclose crucial digital evidence related to the so-called ‘24 June 2022 massacre (24J)’, obstructing truth, justice,...
 Surveillance towers used to prosecute migrants and deny asylum
 Since 2022, the United Kingdom has contracted with Anduril Industries, a defence company, and Sirius Insight for the provision of autonomous surveillance towers (AST)s along Channel coastline, with almost zero...
 In 2025, investigative journalists uncovered that during and following the Myanmar military coup starting in 2021, Telenor had shared data linked to specific phone numbers with the military upon request,...
 In Slovenia, the Act on Urgent Measures to Ensure Public Security (“Sutar Law”) was adopted in November 2025 and entered into force in January 2026. According to the Roma Feminist...
 Model Ethical Funding and Impact Measurement Framework
 Get the latest news from the Digital Freedom Fund,
+DFF Helps Fill a Critical Funding Gap: Insights from DFF Grant Applicants
+23rd November 2026
+A recent survey we carried out with DFF grant applicants captured their appreciation for DFF grants, as well as the increasing challenges they face in raising resources for digital rights research and legal action. Applicants point out that DFF funding is uniquely
 30th September 2026
 Since we launched the AI and Digital Infrastructure Hub (AI Hub) in June 2025, AI tools have increasingly become household names and a polarising issue on many fronts. Every industry and sector is actively planning how to implement them in
 7th September 2026
 In Hungary in 2025, parliament banned Pride events and authorised facial recognition to identify attendees. In Uganda in 2024, the courts upheld the country’s Anti-Homosexuality Act, imposing penalties of life imprisonment or death. In Argentina in 2025, President Javier Milei
-3rd September 2026
 Digital Freedom Fund
 
 === https://digitalfreedomfund.org/about/funding/ ===
@@ -505,7 +508,7 @@ Call for applications opens.
 Tues 30 March:
 Application registration closes. Not possible to start an application after this date.
 Mon 12 April:
-Deadline for final applications. Only applies for those who registered and had eligibility confirmed by 8 February.
+Deadline for final applications. Only applies for those who registered and had eligibility confirmed by 30 March.
 12-26 April:
 DFF review of applications and mandate alignment check.
 Community Peer Group review of all eligible applications.
@@ -516,7 +519,7 @@ An eligibility check can be submitted at any time while a call for applications 
 DFF carries out the eligibility check. This is not an assessment of project quality, only of high level mandate criteria, like whether the project focuses on digital rights litigation and fits DFF s geographic scope.
 Please submit your eligibility check in our online grant platform (link at bottom of page) before the given deadline in order to be considered. It will not be possible to start a new application request after the deadline.
 Full application
-If your request meets our eligibility criteria you will be given access to the full application form. Completed applications must be submitted through the DFF grant platform by the call for applications deadline. Any …
+If your request meets our eligibility criteria you will be given access to the full application form. Completed applications must be submitted through the DFF grant platform by the call for applications deadline. Any ap…
 
 === https://digitalfreedomfund.org/case-studies/ ===
 Skip to content
@@ -631,13 +634,14 @@ The case studies below illustrate the important digital rights work of our grant
 ver time as new grants are approved and projects progress.
 Highlighting Litigation Success in the Digital Rights Community : a report documenting some of the impact from the more than 100 grants we made between 2018 and 2024.
 Litigation Impact Stories : stories from grantee partners highlighting notable outcomes and successes from their litigation and pre-litigation research.
-In Serbia, the Law on Social Card was adopted in 2021, establishing an electronic register containing the data of beneficiaries of social protection schemes, and enabling automated processing of data
-Based on research carried out by Tracking Exposed (now rebranded into Reversing Works), privacy activists lodged a complaint before the data protection authority (DPA) of Italy. In November 2024, after
-In Germany, undocumented migrants are at risk of privacy violations and deportation if they try to access healthcare services. This is because the social welfare office is obliged to share
-The German Asylum Act grants the Federal Ministry for Migration and Refugees the power to access the mobile devices of migrants and asylum seekers, without a warrant, in order to
-Liberty are challenging the UK government’s regime to issue a Technical Capability Notice (“TCN”) under the Investigatory Powers Act 2016.In February 2025, it was reported that the UK Secretary of
-In 2019, the UK Police brought in new regulations on how police officers should gather data-based evidence to investigate certain criminal cases. Under the policy, police can request that the
-Open Rights Group, Migrants’ Rights Network and Migrants At Work sought to determine how a test claim could be brought to challenge the Home Office’s use of automated digital identity
-The Grant supports NOVACT and SUDs to research how Spanish companies can be held legally accountable for their role in the digital surveillance and repression of the Palestinian people, and
+UK Home Office visa application streaming algorithm
+In mid-2019, the media revealed that the UK Home Office had been using an algorithm/automated computer system for five years to process visa applications. Foxglove and JCWI argued that the
+In 2025, investigative journalists uncovered that during and following the Myanmar military coup starting in 2021, Telenor had shared data linked to specific phone numbers with the military upon request,
 The UK Investigatory Powers Act (IPA) grants the government power to collect and store information about everything people do and say online. This includes emails, texts, calls, location data and
-Based on research carried out by Tracking Exposed (now rebranded into AI Forensics) since 2019, privacy activists have lodged complaints before the data protection authorities of Italy and Cyp…
+In 2019, the Bulgaria National Revenue Agency servers were hacked, compromising personal data of approximately six million people. KDBM believes the hack was partly due to deficient security practices and
+BSWC are carrying out research looking at how the deplatforming and digital exclusion of Sex Workers—especially those who are Black, migrant, trans, and disabled—constitutes a violation of fundamental rights under
+In October 2024, La Quadrature du Net (LQDN) along with 14 other organisations began litigation against a risk-scoring algorithm used by the CNAF (Caisse nationale d’allocations familiales), the family branch
+Liberty are challenging the UK government’s regime to issue a Technical Capability Notice (“TCN”) under the Investigatory Powers Act 2016.In February 2025, it was reported that the UK Secretary of
+Constitutional complaint against the amendment of the telecommunication surveillance regulation (“G10” ), which for the first time grants all 19 German intelligence services the right to use malware to surveil
+In Slovenia, the Act on Urgent Measures to Ensure Public Security (“Sutar Law”) was adopted in November 2025 and entered into force in January 2026. According to the Roma Feminist
+In Germany, undocumented migrants are at risk of privacy violatio…

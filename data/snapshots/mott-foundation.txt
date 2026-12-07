@@ -1,6 +1,6 @@
 SOURCE: Charles Stewart Mott Foundation — civil society
 URL: https://www.mott.org/how-to-apply/
-FETCHED: 2026-11-23T04:03:34.007Z
+FETCHED: 2026-12-07T13:58:57.722Z
 TITLE: What We Fund | Mott Foundation
 
 === MAIN PAGE ===
@@ -309,31 +309,35 @@ Child Poverty Soluti
 
 --- relevant lines ---
 Apply Filters
-$200,000
-Grant Period
-November 1, 2026–October 31, 2028
-$300,000
-Grant Period
-October 1, 2026–September 30, 2027
-$225,000
-Grant Period
-October 1, 2026–September 30, 2029
 $250,000
 Grant Period
-June 1, 2026–May 31, 2028
+October 1, 2026–May 31, 2027
+$250,000
+Grant Period
+January 1, 2027–December 31, 2027
 $120,000
+Grantmakers for Education
 Grant Period
 October 1, 2026–September 30, 2028
-$150,000
+$100,000
 Grant Period
-October 1, 2026–September 30, 2028
-$200,000
-Genesee Area Focus Fund
+January 1, 2026–December 31, 2026
+Mott Foundation Youth Choice Awards
+Mott Foundation Youth Choice Awards
+$1,926
 Grant Period
-October 1, 2026–August 31, 2027
-$170,000
+January 1, 2026–December 31, 2026
+Mott Foundation Youth Choice Awards
+Mott Foundation Youth Choice Awards
+$1,926
 Grant Period
-October 1, 2026–September 30, 2027
+January 1, 2026–December 31, 2026
+$28,000
+Grant Period
+August 1, 2026–December 31, 2026
+$100,000
+Grant Period
+November 1, 2026–October 31, 2027
 Mott Foundation Youth Choice Awards
 Mott Foundation Youth Choice Awards
 $1,926
