@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "generatedAt": "2026-12-07T04:18:56.601Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -2110,11 +2110,12 @@
       "url": "https://investigativejournalismforeu.net/grants/freelancer-support-scheme/",
       "why": "Seen listed on ejc.net/funding (EJC co-manages IJ4EU) as closed for its first 2026 call, with search results indicating a second call for the 2026-27 round may open around 1 Dec 2026. Not recorded under ejc-funding because a dedicated 'ij4eu' source already exists in sources.json; flagging so that source's own batch can pick up the new call.",
       "seenAt": [
-        "ejc-funding"
+        "ejc-funding",
+        "gfmd-fellowships"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-07",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -2175,8 +2176,8 @@
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-03",
-      "timesSeen": 2,
+      "lastSeen": "2026-12-07",
+      "timesSeen": 3,
       "status": "new"
     },
     {
@@ -2413,11 +2414,12 @@
       "url": "https://lvivmediaforum.com/en/page/program-of-the-international-and-for-the-reconstruction-of-ukrainian-media-en",
       "why": "EBRD/RSF-backed fund (run with IMI, Lviv Media Forum, Detector Media, DII-Ukraine) making sustainability grants to Ukrainian media outlets; surfaced via WebSearch while checking IRF. No single confirmed official domain found yet; this is the clearest programme page located. Not in sources.json.",
       "seenAt": [
-        "irf-ukraine"
+        "irf-ukraine",
+        "internews-ukraine"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-13",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-07",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -2950,8 +2952,8 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-07",
+      "timesSeen": 2,
       "status": "new"
     },
     {

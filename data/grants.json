@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:17:26.530Z",
+  "generatedAt": "2026-12-07T04:18:56.587Z",
   "grants": [
     {
       "id": "access-now-digital-security-helpline",
@@ -146,14 +146,14 @@
         "europe"
       ],
       "sourceId": "allianz-foundation",
-      "lastVerified": "2026-11-22",
-      "confidence": "high",
+      "lastVerified": "2026-12-07",
+      "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed on the funder's own-page snapshot fetched today (2026-11-22): the Grants Programme funds three priorities (Sustainable Cities, Trustworthy Information, Socially Engaged Arts); 'Grants are selected through proactive outreach. If you have an exciting idea that fits our current funding priorities, feel free to get in touch with us through our portal'; the 2025 funded-projects list again cites CORRECTIV.Europe (investigative journalism network) reporting on energy-cost impacts across Europe. The page also shows 'Allianz Foundation Grants Program 2025 +APPLICATION DEADLINE EXPIRED+', confirming that round's scheduled call has closed and that proactive-outreach/Idea Portal pitching is the standing route going forward. Fellows and Hubs again excluded: not grounded in journalism (ten-month arts/civil-society fellowships; multi-year institutional funding for civil-society/arts/climate hubs). The same page also references the 'Media Forward Fund' (a separate DACH-region public-interest-journalism fund the Allianz Foundation co-founded, launched July 2024) as a news item, not as the Foundation's own grant mechanism; logged as an existing candidate (seenAt includes allianz-foundation already).",
       "topics": [
         "investigative",
         "information-integrity"
-      ]
+      ],
+      "notes": "Reconfirmed via a snapshot of allianzfoundation.org fetched 2026-12-06 (the closest available to today, but not today's own fetch): the Grants Programme funds three priorities (Sustainable Cities, Trustworthy Information, Socially Engaged Arts); grants are 'selected through proactive outreach' after pitching an idea via the Idea Portal — there is no scheduled call. The 'funded projects 2025' section again cites CORRECTIV.Europe (an investigative journalism network) reporting on energy-cost impacts across Europe, confirming investigative-journalism-style work is funded under this priority. Fellows and Hubs programmes remain correctly excluded (ten-month arts/civil-society fellowships; multi-year institutional funding for civil-society/arts/climate hubs — not grounded in journalism). No new deadline-bound call found. Confidence capped at medium per today's evidence rules since no snapshot was captured today. Not confirmed on the funder's own page."
     },
     {
       "id": "artists-at-risk-connection-bard-fellowship",
@@ -2357,10 +2357,10 @@
         "global"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-07",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Re-checked again 2026-12-01 via WebSearch: all previously-found country-level Human Rights and Democracy calls (Bosnia, Jordan, Moldova, Pakistan, Zimbabwe) remain closed with deadlines already passed. A Sri Lanka/Maldives country call surfaced with no visible deadline in search snippets and an Israel/Palestine joint call with a 26 May 2026 concept-note deadline (also now passed); neither could be confirmed to carry a media-specific lot, so neither is recorded as its own entry. No new or currently-open media-relevant country round found. Kept at programme level. Reconfirmed again 2026-12-04 via WebSearch: the Sri Lanka/Maldives Lot 1 call (deadline confirmed 8 May 2026) and the Israel/Palestine joint call (concept notes due 26 May 2026) are both now confirmed closed, and neither surfaced a confirmed media-specific lot; a separate EU 'Journalism Partnerships — Pluralism' 2027 call was found but runs under the Commission's Digital Strategy/Creative Europe programme, not this NDICI Human Rights and Democracy thematic programme, so it is not recorded here. Not confirmed on the funder's own page."
+      "notes": "Re-checked again 2026-12-01 via WebSearch: all previously-found country-level Human Rights and Democracy calls (Bosnia, Jordan, Moldova, Pakistan, Zimbabwe) remain closed with deadlines already passed. A Sri Lanka/Maldives country call surfaced with no visible deadline in search snippets and an Israel/Palestine joint call with a 26 May 2026 concept-note deadline (also now passed); neither could be confirmed to carry a media-specific lot, so neither is recorded as its own entry. No new or currently-open media-relevant country round found. Kept at programme level. Reconfirmed again 2026-12-04 via WebSearch: the Sri Lanka/Maldives Lot 1 call (deadline confirmed 8 May 2026) and the Israel/Palestine joint call (concept notes due 26 May 2026) are both now confirmed closed, and neither surfaced a confirmed media-specific lot; a separate EU 'Journalism Partnerships — Pluralism' 2027 call was found but runs under the Commission's Digital Strategy/Creative Europe programme, not this NDICI Human Rights and Democracy thematic programme, so it is not recorded here. Reconfirmed again 2026-12-07 via WebSearch: an EU4CSOs call for Ukraine (EuropeAid/184490/DD/ACT/UA, ~EUR 17 million, concept notes due 29 January 2026, now closed) was found with search summaries suggesting a possible Media lot among several thematic lots, but a follow-up search could not independently confirm a dedicated Media lot, its allocation or deadline on the EU's own call text, so no separate entry was created for it; this is flagged here for a future sweep to verify directly on the Funding & Tenders Portal. Not confirmed on the funder's own page."
     },
     {
       "id": "eidhr-ncidi-jordan-human-rights-democracy-civil-society-2026",
@@ -9521,15 +9521,15 @@
       "deadline": "2026-12-06",
       "deadlineType": "fixed",
       "opensAt": "2026-11-04",
-      "status": "open",
+      "status": "closed",
       "geoScope": [
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-07",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "$5,000 grants to women/nonbinary journalists (1+ year professional experience, internships don't count) covering subculture and the \"undercurrents of rebellion\"; funds travel, logistics, insurance, visa fees and stipends, not equipment or academic research. The 2027 round is open, running 4 Nov-6 Dec 2026, 11:59pm EST; reviews in Jan-Feb 2027, responses by mid-March 2027. Reconfirmed 2026-12-04 via WebSearch: multiple independent secondary listings consistently give the same window and amount; no material change found. Not confirmed on the funder's own page."
+      "notes": "$5,000 grants to women/nonbinary journalists (1+ year professional experience, internships don't count) covering subculture and the \"undercurrents of rebellion\"; funds travel, logistics, insurance, visa fees and stipends, not equipment or academic research. The 2027 round ran 4 Nov-6 Dec 2026, 11:59pm EST; that window closed as of today (2026-12-07), so status is flipped to closed; reviews expected Jan-Feb 2027, responses by mid-March 2027. No successor round found yet. This session's snapshot of the funder's own programmes page (fetched 2026-12-03) is unchanged from prior sweeps and does not show a new round. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-lauren-brown-fellowship",
@@ -15124,15 +15124,15 @@
       "deadline": "2026-12-06",
       "deadlineType": "fixed",
       "opensAt": "2027-05-01",
-      "status": "open",
+      "status": "closed",
       "geoScope": [
         "global"
       ],
       "sourceId": "gfmd-fellowships",
+      "lastVerified": "2026-12-07",
       "confidence": "medium",
-      "notes": "Found today via the GFMD fundings/fellowships feed (taz Panter Foundation's own programme, run annually since 2015). Applicants must be able to show they could return to their country of residence at the end of the fellowship for visa purposes; journalists in permanent exile in Germany are not eligible. Apply via the taz Panter Foundation portal before 06/12/2026, 11:59pm CET - deadline is today. Not confirmed on the funder's own page.",
-      "lastVerified": "2026-12-06",
-      "provenance": "auto"
+      "provenance": "auto",
+      "notes": "Re-checked against the gfmd-fellowships/gfmd-fundings snapshots (fetched 2026-12-03), which confirm the same 6 Dec 2026, 11:59pm CET deadline recorded previously. Today is 7 Dec 2026, so the deadline has now passed -- status updated from open to closed. Applicants must be able to show they could return to their country of residence at the end of the fellowship for visa purposes; journalists in permanent exile in Germany are not eligible. Not confirmed on the funder's own page."
     },
     {
       "id": "western-balkans-fund-gender-equality-fund",
@@ -15252,6 +15252,130 @@
       "notes": "civitates-eu.org has no snapshot today; found via WebSearch, which gave no deadline or amount. Distinct from the already-archived 2025 Civitates media/independent-journalism call. Not confirmed on the funder's own page - check civitates-eu.org directly for current deadline and funding size.",
       "lastVerified": "2026-12-06",
       "provenance": "auto"
+    },
+    {
+      "id": "earth-journalism-methane-reporting-workshop-jakarta-2027",
+      "funder": "Earth Journalism Network (Internews)",
+      "programme": "Methane Reporting Workshop (Jakarta, Indonesia)",
+      "summary": "A three-day in-person workshop in Jakarta (19-21 January 2027) for Indonesia-based journalists and social media content creators who regularly cover environmental or energy issues, focused on building skills to report on methane emissions. Organisers reportedly cover travel, lodging and meals for selected participants.",
+      "url": "https://earthjournalism.net/opportunities",
+      "applyUrl": "https://earthjournalism.net/opportunities",
+      "applicantTypes": [
+        "freelancer"
+      ],
+      "supportTypes": [
+        "training",
+        "travel"
+      ],
+      "topics": [
+        "climate",
+        "methane",
+        "energy"
+      ],
+      "track": "media",
+      "amount": {
+        "min": null,
+        "max": null,
+        "currency": null,
+        "note": "No cash grant figure found. Secondary aggregator (ScholarshipBob) reports the organisers cover travel, lodging and meals for selected participants; not independently confirmed on the funder's own page."
+      },
+      "deadline": "2026-12-17",
+      "deadlineType": "fixed",
+      "opensAt": null,
+      "status": "open",
+      "geoScope": [
+        "ID"
+      ],
+      "sourceId": "earth-journalism",
+      "lastVerified": "2026-12-07",
+      "confidence": "medium",
+      "provenance": "auto",
+      "notes": "New entry found via WebSearch today (opportunitydesk.org, terravivagrants.org, scholarshipbob.com listings); earthjournalism.net itself remains unreachable for an automated snapshot. Workshop runs 19-21 January 2027 in Jakarta; open to Indonesia-based journalists and social media content creators who report frequently on environmental or energy issues and have a presence on at least one social media platform; applications accepted in English or Indonesian. Deadline 17 December 2026, still open as of today. Distinct from EJN's other already-tracked Indonesia programmes (forest governance story grants, renewable-energy-in-India track, climate/private-sector story grants). Not confirmed on the funder's own page."
+    },
+    {
+      "id": "au-embassy-belgrade-dap-zimbabwe-2026-27",
+      "funder": "Australian Embassy Harare (Direct Aid Program)",
+      "programme": "Direct Aid Program (DAP) 2026-27 — Zimbabwe",
+      "summary": "Australia's small-grants aid programme, administered by the Australian Embassy in Harare, funds small-scale community-development projects in Zimbabwe. The 2026-27 round's own guidelines name human rights and governance as one of eight priority areas; the round's deadline (13 July 2026, per two independent secondary listings) has already passed, with no successor round found.",
+      "url": "https://zimbabwe.embassy.gov.au/hare/DAP.html",
+      "applyUrl": "https://dap.smartygrants.com.au/Harare2026-2027_English/490094/view",
+      "applicantTypes": [
+        "organisation"
+      ],
+      "supportTypes": [
+        "project"
+      ],
+      "topics": [
+        "human-rights",
+        "governance",
+        "gender",
+        "climate",
+        "disability",
+        "development"
+      ],
+      "track": "adjacent",
+      "eligibleActivity": "Secondary listings of the 2026-27 Harare DAP guidelines name 'human rights and governance' as one of eight stated priority areas (alongside gender equality/social inclusion, climate change, disability equity, WASH, poverty alleviation, healthcare and education), so a documentation or public-reporting project on human-rights or governance issues in Zimbabwe sits under a named priority rather than an inferred one. Funding is restricted to not-for-profit community organisations rather than individual journalists, so an outlet would need to apply as, or in partnership with, a registered Zimbabwean NGO.",
+      "amount": {
+        "min": null,
+        "max": 80000,
+        "currency": "AUD",
+        "note": "No stated minimum; maximum AUD 80,000 (or USD equivalent) per secondary aggregator listings (Opportunity Desk, intdevalliance.scot). The embassy's own guidelines PDF (zimbabwe.embassy.gov.au) could not be fetched directly in this sweep (WebFetch is network-blocked), so this figure and the priority list are not independently confirmed on the funder's own page."
+      },
+      "deadline": "2026-07-13",
+      "deadlineType": "fixed",
+      "opensAt": null,
+      "status": "closed",
+      "geoScope": [
+        "ZW"
+      ],
+      "sourceId": "au-embassy-belgrade",
+      "lastVerified": "2026-12-07",
+      "confidence": "medium",
+      "provenance": "auto",
+      "notes": "New entry found via WebSearch today; not previously tracked under this source. Deadline reported as 13 July 2026 by two independent secondary listings (Opportunity Desk dated 6 Jul 2026, and intdevalliance.scot); a third aggregator gave a conflicting 22 June 2026 date, not used. Round is closed as of this sweep; no 2027-28 successor found. Not confirmed on the funder's own page."
+    },
+    {
+      "id": "open-information-partnership-small-grants",
+      "funder": "Open Information Partnership (OIP)",
+      "programme": "OIP small grants / technical support for counter-disinformation research and reporting",
+      "summary": "A UK FCDO-funded network (delivered by Zinc Network on behalf of the OIP Board, with partners including Bellingcat, DFRLab and the Media Diversity Institute) that gives small grants and technical support to journalists, fact-checkers, think tanks and civil-society groups across more than 24 countries in Europe, the Balkans and the Caucasus to research and respond to disinformation and information-integrity threats. OIP's own public site has no visible open call or application form; it directs interested parties to 'get in touch' rather than publishing a call text, deadline or amount.",
+      "url": "https://openinformationpartnership.org/",
+      "applyUrl": "https://openinformationpartnership.org/",
+      "applicantTypes": [
+        "organisation",
+        "freelancer"
+      ],
+      "supportTypes": [
+        "regranting",
+        "project"
+      ],
+      "topics": [
+        "disinformation",
+        "fact-checking",
+        "media-literacy"
+      ],
+      "track": "adjacent",
+      "eligibleActivity": "OIP's own homepage describes its network as 'investigative journalists, charities, think tanks, academics, NGOs, activists, and factcheckers' working together to 'expose and counter disinformation,' and secondary material (a partner job listing, and a 2025 grant-agreement document for a Georgian recipient) confirms the mechanism gives direct grants and technical support to journalists and fact-checkers to research and publish on information-integrity threats — so an investigative or fact-checking newsroom's accountability reporting on disinformation campaigns in its own country fits this stated remit directly, not by inference. There is no visible published application process on OIP's own site, so eligibility and process would need to be confirmed by directly contacting OIP.",
+      "amount": {
+        "min": null,
+        "max": null,
+        "currency": "GBP",
+        "note": "No published ceiling. A single located 2025 grant-agreement document (grass.org.ge) shows one GBP 2,000 grant to a Georgian organisation as an example, not a stated general maximum."
+      },
+      "deadline": null,
+      "deadlineType": "rolling",
+      "opensAt": null,
+      "status": "open",
+      "geoScope": [
+        "europe-western-balkans",
+        "europe-eastern-partnership",
+        "europe"
+      ],
+      "sourceId": "open-information-partnership",
+      "lastVerified": "2026-12-07",
+      "confidence": "low",
+      "provenance": "auto",
+      "notes": "This session's snapshot of openinformationpartnership.org (fetched 2026-10-25, ~192 words) is only the homepage ('We are investigative journalists, charities, think tanks, academics, NGOs, activists, and factcheckers... To find out more, please get in touch') with no grants/apply page, so WebSearch was used as the primary evidence per the brief. WebSearch found: OIP is a UK FCDO programme delivered by Zinc Network, with Bellingcat, DFRLab (Atlantic Council) and the Media Diversity Institute as named partners (media-diversity.org, a Zinc Network job listing, and powerbase.info); it gives small grants and technical support to journalists/CSOs/fact-checkers across 24+ countries in Europe/Balkans/Caucasus; one concrete example, a GBP 2,000 grant agreement to a Georgian recipient dated 2025, was located (grass.org.ge PDF) showing the mechanism exists in practice. No formal call text, deadline, amount ceiling or application form could be found on OIP's own site or via search, so confidence is kept low and this entry describes the mechanism rather than a specific open call; a newsroom should contact OIP directly to confirm current process. Zinc Network and Bellingcat were considered as separate candidate funders but are delivery/partner organisations rather than independent grant-giving funders, so neither was added to candidates. Not confirmed on the funder's own page."
     }
   ]
 }
