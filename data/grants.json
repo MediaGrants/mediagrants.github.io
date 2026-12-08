@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:18:56.587Z",
+  "generatedAt": "2026-12-08T04:10:22.122Z",
   "grants": [
     {
       "id": "access-now-digital-security-helpline",
@@ -349,10 +349,10 @@
         "mena"
       ],
       "sourceId": "astraea",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Today's snapshot of astraeafoundation.org/grants/ again returned only a cookie-consent shell (144 words, JS-rendered; WebFetch blocked), and a fresh WebSearch found no new 2026/2027 Letter-of-Interest deadline or cycle beyond what was already on file. The International Fund runs on an LOI basis (loi@astraeafoundation.org; unsolicited LOIs not considered); no confirmed current-cycle deadline could be located, so this stays rolling/LOI-based rather than carrying an unverified date forward. Not confirmed on the funder's own page."
+      "notes": "Today's snapshot of astraeafoundation.org/grants/ again returned only a cookie-consent shell (33 lines, JS-rendered; WebFetch blocked). No new 2026/2027 Letter-of-Interest deadline or cycle found. The International Fund runs on an LOI basis (loi@astraeafoundation.org; unsolicited LOIs not considered); no confirmed current-cycle deadline located, so this stays rolling/LOI-based rather than carrying an unverified date forward. Not confirmed on the funder's own page."
     },
     {
       "id": "au-embassy-belgrade-dap-egypt-sudan-eritrea",
@@ -1580,7 +1580,7 @@
       "id": "coe-youth-foundation-international-youth-cooperation-grants",
       "funder": "Council of Europe — European Youth Foundation (EYF)",
       "programme": "International Youth Co-operation Grants (One-off & Long-term) and Pilot Activity Grants",
-      "summary": "The Council of Europe's European Youth Foundation funds international youth-led NGOs and networks working on human rights, democracy and youth participation, through One-off Youth Co-operation grants (up to €25,000), Long-term Co-operation projects (up to €60,000) and Pilot Activity Grants. Eligible activities explicitly include campaigns, advocacy projects, and the production of educational and other resources and research, alongside international meetings. Applicants must be youth-led (working with people aged 15-30) and based in a Council of Europe member state. The 2027-cycle One-off (2027.C5.A) and Long-term (2027.C6.B) calls closed on their 1 October 2026 deadline; no new 2027-activity call had opened as of this check.",
+      "summary": "The Council of Europe's European Youth Foundation funds international youth-led NGOs and networks working on human rights, democracy and youth participation, through One-off Youth Co-operation grants (up to EUR 25,000), Long-term Co-operation projects (up to EUR 60,000) and Pilot Activity Grants. Eligible activities explicitly include campaigns, advocacy projects, and the production of educational and other resources and research, alongside international meetings. Applicants must be youth-led (working with people aged 15-30) and based in a Council of Europe member state. The standard 2027-cycle One-off and Long-term calls closed on 1 October 2026, with 2027 grants already awarded following the Programming Committee's 30 June-1 July 2026 meeting on an earlier batch of applications.",
       "url": "https://www.coe.int/en/web/european-youth-foundation",
       "applyUrl": "https://www.coe.int/en/web/european-youth-foundation/calls",
       "applicantTypes": [
@@ -1601,7 +1601,7 @@
         "min": null,
         "max": 60000,
         "currency": "EUR",
-        "note": "Up to €25,000 for One-off Youth Co-operation activities; up to €60,000 for International Long-term Youth Co-operation projects. CoE's own call document for the long-term call gives an indicative budget of €600,000 for that call; a secondary source's combined one-off+long-term figure of ~€850,000 could not be reconciled with that. Pilot Activity Grant amounts and deadline structure could not be confirmed under EYF's revised Operational Regulations, in force since 24 December 2025."
+        "note": "Up to EUR 25,000 for One-off Youth Co-operation activities; up to EUR 60,000 for International Long-term Youth Co-operation projects. Pilot Activity Grant amounts could not be confirmed."
       },
       "deadline": "2026-10-01",
       "deadlineType": "recurring",
@@ -1611,10 +1611,10 @@
         "europe"
       ],
       "sourceId": "coe-youth-foundation",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Re-checked by WebSearch (funder page again returned HTTP 403 today). Confirms the 2027.C5.A/2027.C6.B deadline of 1 October 2026 and grant ceilings; no new 2027-activity call or Pilot Activity Grant details found. Applicant must be a youth-led NGO, informal youth collective or international youth network based in a Council of Europe member state working with people aged 15-30 — a standalone freelance journalist or conventional newsroom without a youth-led structure would not qualify on its own. Re-check closer to the next cycle (historically around April/October). Not confirmed on the funder's own page."
+      "notes": "Re-checked by WebSearch (funder page again returned HTTP 403 in yesterday's fetch and is not independently confirmed today). Confirms the standard 2027 cycle's one-off/long-term deadline of 1 October 2026 already closed, with grants for an earlier (1 April 2026 deadline) batch already awarded. A separate, Ukraine-specific 2027 call is open with its own 15 February 2027 deadline — recorded as its own entry, coe-youth-foundation-ukraine-cooperation-grants. Applicant must be a youth-led NGO, informal youth collective or international youth network based in a Council of Europe member state working with people aged 15-30 — a standalone freelance journalist or conventional newsroom without a youth-led structure would not qualify on its own. Not confirmed on the funder's own page."
     },
     {
       "id": "council-of-europe-journalists-matter-youth-grant",
@@ -1893,7 +1893,7 @@
       "id": "digital-freedom-fund-litigation-grants",
       "funder": "Digital Freedom Fund",
       "programme": "Litigation Track and Pre-Litigation Research Support Grants",
-      "summary": "The Digital Freedom Fund re-grants to the digital-rights community in Europe, funding strategic litigation, pre-litigation research, and post-litigation advocacy or enforcement work. Its grant criteria explicitly include defensive litigation such as SLAPPs and criminal prosecutions, alongside offensive cases on topics like surveillance, platform accountability and predictive policing. DFF's own application-process page now states the next call opens Monday 15 February 2027, with registration closing Tuesday 30 March 2027 and a final-application deadline of Monday 12 April 2027.",
+      "summary": "The Digital Freedom Fund re-grants to the digital-rights community in Europe, funding strategic litigation, pre-litigation research, and post-litigation advocacy or enforcement work. Its grant criteria explicitly include defensive litigation such as SLAPPs and criminal prosecutions, alongside offensive cases on topics like surveillance, platform accountability and predictive policing. DFF's own site states the next call for applications opens Monday 15 February 2027, with registration closing Tuesday 30 March 2027 and a final-application deadline of Monday 12 April 2027.",
       "url": "https://digitalfreedomfund.org/grants/",
       "applyUrl": "https://digitalfreedomfund.org/application-process/",
       "applicantTypes": [
@@ -1925,10 +1925,10 @@
         "europe"
       ],
       "sourceId": "digital-freedom-fund",
-      "lastVerified": "2026-11-23",
-      "confidence": "high",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
       "provenance": "auto",
-      "notes": "Today's own-page snapshot of digitalfreedomfund.org/grants/ and /application-process/ supersedes the previously recorded schedule (which had the call opening 23 Nov 2026 and a 17 Feb 2027 deadline): the funder's page now explicitly states 'Mon 15 February: Call for applications opens', 'Tues 30 March: Application registration closes', and 'Mon 12 April: Deadline for final applications' (all 2027). The same page also contains an apparently leftover reference to eligibility needing to be 'confirmed by 8 February', which predates the stated 15 February opening date and could not be reconciled - flagged here in case it reflects a copy-editing artifact on DFF's side. The SLAPP/defensive-litigation criterion and Council-of-Europe geographic scope were directly confirmed on today's snapshot. Grant-size figures remain from a secondary source, not DFF's own page."
+      "notes": "Re-checked against a snapshot of digitalfreedomfund.org fetched 2026-12-07 (not today), confirming the same schedule recorded previously: 'Mon 15 February: Call for applications opens', 'Tues 30 March: Application registration closes', 'Mon 12 April: Deadline for final applications' (all 2027). The SLAPP/defensive-litigation criterion and Council-of-Europe geographic scope are also confirmed there. Grant-size figures remain from a secondary source. Not confirmed on the funder's own page today."
     },
     {
       "id": "dw-akademie-international-journalism-traineeship-2028",
@@ -2526,7 +2526,7 @@
       "id": "erasmus-plus-participation-democratic-life-partnerships",
       "funder": "European Commission / Erasmus+ (Youth field)",
       "programme": "Key Action 2: Small-scale Partnerships & Cooperation Partnerships — 'Participation in Democratic Life' priority",
-      "summary": "Erasmus+ Key Action 2 offers Small-scale Partnerships (€30,000 or €60,000 lump sums) and Cooperation Partnerships (€120,000–€400,000) to organisations working in education, training, youth and sport. Projects must address at least one annual programme priority, and 'Participation in Democratic Life' explicitly names strengthening civic engagement and media literacy as a fundable focus. It is open to organisations in EU member states and associated Programme Countries such as Serbia.",
+      "summary": "Erasmus+ Key Action 2 offers Small-scale Partnerships (EUR 30,000 or EUR 60,000 lump sums) and Cooperation Partnerships (EUR 120,000-400,000) to organisations working in education, training, youth and sport. Projects must address at least one annual programme priority, and 'Participation in Democratic Life' has named strengthening civic engagement and media literacy as a fundable focus in past cycles. The 2027 call was published 25 November 2026 with a submission deadline of 9 March 2027.",
       "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/partnerships-for-cooperation",
       "applyUrl": "https://erasmus-plus.ec.europa.eu/opportunities/organisations/cooperation-among-organisations-and-institutions/partnerships-for-cooperation",
       "applicantTypes": [
@@ -2541,26 +2541,26 @@
         "youth"
       ],
       "track": "adjacent",
-      "eligibleActivity": "Partnerships for Cooperation must address at least one stated annual priority, and 'Participation in Democratic Life' explicitly covers strengthening civic engagement and media literacy. A media-literacy training, fact-checking curriculum, or youth-produced documentation/reporting project run jointly with a youth or education organisation fits this named priority directly.",
+      "eligibleActivity": "Partnerships for Cooperation must address at least one stated annual priority; in the 2026 Programme Guide 'Participation in Democratic Life' explicitly covered strengthening civic engagement and media literacy. A media-literacy training, fact-checking curriculum, or youth-produced documentation/reporting project run jointly with a youth or education organisation would fit this priority directly, though the 2027 Programme Guide's exact priority wording was not itself confirmed.",
       "amount": {
         "min": 30000,
         "max": 400000,
         "currency": "EUR",
-        "note": "Lump-sum grants: Small-scale Partnerships €30,000 or €60,000; Cooperation Partnerships €120,000/€250,000/€400,000."
+        "note": "Lump-sum grants: Small-scale Partnerships EUR 30,000 or EUR 60,000; Cooperation Partnerships up to EUR 400,000. Figures carried over from the 2026 cycle; third-party aggregators (university/consultancy sites, not the funder) report the same ceilings for 2027."
       },
-      "deadline": null,
-      "deadlineType": "recurring",
-      "opensAt": null,
-      "status": "upcoming",
+      "deadline": "2027-03-09",
+      "deadlineType": "fixed",
+      "opensAt": "2026-11-25",
+      "status": "open",
       "geoScope": [
         "europe-eu",
         "europe-eu-candidate"
       ],
       "sourceId": "erasmus-plus",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Today's own-page snapshot (5 pages, erasmus-plus.ec.europa.eu/opportunities in multiple EU languages) again returned only an accessibility-feedback widget with no programme content. The confirmed 2026 KA2 Small-scale Partnerships deadline (5 March 2026) has passed, and as of today's WebSearch no 2027 call or deadline has yet been published on erasmus-plus.ec.europa.eu; the 'Participation in Democratic Life' priority and media-literacy wording are carried over from the 2026 Programme Guide, which generally continues year to year but is not yet confirmed for 2027. Not confirmed on the funder's own page."
+      "notes": "A snapshot of erasmus-plus.ec.europa.eu fetched 2026-12-07 again returned only an accessibility-feedback widget with no programme content. WebSearch (not the funder's own page) found third-party reporting (a university research-funding office, an EU-grants aggregator) of a 2027 Cooperation Partnerships / NGO-strand deadline of 9 March 2027, 17:00 Brussels time, published 25 November 2026 — these dates replace the previous entry's 'no 2027 call found yet'. Whether 'Participation in Democratic Life' remains a named 2027 priority was not confirmed by any source read today. Not confirmed on the funder's own page."
     },
     {
       "id": "erste-stiftung-media-forward-fund",
@@ -2638,10 +2638,10 @@
         "RS"
       ],
       "sourceId": "eu-civil-society-facility",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Today's own-page snapshot (neighbourhood-enlargement.ec.europa.eu, 9 pages across EU languages) again returned only repeated multilingual site-navigation boilerplate with no call details; figures and priorities remain sourced from EU Delegation to Serbia (europa.rs) press coverage of the 2026 call. Not confirmed on the funder's own page."
+      "notes": "Today's own-page snapshot (neighbourhood-enlargement.ec.europa.eu, 9 pages across EU languages) again returned only repeated multilingual site-navigation boilerplate with no call details; figures and priorities remain sourced from EU Delegation to Serbia (europa.rs) press coverage of the 2026 call. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch: the EU's 2025-2027 multi-country Civil Society Facility and Media Programme action plan for the Western Balkans and Turkiye includes a dedicated Media Programme with a \"Public Interest Journalism & Investigative Reporting\" lot (~EUR1.5M, listed in an EU planning document as expected Q2 2026, still under development) and a separate ~EUR4.5M Civil Society Facility line (expected Q4, also under development); country-level rounds found for Kosovo (deadline 18 May 2026) and a GIZ-run Montenegro independent-media call (deadline 8 Nov 2026) have both closed. No new Serbia-specific or region-wide call with a live deadline found today. Kept closed/archive. Not confirmed on the funder's own page."
     },
     {
       "id": "eu-delegation-serbia-euinfonet-promotion-eu-values",
@@ -3247,10 +3247,10 @@
         "global"
       ],
       "sourceId": "european-cultural-foundation",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "No snapshot available (funder page again returned HTTP 404 today); details remain from WebSearch of ECF's own culturalfoundation.eu listing via secondary sources. Deadline was 30 September 2026, 17:00 CET; now closed. A separate new ECF call was found and checked but NOT recorded: a 'Creative Research Fellowship to Research ERASMUS and European Belonging' (EUR 10,000, deadline 1 December 2026), open to 'professional creative practitioners' residing in a Council of Europe member state — no source names journalism or documentary practice as an eligible route for this specific call, unlike the Historical Archives fellowship, so recording it would be inventing a fit not supported by the call's own stated eligibility. Not confirmed on the funder's own page."
+      "notes": "No snapshot available (funder page again returned HTTP 404 today); details remain from WebSearch of ECF's own culturalfoundation.eu listing via secondary sources, which still show this 30-Sep-2026 deadline as the latest for this fellowship. A separate ECF call, a 'Creative Research Fellowship to Research ERASMUS and European Belonging' (EUR 10,000, deadline 1 December 2026, now also closed), was checked again but NOT recorded: no source names journalism or documentary practice as an eligible route for that specific call, unlike the Historical Archives fellowship, so recording it would be inventing a fit not supported by the call's own stated eligibility. Note: the 'Milena Jesenská Fellowship' that surfaces in ECF-adjacent searches is run by IWM Vienna, not ECF, and is already tracked separately under the iwm-milena-jesenska source. Not confirmed on the funder's own page."
     },
     {
       "id": "friedrich-naumann-liberal-media-academy",
@@ -3326,10 +3326,10 @@
         "global"
       ],
       "sourceId": "frontline-defenders",
-      "lastVerified": "2026-11-23",
-      "confidence": "high",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
       "provenance": "auto",
-      "notes": "Today's own-page snapshot directly confirms the EUR 7,500 cap, what the grant covers (security, legal, medical, family assistance), the exclusions (no retrospective funding, no international organisations, no double-funding of the same purpose), and rolling review with no fixed deadline. The journalist-as-HRD framing is carried over from Front Line Defenders' separate human-rights-defender pages (not on this specific snapshot), the only part not confirmed on this page."
+      "notes": "Re-checked against a snapshot of frontlinedefenders.org fetched 2026-12-07 (not today), which confirms the EUR 7,500 cap, what the grant covers, exclusions, and rolling review with no fixed deadline. The journalist-as-HRD framing is carried over from Front Line Defenders' separate human-rights-defender pages, not this specific page. Not confirmed on the funder's own page today."
     },
     {
       "id": "fulbright-visiting-scholar-journalism-media",
@@ -3756,10 +3756,10 @@
         "asia-central"
       ],
       "sourceId": "ilga-europe",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "No local snapshot exists for ILGA-Europe (today's fetch also returned HTTP 404), so this stays based on WebSearch. Re-confirmed the Threat & Opportunity Response Fund as up to EUR 10,000 for up to 6 months, rolling; one secondary aggregator gave a conflicting 31-Dec-2026 deadline figure that could not be reconciled, so the previously recorded 1 August 2027 date is kept. ILGA-Europe's other current calls (Fund for Racial Justice — deadline 13 April 2026, now closed; a Ukraine partnership call — deadline 12 April 2026, now closed; Democracy Lab — closed September 2025) were checked and not recorded: all have closed with no new round confirmed, and none had a clear documentation/media eligible-activity route. Not confirmed on the funder's own page."
+      "notes": "ILGA-Europe's own site again returned HTTP 404 today, so this stays based on WebSearch. Re-confirmed the Threat & Opportunity Response Fund as up to EUR 10,000 for up to 6 months, rolling, contact-first (svetlana@ilga-europe.org). A fundsforngos.org aggregator again gives a conflicting 31-Dec-2026 deadline that cannot be reconciled with the funder's own rolling description; keeping the previously recorded 1 August 2027 date rather than switching to an unverified aggregator figure. ILGA-Europe's other current calls (Fund for Racial Justice — deadline 13 April 2026; a Ukraine partnership call — deadline 12 April 2026) have both closed and were not recorded: no documentation/media eligible-activity route and no new round found. Not confirmed on the funder's own page."
     },
     {
       "id": "internews-ukraine-media-society-fund-trafficking-displacement",
@@ -4405,7 +4405,7 @@
         "min": 10000,
         "max": 40000,
         "currency": "EUR",
-        "note": "2026 round ('A balanced democracy') total budget approximately EUR 725,000 across all projects; per-project grants EUR 10,000-40,000. Figures from secondary aggregators, not verbatim kbs-frb.be text."
+        "note": "2026 round ('A balanced democracy') total budget approximately EUR 725,000 across all projects; per-project grants EUR 10,000-40,000. A project showing measurable impact may, in exceptional circumstances, apply for additional 2027 funding, but that extension route is for existing grantees only, not a new open call. Figures from secondary aggregators, not verbatim kbs-frb.be text."
       },
       "deadline": "2026-10-08",
       "deadlineType": "recurring",
@@ -4415,10 +4415,10 @@
         "BE"
       ],
       "sourceId": "king-baudouin",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "This 2026 round closed 8 October 2026; kept as an archive entry since KBF runs this as a recurring annual fund. Today's snapshot (kbs-frb.be homepage and apply-support pages) listed only the Jacqueline Nonkels Prize (excluded as a prize) and the Prince Albert Fund (unrelated business-development grant) as current calls — this specific fund's own call page was not reachable in the snapshot, so a WebSearch was used to re-confirm the 2026 figures and check for a 2027 round; none was found yet. The 'individual journalists' eligibility and amount figures come from third-party aggregator text, not verbatim funder text — re-verify directly on kbs-frb.be before the next round. Not confirmed on the funder's own page."
+      "notes": "This 2026 round closed 8 October 2026; kept as an archive entry since KBF runs this as a recurring annual fund. No 2027 call for projects has been announced yet (confirmed again via WebSearch today); a 2027 continuation exists only as additional funding for existing grantees showing results, not a new open call. Today's search also surfaced two other King Baudouin-linked items not recorded here pending verification: a 'Belgian Bridge Grant Programme' reportedly funding investigative journalism (deadline 26 June 2026, already closed, details too thin to verify amount/eligibility) and KBF's co-funding of the EU's 'Pluralistic Media for Democracy' call (which belongs under the separate ec-journalism-partnerships source, not here). Not confirmed on the funder's own page."
     },
     {
       "id": "knight-wallace-fellowship",
@@ -5387,10 +5387,10 @@
         "RS"
       ],
       "sourceId": "no-embassy-belgrade",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "low",
       "provenance": "auto",
-      "notes": "Today's snapshot of norway.no/en/serbia carries only the embassy homepage and a GDPR policy page, with no mention of the BTD media fund (the actual call lives at gmfus.org, which this sourceId does not point to). WebSearch today newly surfaced that the Swiss Development Cooperation Office in Serbia also co-funds this mechanism alongside Norway, but still found no current application portal, deadline or grant-size range beyond the one predecessor-grant figure. Status kept 'open' on the strength of BTD's own 'ongoing' description; confidence stays low pending direct verification on gmfus.org. Not confirmed on the funder's own page."
+      "notes": "Today's snapshot of norway.no/en/serbia carries only the embassy homepage and a GDPR policy page, with no mention of the BTD media fund (the actual call lives at gmfus.org, which this sourceId does not point to). WebSearch today newly surfaced that the Swiss Development Cooperation Office in Serbia also co-funds this mechanism alongside Norway, but still found no current application portal, deadline or grant-size range beyond the one predecessor-grant figure. Status kept 'open' on the strength of BTD's own 'ongoing' description; confidence stays low pending direct verification on gmfus.org. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch: BTD grantmaking page still describes \"Support to Improved Media Environment in Serbia (2026-2030)\" as an ongoing programme; no new standalone call or application portal found beyond the 2024 round already on file. Status kept open on the strength of that ongoing description; confidence remains low. Not confirmed on the funder's own page."
     },
     {
       "id": "norad-moldova-information-integrity-media-resilience",
@@ -5957,7 +5957,7 @@
         "min": null,
         "max": null,
         "currency": "USD",
-        "note": "RBF's Western Balkans program budget is reported at roughly USD 4.15 million per year across about 15 grantee organisations (from secondary reporting, not the funder's own page); no individual grant-size figure is stated. RBF-wide, 2025 grants averaged about USD 165,866, with 42% of grants for general support (per RBF's own grants-search page, re-confirmed today)."
+        "note": "RBF's Western Balkans program budget is reported at roughly USD 4.15 million per year across about 15 grantee organisations (from secondary reporting, not the funder's own page); no individual grant-size figure is stated. RBF-wide, 2025 grants averaged about USD 165,866, with 42% of grants for general support (per RBF's own grants-search page)."
       },
       "deadline": null,
       "deadlineType": "rolling",
@@ -5967,10 +5967,10 @@
         "europe-western-balkans"
       ],
       "sourceId": "rockefeller-brothers",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Re-checked against today's snapshot of RBF's Western Balkans page, which again confirms the program's democratic-practice/civil-society focus, its coverage of Serbia, Montenegro, Kosovo and Bosnia and Herzegovina, and that it 'does not fund scholarship or fellowship programs' and offers 'minimal resources ... for unsolicited grant applicants' -- but the own-page text still does not itself mention media or journalism. The finding that independent media/investigative journalism (e.g. OCCRP, BIRN) is an actively funded category continues to rest on secondary reporting and RBF's own public grants-search grantee pages, not on the Western Balkans program-page text itself. No change found. Not confirmed on the funder's own page."
+      "notes": "Today's snapshot of rbf.org is a generic homepage crawl (676 lines) with no mention of the Western Balkans program, media, or journalism specifically; it adds nothing beyond what was already on file, so no change found via snapshot or WebSearch. The finding that independent media/investigative journalism (e.g. OCCRP, BIRN) is an actively funded category continues to rest on secondary reporting and RBF's own public grants-search grantee pages, not on the Western Balkans program-page text itself. Not confirmed on the funder's own page."
     },
     {
       "id": "rsf-assistance",
@@ -6514,7 +6514,7 @@
         "min": 180000,
         "max": 200000,
         "currency": "USD",
-        "note": "Budget range reported by secondary sources for this call; not confirmed on UN Women's own page in this pass (unwomen.org/en/about-us/procurement, the sources.json URL, returned HTTP 403 again today)."
+        "note": "Budget range reported by secondary sources for this call; not confirmed on UN Women's own page (unwomen.org/en/about-us/procurement, the sources.json URL, returned HTTP 403 again today)."
       },
       "deadline": "2026-06-12",
       "deadlineType": "recurring",
@@ -6524,10 +6524,10 @@
         "europe-western-balkans"
       ],
       "sourceId": "un-women",
-      "lastVerified": "2026-11-24",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "No action this sweep: snapshot failed again (HTTP 403), and a WebSearch sweep of UN Women regional/country 'programme-implementation' pages (ECA, Arab States, Africa, Palestine) found only other calls, all with deadlines already passed as of today (e.g. Sinjar/Iraq awareness-raising CFP, deadline 23 July 2026; Arab States CSO Dialogue, deadline 16 July 2026; Spotlight Initiative Africa, deadline 27 July 2026) — none media/communications-eligible and open today. One live item found, a UN Women Ukraine vendor RFP for a '16 Days of Activism' communication campaign (deadline 16 Oct 2026), was not recorded as a grant entry since it is a procurement/vendor tender rather than a CSO grant call. Not confirmed on the funder's own page."
+      "notes": "No change this sweep: snapshot failed again (HTTP 403), and a fresh WebSearch of UN Women regional/country 'programme-implementation' pages (ECA, Asia-Pacific, Arab States, Africa, Palestine) found several newer 2026 calls touching media/awareness-raising themes (e.g. a Western Balkans media-training-on-TF-VAW call, a Nepal gender-sensitive-media-practices call, an Afghanistan gender/climate/social-cohesion call), but every one already has a deadline that has passed as of today, and none is media/communications-eligible AND open. Not confirmed on the funder's own page."
     },
     {
       "id": "urgent-action-fund-opportunity-grant",
@@ -6571,10 +6571,10 @@
         "mena"
       ],
       "sourceId": "urgent-action-fund",
-      "lastVerified": "2026-11-24",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "sources.json's URL and this entry's former applyUrl (urgentactionfund.org/apply-for-a-grant/) again 404'd today, and the funder's page remains unreachable directly from this environment (WebFetch DNS failure); programme terms (USD 8,000 cap, 6-month period, advocacy/awareness-raising/public-discourse purpose) were reconfirmed unchanged via WebSearch of the funder's 'Our Grants' page content, so applyUrl was updated to that working page (urgentactionfund.org/our-grants/) in place of the dead apply-for-a-grant link. No 2026-specific change to amounts or regional scope found. A funder-database aggregator (Impala) claims UAF does not accept unsolicited proposals and funds by invitation only, conflicting with UAF's and Benevity's own descriptions of an open rolling application process; could not resolve the conflict today (funder site still unreachable from this sandbox). Not confirmed on the funder's own page."
+      "notes": "sources.json's URL still cannot be reached directly from this environment (WebFetch blocked); programme terms (USD 8,000 cap, 6-month period, advocacy/awareness-raising/public-discourse purpose) reconfirmed unchanged via WebSearch today, including a direct result for urgentactionfund.org/our-grants/opportunity-grants (plural form also seen in some listings) alongside the applyUrl already on file. No 2026-specific change to amounts or regional scope found. Not confirmed on the funder's own page."
     },
     {
       "id": "urgent-action-fund-security-grant",
@@ -6582,7 +6582,7 @@
       "programme": "Security Grant",
       "summary": "A rapid-response grant of up to USD 8,000 over a 3-month period for women, trans and non-binary activists whose safety and security is at risk because of their activism, including digital, legal and physical threats.",
       "url": "https://urgentactionfund.org/our-grants/",
-      "applyUrl": "https://urgentactionfund.org/security-grant-form/",
+      "applyUrl": "https://urgentactionfund.org/our-grants/security-grant/",
       "applicantTypes": [
         "organisation",
         "freelancer"
@@ -6618,10 +6618,10 @@
         "mena"
       ],
       "sourceId": "urgent-action-fund",
-      "lastVerified": "2026-11-24",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Same access caveat as the Opportunity Grant entry: sources.json's URL 404s and the funder's own page is unreachable here (WebFetch DNS failure); programme terms (USD 8,000 cap, 3-month period, activist-safety purpose) reconfirmed unchanged via WebSearch today. A funder-database aggregator (Impala) claims UAF does not accept unsolicited proposals and funds by invitation only, conflicting with UAF's and Benevity's own descriptions of an open rolling application process; could not resolve the conflict today (funder site still unreachable from this sandbox). Not confirmed on the funder's own page."
+      "notes": "Same access caveat as the Opportunity Grant entry: the funder's own page is unreachable here (WebFetch blocked); programme terms (USD 8,000 cap, 3-month period, activist-safety purpose) reconfirmed unchanged via WebSearch today, which also surfaced urgentactionfund.org/our-grants/security-grant/ as the live application page (updated applyUrl to this confirmed URL, replacing the previously recorded urgentactionfund.org/security-grant-form/, which no longer appeared in results). Not confirmed on the funder's own page."
     },
     {
       "id": "us-embassy-belgrade-democracy-commission-small-grants",
@@ -7389,10 +7389,10 @@
         "TG"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (4 Sep 2026) passed; the AIJC 2026 conference (10-12 Nov 2026, Nairobi) has now concluded. No 2027 round announced yet. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (4 Sep 2026) passed; the AIJC 2026 conference (10-12 Nov 2026, Nairobi) has now concluded. No 2027 round announced yet. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gijn-grants-correctiv-exile-journalist-in-residence-2026",
@@ -7426,10 +7426,10 @@
         "global"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Two 2026 rounds confirmed (deadlines 28 Feb and 31 May 2026, Berlin residencies of up to two journalists each); eligibility limited to professional journalists in exile due to persecution tied to their work. No 2027 cohort call found yet. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Two 2026 rounds confirmed (deadlines 28 Feb and 31 May 2026, Berlin residencies of up to two journalists each); eligibility limited to professional journalists in exile due to persecution tied to their work. No 2027 cohort call found yet. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gijn-grants-gijc2027-fellowship",
@@ -7465,10 +7465,10 @@
         "global"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (31 Jan 2027) and conference dates/venue (19-23 Oct 2027, Rotterdam) reconfirmed via WebSearch today; aimed at journalists from the Global South and historically underrepresented groups. No snapshot available for gijn-grants (funder site returns HTTP 403 to automated fetches). Not confirmed on the funder's own page."
+      "notes": "Deadline (31 Jan 2027) and conference dates/venue (19-23 Oct 2027, Rotterdam) reconfirmed via WebSearch today; aimed at journalists from the Global South and historically underrepresented groups. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gijn-grants-mcgraw-fellowship-business-journalism",
@@ -7504,10 +7504,10 @@
         "US"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "The Fall 2026 round (deadline 12 Oct 2026) closed; next round is Spring 2027 with a 12 April 2027 deadline (exact opening date not stated). Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "The Fall 2026 round (deadline 12 Oct 2026) closed; next round is Spring 2027 with a 12 April 2027 deadline (exact opening date not stated). Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gijn-grants-mongabay-sea-ocean-reporting-fellowship-2026",
@@ -7542,10 +7542,10 @@
         "asia-southeast"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "2026 cohort ran 25 Jun 2026 application through 1 Sep 2026-28 Feb 2027 programme period (currently underway); no 2027 open call found yet. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "2026 cohort ran 25 Jun 2026 application through 1 Sep 2026-28 Feb 2027 programme period (currently underway); no 2027 open call found yet. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gijn-grants-nias-safe-haven-fellowship-2027-28",
@@ -7580,10 +7580,10 @@
         "global"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Application window runs to 14 December 2026, 12:00 CET (noon), now nine days away. Five-month residency, Sep-Jan/Feb-Jun terms, for scholars/writers/artists/journalists whose work is at risk. No snapshot available for gijn-grants (funder site returns HTTP 403 to automated fetches). Reconfirmed 2026-12-05 via WebSearch; no change found. Not confirmed on the funder's own page."
+      "notes": "Application window runs to 14 December 2026, 12:00 CET (noon), now nine days away. Five-month residency, Sep-Jan/Feb-Jun terms, for scholars/writers/artists/journalists whose work is at risk. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gijn-grants-nyt-fellowship-program-2027",
@@ -7618,10 +7618,10 @@
         "GB"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline remains genuinely contested across secondary aggregators: most independent sources converge on 20 Nov 2026 5pm ET for the 2027-28 cycle, with one outlier giving 19 Nov and another giving 30 Nov. As of today that convergent 20 Nov deadline has passed, so marked closed; the single 30 Nov outlier claim remains unresolved and could not be corroborated on nytco.com itself. No 2027-28 successor information found. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline remains genuinely contested across secondary aggregators: most independent sources converge on 20 Nov 2026 5pm ET for the 2027-28 cycle, with one outlier giving 19 Nov and another giving 30 Nov. As of today that convergent 20 Nov deadline has passed, so marked closed; the single 30 Nov outlier claim remains unresolved and could not be corroborated on nytco.com itself. No 2027-28 successor information found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gijn-grants-rji-professional-innovation-fellowship-2027",
@@ -7657,10 +7657,10 @@
         "global"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Secondary summaries of RJI's own fellowship page state deadline '8 January' with Q&A webinar 6 Jan 2027, finalist interviews 5-23 Apr 2027, fellowship beginning 28 Jun 2027. Primarily remote, open worldwide to individuals and organisations. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Secondary summaries of RJI's own fellowship page state deadline '8 January' with Q&A webinar 6 Jan 2027, finalist interviews 5-23 Apr 2027, fellowship beginning 28 Jun 2027. Primarily remote, open worldwide to individuals and organisations. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "ijnet-opportunities-dfrlab-digital-sherlocks",
@@ -7694,10 +7694,10 @@
         "global"
       ],
       "sourceId": "ijnet-opportunities",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "2026 cohort closed, deadline 11 May 2026; no 2027 cohort found. ijnet.org/en/rss.xml remains a dead archive feed of old blog posts with no live current opportunities surfacing in search; this is the one genuine (already-closed) item. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "2026 cohort closed, deadline 11 May 2026; no 2027 cohort found. ijnet.org/en/rss.xml remains a dead archive feed of old blog posts with no live current opportunities surfacing in search; this is the one genuine (already-closed) item. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "ejc-funding-journalism-science-alliance-2026",
@@ -7735,10 +7735,10 @@
         "europe"
       ],
       "sourceId": "ejc-funding",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of EJC's two-year (2025-2027), EUR 2.7m Journalism Science Alliance programme pairing journalists with academic/research institutions. The 2026 call (EUR 1m budget, three EUR 10k/20k/50k tiers) closed; no 2027 call surfaced in WebSearch today (no snapshot available). Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of EJC's two-year (2025-2027), EUR 2.7m Journalism Science Alliance programme pairing journalists with academic/research institutions. The 2026 call (EUR 1m budget, three EUR 10k/20k/50k tiers) closed; no 2027 call surfaced in WebSearch today ( Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "ejc-funding-oda-germany-grants-round-2-2026",
@@ -7774,10 +7774,10 @@
         "DE"
       ],
       "sourceId": "ejc-funding",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "German media professionals/outlets reporting on maternal/child health, part of a wider ODA-Germany programme. No further round surfaced in WebSearch today (no snapshot available). Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "German media professionals/outlets reporting on maternal/child health, part of a wider ODA-Germany programme. No further round surfaced in WebSearch today ( Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "ejc-funding-european-media-leaders-climate-solutions-fellowship",
@@ -7814,10 +7814,10 @@
         "europe"
       ],
       "sourceId": "ejc-funding",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Fellowship for 12 media leaders revolutionising climate reporting across Europe, run with the Solutions Journalism Network; still no deadline date or next round surfaced in WebSearch today (no snapshot available). Kept as closed/archive. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Fellowship for 12 media leaders revolutionising climate reporting across Europe, run with the Solutions Journalism Network; still no deadline date or next round surfaced in WebSearch today ( Kept as closed/archive. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-belgian-bridge",
@@ -7852,10 +7852,10 @@
         "BE"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Collaborative investigative projects by Dutch- and French-speaking Belgian journalists, piloted with the King Baudouin Foundation (EUR 100,000 total pilot pot). No new round surfaced via WebSearch today (no snapshot available); kept closed/archive. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Collaborative investigative projects by Dutch- and French-speaking Belgian journalists, piloted with the King Baudouin Foundation (EUR 100,000 total pilot pot). No new round surfaced via WebSearch today ( Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-environmental-investigative-journalism",
@@ -7891,10 +7891,10 @@
         "europe"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Cross-border teams investigating environmental issues; must publish in 2+ outlets in different countries; EUR 400,000 available per call historically. This legacy umbrella name appears superseded by named sub-programmes (Invisible Life, Earth Services, Fossil Fuel Grants). No new round surfaced today. Kept closed/archive. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Cross-border teams investigating environmental issues; must publish in 2+ outlets in different countries; EUR 400,000 available per call historically. This legacy umbrella name appears superseded by named sub-programmes (Invisible Life, Earth Services, Fossil Fuel Grants). No new round surfaced today. Kept closed/archive. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-european-cross-border-grants",
@@ -7930,10 +7930,10 @@
         "europe"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Award-winning programme (running since 2009, expert-reviewed component since 2019) supporting cross-border teams of professional journalists and/or news outlets on original, in-depth investigations relevant to European audiences; over 700 investigations supported. Next deadline (7 January 2027, 13:00 CET) reconfirmed via WebSearch today across multiple secondary listings. Not confirmed on the funder's own page."
+      "notes": "Award-winning programme (running since 2009, expert-reviewed component since 2019) supporting cross-border teams of professional journalists and/or news outlets on original, in-depth investigations relevant to European audiences; over 700 investigations supported. Next deadline (7 January 2027, 13:00 CET) reconfirmed via WebSearch today across multiple secondary listings. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-invisible-life-grant-programme",
@@ -7968,10 +7968,10 @@
         "europe"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of Journalismfund's Environmental Investigative Journalism Grant programme, supported by Coefficient Giving; funds cross-border teams investigating farm-animal welfare (chickens, farmed fish and pigs especially encouraged) and related supply-chain/economic angles. No new information found via WebSearch today specifically on this sub-programme; deadline 14 Jan 2027 kept unchanged. Reconfirmed 2026-12-05. Not confirmed on the funder's own page."
+      "notes": "Part of Journalismfund's Environmental Investigative Journalism Grant programme, supported by Coefficient Giving; funds cross-border teams investigating farm-animal welfare (chickens, farmed fish and pigs especially encouraged) and related supply-chain/economic angles. No new information found via WebSearch today specifically on this sub-programme; deadline 14 Jan 2027 kept unchanged. Reconfirmed 2026-12-05. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-pascal-decroos-fund",
@@ -8006,10 +8006,10 @@
         "BE"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Journalismfund Europe's oldest grant programme (since 1999), subsidised by the Flemish Government, supporting investigative journalism in Dutch-language Belgian media. Deadline 21 January 2027 reconfirmed via WebSearch today; one secondary aggregator today separately cites an 11 February 2027 deadline alongside the 21 Jan date without clarifying which programme it belongs to -- flagged as an unresolved discrepancy, primary 21 Jan 2027 date kept. Not confirmed on the funder's own page."
+      "notes": "Journalismfund Europe's oldest grant programme (since 1999), subsidised by the Flemish Government, supporting investigative journalism in Dutch-language Belgian media. Deadline 21 January 2027 reconfirmed via WebSearch today; one secondary aggregator today separately cites an 11 February 2027 deadline alongside the 21 Jan date without clarifying which programme it belongs to -- flagged as an unresolved discrepancy, primary 21 Jan 2027 date kept. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-professional-development-environmental-journalism",
@@ -8045,10 +8045,10 @@
         "europe"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Capacity-building grant for organisations (not individuals) delivering training/coaching/fellowships for environmental investigative journalists in Europe; ~EUR75,000 per call historically. No new round surfaced today. Kept closed/archive. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Capacity-building grant for organisations (not individuals) delivering training/coaching/fellowships for environmental investigative journalists in Europe; ~EUR75,000 per call historically. No new round surfaced today. Kept closed/archive. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "ij4eu-freelancer-support-scheme",
@@ -8086,10 +8086,10 @@
         "NO"
       ],
       "sourceId": "ij4eu",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "IJ4EU's Freelancer Support Scheme (managed by the European Journalism Centre) provides grants of up to EUR 20,000 plus mentoring, training and networking to cross-border teams made up predominantly of freelance journalists operating outside newsroom structures. Reconfirmed via WebSearch today against IJ4EU's own published 2026-27 calendar: second call opened 1 December 2026, closes 2 February 2027 (nine weeks after launch); overall cycle distributes EUR 1.6 million. Eligible: all 27 EU member states plus Albania, Bosnia and Herzegovina, Georgia, Iceland, Liechtenstein, Montenegro, North Macedonia, Norway, Serbia and Ukraine. Not confirmed on the funder's own page (fetched today)."
+      "notes": "IJ4EU's Freelancer Support Scheme (managed by the European Journalism Centre) provides grants of up to EUR 20,000 plus mentoring, training and networking to cross-border teams made up predominantly of freelance journalists operating outside newsroom structures. Reconfirmed via WebSearch today against IJ4EU's own published 2026-27 calendar: second call opened 1 December 2026, closes 2 February 2027 (nine weeks after launch); overall cycle distributes EUR 1.6 million. Eligible: all 27 EU member states plus Albania, Bosnia and Herzegovina, Georgia, Iceland, Liechtenstein, Montenegro, North Macedonia, Norway, Serbia and Ukraine. Second 2026-27 call confirmed open since 1 Dec 2026, deadline 2 Feb 2027 (per WebSearch coverage of IJ4EUs own 2026-27 calendar). Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "ij4eu-investigation-support-scheme",
@@ -8128,10 +8128,10 @@
         "NO"
       ],
       "sourceId": "ij4eu",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "IJ4EU's Investigation Support Scheme (managed by the International Press Institute) provides grants of EUR 5,000-50,000 (up to 100% of project costs) to cross-border journalistic teams of any kind. Reconfirmed via WebSearch today against IJ4EU's own published 2026-27 calendar: second call opened 1 December 2026, closes 2 February 2027. Same eligible-country list as the Freelancer Support Scheme. Not confirmed on the funder's own page (fetched today)."
+      "notes": "IJ4EU's Investigation Support Scheme (managed by the International Press Institute) provides grants of EUR 5,000-50,000 (up to 100% of project costs) to cross-border journalistic teams of any kind. Reconfirmed via WebSearch today against IJ4EU's own published 2026-27 calendar: second call opened 1 December 2026, closes 2 February 2027. Same eligible-country list as the Freelancer Support Scheme. Second 2026-27 call confirmed open since 1 Dec 2026, deadline 2 Feb 2027 (per WebSearch coverage of IJ4EUs own 2026-27 calendar). Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "ij4eu-uncovered-2026-travel-grant",
@@ -8167,10 +8167,10 @@
         "europe"
       ],
       "sourceId": "ij4eu",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "One-off, event-specific call for the UNCOVERED 2026 conference (held 17-18 Sept 2026, Budapest); 20 Aug 2026 deadline long passed. Kept as closed/archive since a comparable grant likely recurs around the next UNCOVERED conference; no UNCOVERED 2027 travel-grant call found yet. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "One-off, event-specific call for the UNCOVERED 2026 conference (held 17-18 Sept 2026, Budapest); 20 Aug 2026 deadline long passed. Kept as closed/archive since a comparable grant likely recurs around the next UNCOVERED conference; no UNCOVERED 2027 travel-grant call found yet. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-africa-reporting-grants",
@@ -8205,10 +8205,10 @@
         "africa"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants, awarded via the Center's general grant application. Snapshot (fetched 2026-10-17) still lists this category under Focus Areas/opportunities; no new special call found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants, awarded via the Center's general grant application. Snapshot (fetched 2026-10-17) still lists this category under Focus Areas/opportunities; no new special call found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-african-radio-engagement-initiatives",
@@ -8244,10 +8244,10 @@
         "africa-sub-saharan"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Co-designs participatory radio/podcasts in East, Southern, West Africa based on Pulitzer-supported climate/labor reporting; flat $2,500 per partner outlet. Appears to recur annually (2026 round closed 15 Apr 2026, six stations selected from 173 proposals); no 2027 round found yet. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Co-designs participatory radio/podcasts in East, Southern, West Africa based on Pulitzer-supported climate/labor reporting; flat $2,500 per partner outlet. Appears to recur annually (2026 round closed 15 Apr 2026, six stations selected from 173 proposals); no 2027 round found yet. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-ai-accountability-fellowship",
@@ -8286,10 +8286,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Fifth cohort ran 2026-2027 (Sep 2026-Jul 2027, 8-10 journalists), reporting on AI in policing, healthcare, hiring, social welfare, surveillance. The fifth cohort's 12 Jul 2026 deadline is closed; no sixth cohort announced yet. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Fifth cohort ran 2026-2027 (Sep 2026-Jul 2027, 8-10 journalists), reporting on AI in policing, healthcare, hiring, social welfare, surveillance. The fifth cohort's 12 Jul 2026 deadline is closed; no sixth cohort announced yet. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-ai-reporting-grants",
@@ -8325,10 +8325,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants; snapshot (fetched 2026-10-17) confirms its own dedicated page still live. No new special call found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants; snapshot (fetched 2026-10-17) confirms its own dedicated page still live. No new special call found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-campus-consortium-reporting-fellowships",
@@ -8363,10 +8363,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Restricted to current students of Campus Consortium partner schools; mentored by Pulitzer Center staff and a professional journalist; $2,000-5,000 varies by school. Snapshot (fetched 2026-10-17) confirms its dedicated page is still live. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Restricted to current students of Campus Consortium partner schools; mentored by Pulitzer Center staff and a professional journalist; $2,000-5,000 varies by school. Snapshot (fetched 2026-10-17) confirms its dedicated page is still live. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-climate-labor-reporting-grants",
@@ -8402,10 +8402,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants. No new special call found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants. No new special call found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-conflict-peace-reporting-grants",
@@ -8441,10 +8441,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the catalogue of rolling Reporting Grants; high-risk/conflict-zone reporting requires an ACOS-Alliance-conforming safety plan; dedicated page confirmed still live in the snapshot. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the catalogue of rolling Reporting Grants; high-risk/conflict-zone reporting requires an ACOS-Alliance-conforming safety plan; dedicated page confirmed still live in the snapshot. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-gender-equality-grant",
@@ -8479,10 +8479,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "With PIMCO; rolling review, average ~$5,000. One aggregator's 'Deadline: 31-Dec-2026' heading conflicts with that page's own rolling-review body text and continues to be disregarded. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "With PIMCO; rolling review, average ~$5,000. One aggregator's 'Deadline: 31-Dec-2026' heading conflicts with that page's own rolling-review body text and continues to be disregarded. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-global-reporting-grants",
@@ -8517,10 +8517,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "The Center's signature catch-all rolling reporting grant, no topic/location restriction; confirmed still live in the snapshot. No new special call found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "The Center's signature catch-all rolling reporting grant, no topic/location restriction; confirmed still live in the snapshot. No new special call found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-health-global-south-reporting-grants",
@@ -8556,10 +8556,10 @@
         "US"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "One-off special call on cuts to US health aid in the Global South (children's/women's health, HIV, malnutrition); $5,000-$20,000 budgets. The 30 Mar 2026 deadline is closed; no successor round found; distinct from the general Global Reporting Grants. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "One-off special call on cuts to US health aid in the Global South (children's/women's health, HIV, malnutrition); $5,000-$20,000 budgets. The 30 Mar 2026 deadline is closed; no successor round found; distinct from the general Global Reporting Grants. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-impact-initiative-grants-2026",
@@ -8595,10 +8595,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Extends reach/impact of already-supported journalism (not new reporting); open to past/current Pulitzer Center grantees published on or after Jan 2021. The 3 Nov 2026 deadline has passed; selection notices were scheduled 19-25 Nov 2026 with contracts due 1 Dec 2026 (so notices may be going out today); no third round announced yet. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Extends reach/impact of already-supported journalism (not new reporting); open to past/current Pulitzer Center grantees published on or after Jan 2021. The 3 Nov 2026 deadline has passed; selection notices were scheduled 19-25 Nov 2026 with contracts due 1 Dec 2026 (so notices may be going out today); no third round announced yet. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-longworth-media-fellowship",
@@ -8634,10 +8634,10 @@
         "US"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Funded by the Clinton Family Fund; one or two Chicago-area fellows (staff or freelance) each year. The 2026 round (deadline 15 Mar 2026, two Chicago-area fellows - Stephanie Zimmermann and Wendy Wei - named Mar 2026) is closed; no next-cycle date found (a third-party 'March 2027' projection is unconfirmed). Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Funded by the Clinton Family Fund; one or two Chicago-area fellows (staff or freelance) each year. The 2026 round (deadline 15 Mar 2026, two Chicago-area fellows - Stephanie Zimmermann and Wendy Wei - named Mar 2026) is closed; no next-cycle date found (a third-party 'March 2027' projection is unconfirmed). Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-machine-learning-reporting-grants",
@@ -8673,10 +8673,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants. No new special call found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants. No new special call found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-mental-well-being-reporting-fellowship",
@@ -8711,10 +8711,10 @@
         "US"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Supported by the IV Fund; four fellows selected for the 2026 cohort, each receiving a flat $4,000 grant to report spring/summer 2026. The 5 Jan 2026 deadline is long closed; a similar call reportedly ran in 2024 with a mid-November deadline, suggesting periodic rather than strictly annual recurrence. No new call found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Supported by the IV Fund; four fellows selected for the 2026 cohort, each receiving a flat $4,000 grant to report spring/summer 2026. The 5 Jan 2026 deadline is long closed; a similar call reportedly ran in 2024 with a mid-November deadline, suggesting periodic rather than strictly annual recurrence. No new call found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-ocean-fisheries-reporting-grants",
@@ -8750,10 +8750,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants; distinct from the separately-staffed Ocean Reporting Network fellowship; dedicated page confirmed still live in the snapshot. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the Pulitzer Center's catalogue of topic-specific rolling Reporting Grants; distinct from the separately-staffed Ocean Reporting Network fellowship; dedicated page confirmed still live in the snapshot. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-ocean-reporting-network-fellowship",
@@ -8789,10 +8789,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Fourth-cohort deadline 13 Sep 2026 (closed), cohort begins Jan 2027; freelancers need a host newsroom willing to publish and a credible publication/engagement strategy. No fifth-cohort date found yet. Sourced from WebSearch/aggregators only. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Fourth-cohort deadline 13 Sep 2026 (closed), cohort begins Jan 2027; freelancers need a host newsroom willing to publish and a credible publication/engagement strategy. No fifth-cohort date found yet. Sourced from WebSearch/aggregators only. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-persephone-miel-fellowship",
@@ -8827,10 +8827,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "With Internews; supports a journalist outside the US/Western Europe reporting in their home country for international placement. The 2026 round (deadline 15 Mar 2026) is closed; no next-cycle date found. A third-party 'October 2026' projection for a next cycle is explicitly unconfirmed and conflicts with this programme's historical spring deadlines, so not used. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "With Internews; supports a journalist outside the US/Western Europe reporting in their home country for international placement. The 2026 round (deadline 15 Mar 2026) is closed; no next-cycle date found. A third-party 'October 2026' projection for a next cycle is explicitly unconfirmed and conflicts with this programme's historical spring deadlines, so not used. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-post-graduate-reporting-fellowship",
@@ -8863,10 +8863,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Restricted to recent graduates of partner universities; stipend plus mentorship and Washington Weekend invitation. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Restricted to recent graduates of partner universities; stipend plus mentorship and Washington Weekend invitation. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-rainforest-investigations-network-fellowship",
@@ -8902,10 +8902,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Recruiting its sixth cohort; individuals (not groups/outlets) apply, freelancers need a host-newsroom letter of support, staff may also apply; full-year commitment, must publish during the fellowship year. The 22 May 2026 deadline (one French-language listing says 30 Apr 2026) is closed either way; no seventh-cohort date found yet. Sourced from WebSearch/aggregators only. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Recruiting its sixth cohort; individuals (not groups/outlets) apply, freelancers need a host-newsroom letter of support, staff may also apply; full-year commitment, must publish during the fellowship year. The 22 May 2026 deadline (one French-language listing says 30 Apr 2026) is closed either way; no seventh-cohort date found yet. Sourced from WebSearch/aggregators only. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-rainforest-reporting-grants",
@@ -8941,10 +8941,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the catalogue of rolling Reporting Grants (deforestation, conservation); third-party listings describe budgets up to roughly $15,000; distinct from the separately-staffed Rainforest Investigations Network fellowship. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the catalogue of rolling Reporting Grants (deforestation, conservation); third-party listings describe budgets up to roughly $15,000; distinct from the separately-staffed Rainforest Investigations Network fellowship. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-transparency-governance-reporting-grants",
@@ -8980,10 +8980,10 @@
         "global"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the catalogue of rolling Reporting Grants; dedicated page confirmed still live in the snapshot. A one-off, now-closed 'Special Call for proposals for environmental reporting focusing on transparency and governance' (deadline 28 Feb 2026) exists but is not tracked separately. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the catalogue of rolling Reporting Grants; dedicated page confirmed still live in the snapshot. A one-off, now-closed 'Special Call for proposals for environmental reporting focusing on transparency and governance' (deadline 28 Feb 2026) exists but is not tracked separately. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-us-democracy-reporting-grants",
@@ -9020,10 +9020,10 @@
         "US"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "One-off special call on threats to US democracy (voting access, voting-law changes); open to freelancers with a newsroom publication commitment. The 31 Aug 2026 deadline is closed; no successor round found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "One-off special call on threats to US democracy (voting access, voting-law changes); open to freelancers with a newsroom publication commitment. The 31 Aug 2026 deadline is closed; no successor round found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "pulitzer-center-us-local-reporting-grants",
@@ -9058,10 +9058,10 @@
         "US"
       ],
       "sourceId": "pulitzer-center",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of the catalogue of rolling Reporting Grants, US-focused; 'U.S. Local News Reporting' initiative confirmed still listed in the snapshot. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of the catalogue of rolling Reporting Grants, US-focused; 'U.S. Local News Reporting' initiative confirmed still listed in the snapshot. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-alex-duval-smith-memorial-fund",
@@ -9096,10 +9096,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "A named sub-fund of IWMF's general Emergency Fund, under Safety > Emergency Assistance; rolling. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "A named sub-fund of IWMF's general Emergency Fund, under Safety > Emergency Assistance; rolling. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-coalition-against-online-violence",
@@ -9135,10 +9135,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "80+ organisation coalition; free digital-safety consultations, online-violence response hub, multilingual training; explicitly not rapid/emergency response; requires journalism as primary profession. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "80+ organisation coalition; free digital-safety consultations, online-violence response hub, multilingual training; explicitly not rapid/emergency response; requires journalism as primary profession. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-elizabeth-neuffer-fellowship",
@@ -9173,10 +9173,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Academic/professional fellowship for women and nonbinary journalists (3+ years' experience) focused on human rights and social justice; combines coursework at MIT's Center for International Studies with internships at The Boston Globe and The New York Times. Yesterday's snapshot (fetched 2026-12-03, not today) showed the 2027 round closed, decisions by end-July 2026, no new round visible. No same-day confirmation obtained today; downgraded from high to medium since no snapshot of the funder's own page was fetched today. Not confirmed on the funder's own page."
+      "notes": "Academic/professional fellowship for women and nonbinary journalists (3+ years' experience) focused on human rights and social justice; combines coursework at MIT's Center for International Studies with internships at The Boston Globe and The New York Times. Yesterday's snapshot (fetched 2026-12-03, not today) showed the 2027 round closed, decisions by end-July 2026, no new round visible. No same-day confirmation obtained today; downgraded from high to medium since no snapshot of the funder's own page was fetched today. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-expresate-lgbtqi-womens-rights-reporting-initiative",
@@ -9216,10 +9216,10 @@
         "MX"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "With the Foundation for a Just Society; selected journalists complete inclusive-journalism and safety training, then can apply for LGBTQI+/gender-focused reporting grants (amount not published). No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "With the Foundation for a Just Society; selected journalists complete inclusive-journalism and safety training, then can apply for LGBTQI+/gender-focused reporting grants (amount not published). No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-fault-lines-reporting-fund",
@@ -9257,10 +9257,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Three-year programme (grants to staff and freelance journalists) supporting well-researched, investigative, evidence-based U.S. reporting on the forces driving racism, antisemitism, Islamophobia, misogyny and other hate. Yesterday's snapshot (fetched 2026-12-03, not today) showed 'Apply Now!' with an open online application and no fixed deadline. Reconfirmed 2026-12-04 via WebSearch: multiple secondary listings describe the same rolling, open-ended call with the same amount range; no material change found. Not confirmed on the funder's own page."
+      "notes": "Three-year programme (grants to staff and freelance journalists) supporting well-researched, investigative, evidence-based U.S. reporting on the forces driving racism, antisemitism, Islamophobia, misogyny and other hate. Yesterday's snapshot (fetched 2026-12-03, not today) showed 'Apply Now!' with an open online application and no fixed deadline. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-fund-for-indigenous-journalists",
@@ -9296,10 +9296,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Rolling; open to Indigenous and non-Indigenous journalists of all genders (freelance or outlet-affiliated) reporting on MMIP/WG2T; monetary amount not currently stated by the funder. Reconfirmed 2026-12-04 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Rolling; open to Indigenous and non-Indigenous journalists of all genders (freelance or outlet-affiliated) reporting on MMIP/WG2T; monetary amount not currently stated by the funder. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-gwen-ifill-mentorship-program",
@@ -9335,10 +9335,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "7-month mentoring pairing U.S. journalists from underrepresented backgrounds with media-industry mentors; no direct cash grant. Still listed in the snapshot's navigation; most recently documented cohort was 2025, next cohort timeline still TBD. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "7-month mentoring pairing U.S. journalists from underrepresented backgrounds with media-industry mentors; no direct cash grant. Still listed in the snapshot's navigation; most recently documented cohort was 2025, next cohort timeline still TBD. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-hostile-environment-training",
@@ -9373,10 +9373,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "50+ HEFAT courses, 900+ journalists trained since 2014; recent cohorts in the US, Latin America and Kenya. No current 2026/2027 cohort dates found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "50+ HEFAT courses, 900+ journalists trained since 2014; recent cohorts in the US, Latin America and Kenya. No current 2026/2027 cohort dates found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-howard-g-buffett-fund-for-women-journalists",
@@ -9411,10 +9411,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Flexible partial grants (up to ~$10,000) to women/nonbinary journalists or teams; requires 1+ year professional experience, team leader must be woman/nonbinary, 50%+ of any team women/nonbinary. Rolling; still confirmed open on secondary listings. Reconfirmed 2026-12-04 via WebSearch: multiple listings describe it as an ongoing/rolling opportunity, consistent with prior findings; one listing claimed the 'deadline has passed' but this looks like a stale secondary page, unconfirmed either way. No material change found. Not confirmed on the funder's own page."
+      "notes": "Flexible partial grants (up to ~$10,000) to women/nonbinary journalists or teams; requires 1+ year professional experience, team leader must be woman/nonbinary, 50%+ of any team women/nonbinary. Rolling; still confirmed open on secondary listings. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-journalist-trauma-support-network",
@@ -9450,10 +9450,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Referral partnership with Dart Center/GCJT; free specialised therapy after brief IWMF screening call; not a crisis/emergency service; generally requires trauma/stress within past 12 months. Free-therapist capacity reported full as of early 2026, current capacity not confirmed. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Referral partnership with Dart Center/GCJT; free specialised therapy after brief IWMF screening call; not a crisis/emergency service; generally requires trauma/stress within past 12 months. Free-therapist capacity reported full as of early 2026, current capacity not confirmed. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-kari-howard-fund-for-narrative-journalism",
@@ -9488,10 +9488,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open to women/nonbinary journalists (freelance or staff) with 3+ years' experience; narrative print or multi-format project led by a print journalist. The 2026 cycle (deadline 12 Jul 2026, 11:59pm EST) remains closed, decisions were due early Sep 2026; no 2027 cycle announced yet in any source found today. Reconfirmed 2026-12-04 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Open to women/nonbinary journalists (freelance or staff) with 3+ years' experience; narrative print or multi-format project led by a print journalist. The 2026 cycle (deadline 12 Jul 2026, 11:59pm EST) remains closed, decisions were due early Sep 2026; no 2027 cycle announced yet in any source found today. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-kim-wall-memorial-fund",
@@ -9526,10 +9526,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "$5,000 grants to women/nonbinary journalists (1+ year professional experience, internships don't count) covering subculture and the \"undercurrents of rebellion\"; funds travel, logistics, insurance, visa fees and stipends, not equipment or academic research. The 2027 round ran 4 Nov-6 Dec 2026, 11:59pm EST; that window closed as of today (2026-12-07), so status is flipped to closed; reviews expected Jan-Feb 2027, responses by mid-March 2027. No successor round found yet. This session's snapshot of the funder's own programmes page (fetched 2026-12-03) is unchanged from prior sweeps and does not show a new round. Not confirmed on the funder's own page."
+      "notes": "$5,000 grants to women/nonbinary journalists (1+ year professional experience, internships don't count) covering subculture and the \"undercurrents of rebellion\"; funds travel, logistics, insurance, visa fees and stipends, not equipment or academic research. The 2027 round ran 4 Nov-6 Dec 2026, 11:59pm EST; that window closed as of today (2026-12-07), so status is flipped to closed; reviews expected Jan-Feb 2027, responses by mid-March 2027. No successor round found yet. This session's snapshot of the funder's own programmes page (fetched 2026-12-03) is unchanged from prior sweeps and does not show a new round. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-lauren-brown-fellowship",
@@ -9565,10 +9565,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Annually recurring (date moves year to year, e.g. 20 Jul 2025 vs ~30-31 Oct 2026). The Oct 2026 round remains closed; no 2027 cycle found today. Not independently re-searched today beyond a general sweep; no material change found. Not confirmed on the funder's own page."
+      "notes": "Annually recurring (date moves year to year, e.g. 20 Jul 2025 vs ~30-31 Oct 2026). The Oct 2026 round remains closed; no 2027 cycle found today. Not independently re-searched today beyond a general sweep; no material change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-newsroom-safety-across-america",
@@ -9604,10 +9604,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Free in-person safety workshops for local/regional U.S. newsrooms and freelancers, focused on battleground-state and rural newsrooms; training free but travel/lodging not covered. Rolling intake form; confirmed still listed in the snapshot's navigation alongside a newly-spotted related nav entry, 'The Safety Collective' (see iwmf sourceNotes/anomalies -- not independently verified as a distinct programme, so not added separately). No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Free in-person safety workshops for local/regional U.S. newsrooms and freelancers, focused on battleground-state and rural newsrooms; training free but travel/lodging not covered. Rolling intake form; confirmed still listed in the snapshot's navigation alongside a newly-spotted related nav entry, 'The Safety Collective' (see iwmf sourceNotes/anomalies -- not independently verified as a distinct programme, so not added separately). No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-reproductive-health-rights-and-justice-in-the-americas",
@@ -9644,10 +9644,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Individual/team grants for women and nonbinary journalists on reproductive rights and related authoritarian/anti-rights dynamics across Latin America, the Caribbean and the US; amount varies. Covers reporting on abortion and contraception access, maternal health, reproductive health policy and abortion bans. The 2026 cycle (deadline 2-3 Aug 2026, sources vary by a day) remains closed; no 2027 cycle found today (such cycles have historically opened in the first half of the year). Reconfirmed 2026-12-04 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Individual/team grants for women and nonbinary journalists on reproductive rights and related authoritarian/anti-rights dynamics across Latin America, the Caribbean and the US; amount varies. Covers reporting on abortion and contraception access, maternal health, reproductive health policy and abortion bans. The 2026 cycle (deadline 2-3 Aug 2026, sources vary by a day) remains closed; no 2027 cycle found today (such cycles have historically opened in the first half of the year). Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-safeguarding-womens-voices",
@@ -9683,10 +9683,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Applications made by newsrooms, not individuals; emphasis on the Global South. Most recent cycle appears closed (reported deadline ~1 Nov 2025); no 2026/2027 cycle found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Applications made by newsrooms, not individuals; emphasis on the Global South. Most recent cycle appears closed (reported deadline ~1 Nov 2025); no 2026/2027 cycle found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-safety-ambassador-fellowship",
@@ -9724,10 +9724,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Trains U.S. journalists as safety leaders (~10 hrs/month over 6 months), part of Newsroom Safety Across America (Press Forward-supported). The '2027 Safety Ambassador Fellowship' cohort closed 20 Oct 2026; no 2028 cohort announced yet. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Trains U.S. journalists as safety leaders (~10 hrs/month over 6 months), part of Newsroom Safety Across America (Press Forward-supported). The '2027 Safety Ambassador Fellowship' cohort closed 20 Oct 2026; no 2028 cohort announced yet. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-us-journalism-emergency-fund",
@@ -9762,10 +9762,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Covers destroyed/stolen equipment, protective gear, related medical/psychological care for US journalists harmed by reporting on politically charged events; supported by Ford Foundation and Press Forward. Rolling. No change found. Reconfirmed 2026-11-30 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Covers destroyed/stolen equipment, protective gear, related medical/psychological care for US journalists harmed by reporting on politically charged events; supported by Ford Foundation and Press Forward. Rolling. No change found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-alicia-c-shepard-legacy-fellowship",
@@ -9800,10 +9800,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Grants of up to $3,500 for reporting projects or professional development, open to women and nonbinary journalists of all nationalities; named for the late journalist/author/educator Alicia 'Lisa' Cobb Shepard. Yesterday's snapshot (fetched 2026-12-03, not today) showed 'Applications for the 2027 fellowship are open through January 11, 2027.' No same-day confirmation obtained today; downgraded from high to medium since no snapshot of the funder's own page was fetched today. Not confirmed on the funder's own page."
+      "notes": "Grants of up to $3,500 for reporting projects or professional development, open to women and nonbinary journalists of all nationalities; named for the late journalist/author/educator Alicia 'Lisa' Cobb Shepard. Yesterday's snapshot (fetched 2026-12-03, not today) showed 'Applications for the 2027 fellowship are open through January 11, 2027.' No same-day confirmation obtained today; downgraded from high to medium since no snapshot of the funder's own page was fetched today. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-amplify-kenya-grants",
@@ -9840,10 +9840,10 @@
         "KE"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open to registered independent media organisations in Kenya, not individual freelancers. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Open to registered independent media organisations in Kenya, not individual freelancers. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-business-innovation-synergizer",
@@ -9890,10 +9890,10 @@
         "UA"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (20 Sep 2026) passed; kept as archive. No next round found. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (20 Sep 2026) passed; kept as archive. No next round found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-cfi-moldova-disinformation-media",
@@ -9927,10 +9927,10 @@
         "MD"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (17 Oct 2026) passed; kept as archive. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (17 Oct 2026) passed; kept as archive. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-civil-society-fund-poland-disinformation",
@@ -9964,10 +9964,10 @@
         "PL"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (6 Oct 2026) passed; kept as archive. EEA Civil Society Fund operated by a Stefan Batory Foundation-led consortium; no next round found. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (6 Oct 2026) passed; kept as archive. EEA Civil Society Fund operated by a Stefan Batory Foundation-led consortium; no next round found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-ctrlj-microgrants",
@@ -10001,10 +10001,10 @@
         "global"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Still absent from gfmd-fundings listings in WebSearch today; no trace of a renewed/rolling call found. Kept as archive pending clearer evidence it is genuinely discontinued. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Still absent from gfmd-fundings listings in WebSearch today; no trace of a renewed/rolling call found. Kept as archive pending clearer evidence it is genuinely discontinued. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-health-care-journalism-grants-2026-2027",
@@ -10040,10 +10040,10 @@
         "US"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (2 Oct 2026) passed; kept as archive. No next round found. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (2 Oct 2026) passed; kept as archive. No next round found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-human-rights-ukraine-german-embassy-kyiv",
@@ -10078,10 +10078,10 @@
         "UA"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (27 Sep 2026, concept stage) passed; kept as archive. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (27 Sep 2026, concept stage) passed; kept as archive. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-internews-ukraine-occupied-territories-subgrants",
@@ -10117,10 +10117,10 @@
         "UA"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (20 Sep 2026) passed; kept as archive. 'Internews Ukraine' is also tracked as its own dedicated source (sourceId 'internews-ukraine', outside this research group's remit) -- flagged as a possible cross-source duplicate for central resolution. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (20 Sep 2026) passed; kept as archive. 'Internews Ukraine' is also tracked as its own dedicated source (sourceId 'internews-ukraine', outside this research group's remit) -- flagged as a possible cross-source duplicate for central resolution. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-media-forward-fund-romandie",
@@ -10155,10 +10155,10 @@
         "CH"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Rolling/evergreen listing, kept open per precedent. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Rolling/evergreen listing, kept open per precedent. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-mozilla-democracy-x-ai-cohort",
@@ -10194,10 +10194,10 @@
         "global"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open to technologists, activists, civic technologists and AI researchers broadly, with journalists named as one eligible audience -- not journalism-specific, but media-adjacent enough to include. Deadline (16 Mar 2026) long passed; no next round found. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Open to technologists, activists, civic technologists and AI researchers broadly, with journalists named as one eligible audience -- not journalism-specific, but media-adjacent enough to include. Deadline (16 Mar 2026) long passed; no next round found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-omidyar-tech-journalism-fund",
@@ -10232,10 +10232,10 @@
         "US"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Rolling/evergreen listing, kept open per precedent. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Rolling/evergreen listing, kept open per precedent. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-rcdij-africa-fund",
@@ -10271,10 +10271,10 @@
         "africa"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open on a rolling basis. Apply by emailing info@rcdij.org, subject 'RCDIJ AFRICA FUND APPLICATION'. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Open on a rolling basis. Apply by emailing info@rcdij.org, subject 'RCDIJ AFRICA FUND APPLICATION'. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-sa-ajp-investigative-journalism-grants",
@@ -10315,10 +10315,10 @@
         "MZ"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Rolling programme, confirmed again appearing in WebSearch results today via GFMD's own aggregator listing. Apply by emailing daneel@viewfinder.org.za (no web form). Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source). Not confirmed on the funder's own page."
+      "notes": "Rolling programme, confirmed again appearing in WebSearch results today via GFMD's own aggregator listing. Apply by emailing daneel@viewfinder.org.za (no web form). Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-spj-foundation-2026-grant-cycle",
@@ -10354,10 +10354,10 @@
         "US"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "2026 cycle closed 13 Aug 2026; kept as archive for a recurring annual programme. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "2026 cycle closed 13 Aug 2026; kept as archive for a recurring annual programme. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-voices-for-climate-justice-program-2026",
@@ -10404,10 +10404,10 @@
         "ZM"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (25 Sep 2026) passed; kept as archive. No next round found. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today for this source); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (25 Sep 2026) passed; kept as archive. No next round found. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-cross-border-media-literacy-2027",
@@ -10443,10 +10443,10 @@
         "europe-eu-candidate"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "EUR 3.5m Creative Europe call for cross-border media-literacy projects building societal resilience to disinformation; consortia of 3+ entities from 3+ Creative Europe countries. Deadline 20 January 2027 reconfirmed via WebSearch today. Not confirmed on the funder's own page."
+      "notes": "EUR 3.5m Creative Europe call for cross-border media-literacy projects building societal resilience to disinformation; consortia of 3+ entities from 3+ Creative Europe countries. Deadline 20 January 2027 reconfirmed via WebSearch today. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-together-in-purpose-open-call",
@@ -10481,10 +10481,10 @@
         "US"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "USD $26 million open call celebrating locally rooted, community-led US collaborations; up to 40 flexible grants of USD $500,000+. Deadline 9 February 2027 reconfirmed via WebSearch today. Not confirmed on the funder's own page."
+      "notes": "USD $26 million open call celebrating locally rooted, community-led US collaborations; up to 40 flexible grants of USD $500,000+. Deadline 9 February 2027 reconfirmed via WebSearch today. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "fij-alicia-patterson-fellowship",
@@ -10518,10 +10518,10 @@
         "US"
       ],
       "sourceId": "fij",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Fellows spend six or twelve months on a single investigative project; $40,000 (12-month) or $20,000 (6-month). FIJ absorbed the Alicia Patterson Foundation at end of 2025 and now runs this directly. The 1 Oct 2026 deadline has passed; no successor cycle found. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today); no change. Not confirmed on the funder's own page."
+      "notes": "Fellows spend six or twelve months on a single investigative project; $40,000 (12-month) or $20,000 (6-month). FIJ absorbed the Alicia Patterson Foundation at end of 2025 and now runs this directly. The 1 Oct 2026 deadline has passed; no successor cycle found. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today); no change. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "fij-follow-up-grants",
@@ -10556,10 +10556,10 @@
         "global"
       ],
       "sourceId": "fij",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open on a rolling basis to reporters/outlets who previously received an FIJ grant and published the resulting investigation; up to $2,500 for timely follow-up coverage. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today); unchanged. Not confirmed on the funder's own page."
+      "notes": "Open on a rolling basis to reporters/outlets who previously received an FIJ grant and published the resulting investigation; up to $2,500 for timely follow-up coverage. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today); unchanged. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "fij-regular-grants",
@@ -10595,10 +10595,10 @@
         "global"
       ],
       "sourceId": "fij",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reviewed three to four times a year; next (Winter) deadline Friday, 29 Jan 2027, 11:59pm ET per secondary aggregators quoting FIJ's own grant portal; one older FIJ page listed 30 Jan instead, so applicants should confirm the exact date on fij.org. Reconfirmed 2026-12-05 via WebSearch; deadline unchanged. Not confirmed on the funder's own page."
+      "notes": "Reviewed three to four times a year; next (Winter) deadline Friday, 29 Jan 2027, 11:59pm ET per secondary aggregators quoting FIJ's own grant portal; one older FIJ page listed 30 Jan instead, so applicants should confirm the exact date on fij.org. Reconfirmed 2026-12-05 via WebSearch; deadline unchanged. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "fij-regular-grants-seed-alumni",
@@ -10633,10 +10633,10 @@
         "global"
       ],
       "sourceId": "fij",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open only to past FIJ Seed-funding recipients; decisions in about two to four weeks. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today); unchanged. Not confirmed on the funder's own page."
+      "notes": "Open only to past FIJ Seed-funding recipients; decisions in about two to four weeks. Reconfirmed 2026-12-05 via WebSearch (no snapshot captured today); unchanged. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "fij-seed-grants",
@@ -10671,10 +10671,10 @@
         "global"
       ],
       "sourceId": "fij",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Small preliminary-reporting grants (open-records requests, initial trips) up to $2,500, sharing the same winter-cycle deadline as Regular Grants (29 Jan 2027). Reconfirmed 2026-12-05 via WebSearch; deadline unchanged. Not confirmed on the funder's own page."
+      "notes": "Small preliminary-reporting grants (open-records requests, initial trips) up to $2,500, sharing the same winter-cycle deadline as Regular Grants (29 Jan 2027). Reconfirmed 2026-12-05 via WebSearch; deadline unchanged. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-30x30-marine-protected-areas-workshop-2027",
@@ -10713,10 +10713,10 @@
         "PH"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Follow-on workshops now scheduled Feb-Mar 2027 with story-grant consideration afterward. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Follow-on workshops now scheduled Feb-Mar 2027 with story-grant consideration afterward. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-bbnj-cop1-reporting-fellowship",
@@ -10753,10 +10753,10 @@
         "global"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline passed; BBNJ COP1 runs 11-22 Jan 2027. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Deadline passed; BBNJ COP1 runs 11-22 Jan 2027. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-biodiversity-media-grants-2026",
@@ -10791,10 +10791,10 @@
         "global"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "earthjournalism.net still unreachable for an automated snapshot. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "earthjournalism.net still unreachable for an automated snapshot. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-biodiversity-story-grants-2026",
@@ -10835,10 +10835,10 @@
         "MG"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "earthjournalism.net still unreachable. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "earthjournalism.net still unreachable. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-climate-private-sector-story-grants",
@@ -10875,10 +10875,10 @@
         "IN"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "earthjournalism.net still unreachable. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "earthjournalism.net still unreachable. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-cop17-biodiversity-fellowship",
@@ -10915,10 +10915,10 @@
         "global"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "COP17 (19-30 Oct 2026) has concluded; next round not yet announced. earthjournalism.net still unreachable. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "COP17 (19-30 Oct 2026) has concluded; next round not yet announced. earthjournalism.net still unreachable. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-cop31-reporting-fellowship",
@@ -10955,10 +10955,10 @@
         "global"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Cross-posted verbatim on gfmd-fellowships; kept as one entry here only, per prior sweeps. COP31 (9-20 Nov 2026, Antalya) has now concluded; no new round announced. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Cross-posted verbatim on gfmd-fellowships; kept as one entry here only, per prior sweeps. COP31 (9-20 Nov 2026, Antalya) has now concluded; no new round announced. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-fisheries-transparency-story-grants-2026",
@@ -10995,10 +10995,10 @@
         "global"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "No new round found; unchanged. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "No new round found; unchanged. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-forest-governance-story-grants",
@@ -11039,10 +11039,10 @@
         "ID"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Cross-posted on gfmd.info as 'Reporting Grants for Forest Governance Issues in Africa and Asia'; kept as a single entry here. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Cross-posted on gfmd.info as 'Reporting Grants for Forest Governance Issues in Africa and Asia'; kept as a single entry here. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-gef-assembly-fellowship-2026",
@@ -11079,10 +11079,10 @@
         "global"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "GEF Assembly already concluded; no new round found. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "GEF Assembly already concluded; no new round found. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-marine-conservation-media-grants-2026-2027",
@@ -11117,10 +11117,10 @@
         "global"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed 2026-11-19 via WebSearch; no change found. Reconfirmed 2026-12-03 via WebSearch; closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Reconfirmed 2026-11-19 via WebSearch; no change found. Reconfirmed 2026-12-03 via WebSearch; closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-mining-environment-human-rights-africa-2026",
@@ -11160,10 +11160,10 @@
         "ZA"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed again 2026-11-19 via WebSearch: the 1 December 2026 story-grant deadline remains independently corroborated. Kept open, no change. earthjournalism.net remains unreachable for an automated snapshot. Reconfirmed 2026-12-03 via WebSearch: Africa (Ghana, DRC, Uganda, South Africa) mining/environment/human-rights story grants, up to USD 2,000 each, deadline 1 Dec 2026 has now passed; stories due by July 2027. Not confirmed on the funder's own page."
+      "notes": "Reconfirmed again 2026-11-19 via WebSearch: the 1 December 2026 story-grant deadline remains independently corroborated. Kept open, no change. earthjournalism.net remains unreachable for an automated snapshot. Reconfirmed 2026-12-03 via WebSearch: Africa (Ghana, DRC, Uganda, South Africa) mining/environment/human-rights story grants, up to USD 2,000 each, deadline 1 Dec 2026 has now passed; stories due by July 2027. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-nepal-media-seed-grants-2026",
@@ -11197,10 +11197,10 @@
         "NP"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "No new round found; kept as archive. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "No new round found; kept as archive. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-our-ocean-conference-2026-fellowship",
@@ -11237,10 +11237,10 @@
         "global"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Conference concluded; no new round found. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Conference concluded; no new round found. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-philippines-extreme-weather-investigative-fellowship-2026",
@@ -11278,10 +11278,10 @@
         "PH"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Sources disagree on exact deadline (most give 9 Jan 2026; EJN's own listing reportedly extended to 16 Jan 2026); closed either way. 12 fellows selected. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Sources disagree on exact deadline (most give 9 Jan 2026; EJN's own listing reportedly extended to 16 Jan 2026); closed either way. 12 fellows selected. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-renewable-energy-india-story-grants",
@@ -11317,10 +11317,10 @@
         "IN"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline extended from 15 Apr to 3 May 2026 per EJN's own page text; closed, content due 31 Oct 2026. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Deadline extended from 15 Apr to 3 May 2026 per EJN's own page text; closed, content due 31 Oct 2026. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-thailand-business-climate-story-grants-2026",
@@ -11356,10 +11356,10 @@
         "TH"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "No next round found. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "No next round found. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-western-balkans-biodiversity-story-grants-2026",
@@ -11394,10 +11394,10 @@
         "europe-western-balkans"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Sources disagree slightly on exact deadline (19 Feb vs 22 Feb 2026); closed either way. Published stories were due by 30 Aug 2026. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page."
+      "notes": "Sources disagree slightly on exact deadline (19 Feb vs 22 Feb 2026); closed either way. Published stories were due by 30 Aug 2026. Reconfirmed 2026-12-03 via WebSearch (earthjournalism.net snapshot failed again today, HTTP 403); all previously recorded 2026 deadlines remain closed, no new round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-critical-voices-fellowship-2026",
@@ -11431,10 +11431,10 @@
         "MM"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline long passed; kept as archive. No next round found. Reconfirmed 2026-12-05: WebSearch today found no new round; kept closed/archive. Not confirmed on the funder's own page."
+      "notes": "Deadline long passed; kept as archive. No next round found. Reconfirmed 2026-12-05: WebSearch today found no new round; kept closed/archive. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-equality-fund-global-journalism-fellowship-2026-2027",
@@ -11468,10 +11468,10 @@
         "global"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (8 Nov 2026) has passed. Cross-posted twice by GFMD under slightly different titles; kept as one entry. Eligibility: journalists in ODA-recipient countries, fluent English, 3+ years' experience; up to five selected. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (8 Nov 2026) has passed. Cross-posted twice by GFMD under slightly different titles; kept as one entry. Eligibility: journalists in ODA-recipient countries, fluent English, 3+ years' experience; up to five selected. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-george-weidenfeld-journalism-fellowship-program",
@@ -11506,10 +11506,10 @@
         "GB"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline long passed; rolled off the current feed window but kept as archive. No next round found. Reconfirmed 2026-12-05: WebSearch today found no new round; kept closed/archive. Not confirmed on the funder's own page."
+      "notes": "Deadline long passed; rolled off the current feed window but kept as archive. No next round found. Reconfirmed 2026-12-05: WebSearch today found no new round; kept closed/archive. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-german-northern-european-journalists-fellowship-2027",
@@ -11551,10 +11551,10 @@
         "LT"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (15 Nov 2026) has now passed. No successor round announced yet. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (15 Nov 2026) has now passed. No successor round announced yet. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-gordon-n-fisher-jhr-fellowship",
@@ -11589,10 +11589,10 @@
         "mena"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Unresolved conflict from a prior sweep remains re: a possibly different Massey College Southam-stream deadline window; kept GFMD-sourced Oct-Dec 2026 window. Deadline (1 Dec 2026) has now passed; closed. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Unresolved conflict from a prior sweep remains re: a possibly different Massey College Southam-stream deadline window; kept GFMD-sourced Oct-Dec 2026 window. Deadline (1 Dec 2026) has now passed; closed. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-nova-media-health-journalism-fellowship",
@@ -11626,10 +11626,10 @@
         "americas-north"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline passed; kept as archive for the 2026-27 cycle. No 2027-28 cycle announced yet. Reconfirmed 2026-12-05: WebSearch today found no new round; kept closed/archive. Not confirmed on the funder's own page."
+      "notes": "Deadline passed; kept as archive for the 2026-27 cycle. No 2027-28 cycle announced yet. Reconfirmed 2026-12-05: WebSearch today found no new round; kept closed/archive. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-sir-harry-evans-global-fellowship-2027",
@@ -11663,10 +11663,10 @@
         "global"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline passed; kept as archive. 2-5 years' professional journalism experience required. No 2027-cycle call found yet. Reconfirmed 2026-12-05: WebSearch today found no new round; kept closed/archive. Not confirmed on the funder's own page."
+      "notes": "Deadline passed; kept as archive. 2-5 years' professional journalism experience required. No 2027-cycle call found yet. Reconfirmed 2026-12-05: WebSearch today found no new round; kept closed/archive. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-tarbell-fellowship-2027-28",
@@ -11701,10 +11701,10 @@
         "global"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (22 Nov 2026) has passed; status closed. No successor cohort announced yet. Tarbell Center for AI Journalism was previously flagged as a candidate funder not in sources.json. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (22 Nov 2026) has passed; status closed. No successor cohort announced yet. Tarbell Center for AI Journalism was previously flagged as a candidate funder not in sources.json. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-tech-policy-press-fellowship-2027",
@@ -11738,10 +11738,10 @@
         "global"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline passed; kept as archive. No next round found. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline passed; kept as archive. No next round found. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-wcsj2027-travel-fellowship",
@@ -11776,10 +11776,10 @@
         "global"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open to journalists, journalism students and students in related fields who need financial aid to attend WCSJ2027 in London; applicant must be able to procure a UK visa. Deadline (23 Oct 2026) has passed; kept as archive. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Open to journalists, journalism students and students in related fields who need financial aid to attend WCSJ2027 in London; applicant must be able to procure a UK visa. Deadline (23 Oct 2026) has passed; kept as archive. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-rsf-berlin-fellowship-program",
@@ -11814,10 +11814,10 @@
         "global"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline 15 December 2026 remains open, now ten days away. Multiple independent aggregators corroborate the 15 Dec 2026 deadline; one secondary listing gave 15 Nov 2026 instead, which looks like an error. Applicants need at least three years' professional experience; both staff and freelance journalists at independent media outlets may apply; must be able to show they could return to their country of residence at the end of the fellowship, for visa purposes. Reconfirmed 2026-12-05 via WebSearch (no snapshot of gfmd.info or RSF's own pages available today). Not confirmed on the funder's own page."
+      "notes": "Deadline 15 December 2026 remains open, now ten days away. Multiple independent aggregators corroborate the 15 Dec 2026 deadline; one secondary listing gave 15 Nov 2026 instead, which looks like an error. Applicants need at least three years' professional experience; both staff and freelance journalists at independent media outlets may apply; must be able to show they could return to their country of residence at the end of the fellowship, for visa purposes. Reconfirmed 2026-12-05 via WebSearch (no snapshot of gfmd.info or RSF's own pages available today). Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismgrants-european-development-journalism-grants",
@@ -14328,10 +14328,10 @@
         "US"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Narrow scope: Minnesota-based journalists/media workers covering immigration enforcement, launched Feb 2026 with an initial $25,000 contribution from CPJ and IWMF. Grant cap and application process reported via a secondary listing. Reconfirmed 2026-12-04 via WebSearch; CPJ's Feb 2026 announcement remains the only source found, no update located. No material change found. Not confirmed on the funder's own page."
+      "notes": "Narrow scope: Minnesota-based journalists/media workers covering immigration enforcement, launched Feb 2026 with an initial $25,000 contribution from CPJ and IWMF. Grant cap and application process reported via a secondary listing. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "ecpmf-pijl-scholarship-support-project",
@@ -14455,10 +14455,10 @@
         "ZA"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (1 Dec 2026) has now definitively passed; grants are to be issued January 2027 for stories published Jan-Jul 2027. No confirmation this recurs annually or that a future round will be opened. Reconfirmed 2026-12-05 via WebSearch; kept closed/archive. Not confirmed on the funder's own page."
+      "notes": "Deadline (1 Dec 2026) has now definitively passed; grants are to be issued January 2027 for stories published Jan-Jul 2027. No confirmation this recurs annually or that a future round will be opened. Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-palawan-wildlife-conservation-media-workshop-2027",
@@ -14495,10 +14495,10 @@
         "PH"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed 2026-12-04 via WebSearch; earthjournalism.net remains unreachable for an automated snapshot (HTTP 403), so this cannot be independently confirmed on the funder's own page. Workshop runs in Puerto Princesa, Palawan, scheduled for late February 2027, part of EJN's Biodiversity Media Initiative/Eyes on the Wild; travel, accommodation and meals covered; five post-workshop story grants plus one-to-one mentorship offered; applicants need two prior work samples on wildlife conservation or environmental issues. Deadline 30 Dec 2026, 11:59pm Asia/Manila, per aggregator listings. Distinct from EJN's existing tracked virtual 30x30/marine workshops and Philippines extreme-weather fellowship. Not confirmed on the funder's own page."
+      "notes": "Reconfirmed 2026-12-04 via WebSearch; earthjournalism.net remains unreachable for an automated snapshot (HTTP 403), so this cannot be independently confirmed on the funder's own page. Workshop runs in Puerto Princesa, Palawan, scheduled for late February 2027, part of EJN's Biodiversity Media Initiative/Eyes on the Wild; travel, accommodation and meals covered; five post-workshop story grants plus one-to-one mentorship offered; applicants need two prior work samples on wildlife conservation or environmental issues. Deadline 30 Dec 2026, 11:59pm Asia/Manila, per aggregator listings. Distinct from EJN's existing tracked virtual 30x30/marine workshops and Philippines extreme-weather fellowship. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "terra-viva-grants-vital-impacts-environmental-photography-fellowship-2027",
@@ -14730,10 +14730,10 @@
         "US"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Spotted via the GFMD fellowships aggregator feed; the dedicated usc-health-journalism source (outside this research group's remit) has not been re-researched yet, so this entry remains filed under gfmd-fellowships and should be merged/deduped once that source is next checked. 2026 round (deadline 22 Jul 2026) already closed. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "Spotted via the GFMD fellowships aggregator feed; the dedicated usc-health-journalism source (outside this research group's remit) has not been re-researched yet, so this entry remains filed under gfmd-fellowships and should be merged/deduped once that source is next checked. 2026 round (deadline 22 Jul 2026) already closed. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-sustainable-media-for-democracy",
@@ -14768,10 +14768,10 @@
         "europe"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Confirmed via WebSearch today: run jointly by Journalismfund Europe, International Media Support and Reporters Without Borders, continuing the lineage of Local Media for Democracy / Pluralistic Media for Democracy; total budget EUR 1,625,000 per call. Deadline 'Next application deadline: 11 February 2027, 13:00 CET' from a prior sweep, not independently re-confirmed today (no snapshot available). Not confirmed on the funder's own page."
+      "notes": "Confirmed via WebSearch today: run jointly by Journalismfund Europe, International Media Support and Reporters Without Borders, continuing the lineage of Local Media for Democracy / Pluralistic Media for Democracy; total budget EUR 1,625,000 per call. Deadline 'Next application deadline: 11 February 2027, 13:00 CET' from a prior sweep, not independently re-confirmed today ( Reconfirmed 2026-12-08 via WebSearch; no material change found. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fellowships-international-nieman-fellowship",
@@ -14805,10 +14805,10 @@
         "global"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "The 2026-27 round's 1 Dec 2026 deadline has passed (closed). Kept as archive for the annual recurring cycle. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page."
+      "notes": "The 2026-27 round's 1 Dec 2026 deadline has passed (closed). Kept as archive for the annual recurring cycle. Reconfirmed 2026-12-05 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-montenegro-biodiversity-media-workshop-2026",
@@ -14845,10 +14845,10 @@
         "europe-western-balkans"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "New entry, first recorded this sweep; found via WebSearch (fundsforngos, scholarshipbob, terravivagrants listings) while researching earth-journalism today. earthjournalism.net remains unreachable for an automated snapshot (HTTP 403). Held in-person in Montenegro, early September 2026; selected applicants notified July 2026, final agenda shared August 2026. Priority reportedly given to women, rural and early-career journalists; sessions in English, English proficiency required. Part of the same broader Boosting Environmental Coverage in the Western Balkans project as EJN's already-tracked Western Balkans biodiversity story grants (deadline 19 Feb 2026) but a distinct call. Deadline (1 Jul 2026) already passed well before today; kept as an archive entry for the recurring regional programme. Not confirmed on the funder's own page."
+      "notes": "New entry, first recorded this sweep; found via WebSearch (fundsforngos, scholarshipbob, terravivagrants listings) while researching earth-journalism today. earthjournalism.net remains unreachable for an automated snapshot (HTTP 403). Held in-person in Montenegro, early September 2026; selected applicants notified July 2026, final agenda shared August 2026. Priority reportedly given to women, rural and early-career journalists; sessions in English, English proficiency required. Part of the same broader Boosting Environmental Coverage in the Western Balkans project as EJN's already-tracked Western Balkans biodiversity story grants (deadline 19 Feb 2026) but a distinct call. Deadline (1 Jul 2026) already passed well before today; kept as an archive entry for the recurring regional programme. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "birn-dataharvest-2026-participation-grant",
@@ -14965,10 +14965,10 @@
         "XK"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Surfaced via the terra-viva-grants directory, not EJN's own listings page directly. Project period for the last funded round ran January-December 2026; no 2026/27 successor round found. Not confirmed on the funder's own page."
+      "notes": "Surfaced via the terra-viva-grants directory, not EJN's own listings page directly. Project period for the last funded round ran January-December 2026; no 2026/27 successor round found. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-west-africa-biodiversity-story-grants-2026",
@@ -15011,10 +15011,10 @@
         "TG"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "New entry, found via WebSearch (GFMD/fundsforNGOs/Terra Viva Grants listings); earthjournalism.net itself remains unreachable for an automated snapshot (HTTP 403), consistent with prior sweeps. Five grants of EUR 1,000-2,000 for West Africa journalists, preference for Francophone countries listed above, applications in French or English, includes mentorship. Deadline 21 Aug 2026 has passed; funded stories were due for publication by 31 Dec 2026. Distinct from the already-tracked Western Balkans biodiversity story grants. Not confirmed on the funder's own page."
+      "notes": "New entry, found via WebSearch (GFMD/fundsforNGOs/Terra Viva Grants listings); earthjournalism.net itself remains unreachable for an automated snapshot (HTTP 403), consistent with prior sweeps. Five grants of EUR 1,000-2,000 for West Africa journalists, preference for Francophone countries listed above, applications in French or English, includes mentorship. Deadline 21 Aug 2026 has passed; funded stories were due for publication by 31 Dec 2026. Distinct from the already-tracked Western Balkans biodiversity story grants. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "eea-grants-czechia-countering-disinformation",
@@ -15129,10 +15129,10 @@
         "global"
       ],
       "sourceId": "gfmd-fellowships",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Re-checked against the gfmd-fellowships/gfmd-fundings snapshots (fetched 2026-12-03), which confirm the same 6 Dec 2026, 11:59pm CET deadline recorded previously. Today is 7 Dec 2026, so the deadline has now passed -- status updated from open to closed. Applicants must be able to show they could return to their country of residence at the end of the fellowship for visa purposes; journalists in permanent exile in Germany are not eligible. Not confirmed on the funder's own page."
+      "notes": "Re-checked against the gfmd-fellowships/gfmd-fundings snapshots (fetched 2026-12-03), which confirm the same 6 Dec 2026, 11:59pm CET deadline recorded previously. Today is 7 Dec 2026, so the deadline has now passed -- status updated from open to closed. Applicants must be able to show they could return to their country of residence at the end of the fellowship for visa purposes; journalists in permanent exile in Germany are not eligible. Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "western-balkans-fund-gender-equality-fund",
@@ -15287,10 +15287,10 @@
         "ID"
       ],
       "sourceId": "earth-journalism",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "New entry found via WebSearch today (opportunitydesk.org, terravivagrants.org, scholarshipbob.com listings); earthjournalism.net itself remains unreachable for an automated snapshot. Workshop runs 19-21 January 2027 in Jakarta; open to Indonesia-based journalists and social media content creators who report frequently on environmental or energy issues and have a presence on at least one social media platform; applications accepted in English or Indonesian. Deadline 17 December 2026, still open as of today. Distinct from EJN's other already-tracked Indonesia programmes (forest governance story grants, renewable-energy-in-India track, climate/private-sector story grants). Not confirmed on the funder's own page."
+      "notes": "New entry found via WebSearch today (opportunitydesk.org, terravivagrants.org, scholarshipbob.com listings); earthjournalism.net itself remains unreachable for an automated snapshot. Workshop runs 19-21 January 2027 in Jakarta; open to Indonesia-based journalists and social media content creators who report frequently on environmental or energy issues and have a presence on at least one social media platform; applications accepted in English or Indonesian. Deadline 17 December 2026, still open as of today. Distinct from EJN's other already-tracked Indonesia programmes (forest governance story grants, renewable-energy-in-India track, climate/private-sector story grants). Not confirmed on the funder's own page. Reconfirmed 2026-12-08 via WebSearch; no new round found, no material change. Not confirmed on the funder's own page."
     },
     {
       "id": "au-embassy-belgrade-dap-zimbabwe-2026-27",
@@ -15376,6 +15376,47 @@
       "confidence": "low",
       "provenance": "auto",
       "notes": "This session's snapshot of openinformationpartnership.org (fetched 2026-10-25, ~192 words) is only the homepage ('We are investigative journalists, charities, think tanks, academics, NGOs, activists, and factcheckers... To find out more, please get in touch') with no grants/apply page, so WebSearch was used as the primary evidence per the brief. WebSearch found: OIP is a UK FCDO programme delivered by Zinc Network, with Bellingcat, DFRLab (Atlantic Council) and the Media Diversity Institute as named partners (media-diversity.org, a Zinc Network job listing, and powerbase.info); it gives small grants and technical support to journalists/CSOs/fact-checkers across 24+ countries in Europe/Balkans/Caucasus; one concrete example, a GBP 2,000 grant agreement to a Georgian recipient dated 2025, was located (grass.org.ge PDF) showing the mechanism exists in practice. No formal call text, deadline, amount ceiling or application form could be found on OIP's own site or via search, so confidence is kept low and this entry describes the mechanism rather than a specific open call; a newsroom should contact OIP directly to confirm current process. Zinc Network and Bellingcat were considered as separate candidate funders but are delivery/partner organisations rather than independent grant-giving funders, so neither was added to candidates. Not confirmed on the funder's own page."
+    },
+    {
+      "id": "coe-youth-foundation-ukraine-cooperation-grants",
+      "funder": "Council of Europe — European Youth Foundation (EYF)",
+      "programme": "2027 International One-off Youth Co-operation Activities Supporting Young People from Ukraine",
+      "summary": "A dedicated 2027 EYF call funds international one-off youth co-operation activities supporting young people from Ukraine, run by youth-led NGOs, informal groups or networks registered on the EYF granting platform. The call's guidance gives an indicative total budget of EUR 150,000 across roughly six grants, with projects to run between 1 June and 1 December 2027. Applications close 15 February 2027, 17:00 CET.",
+      "url": "https://www.coe.int/en/web/european-youth-foundation/calls",
+      "applyUrl": "https://www.coe.int/web/european-youth-foundation/-/announcing-the-2027-eyf-call-for-proposals-for-international-one-off-youth-co-operation-activities-supporting-young-people-from-ukraine-",
+      "applicantTypes": [
+        "organisation"
+      ],
+      "supportTypes": [
+        "project"
+      ],
+      "topics": [
+        "human-rights",
+        "civic-education",
+        "youth",
+        "ukraine"
+      ],
+      "track": "adjacent",
+      "eligibleActivity": "Like EYF's standard international co-operation grants, this call's eligible activities include 'campaigns, advocacy projects, production of educational and other resources, research' alongside international meetings. A youth-led documentation, media-literacy or reporting project centred on displaced or at-risk Ukrainian young people would fit this list directly, provided it is run by a registered youth-led NGO or network rather than a conventional newsroom.",
+      "amount": {
+        "min": null,
+        "max": null,
+        "currency": "EUR",
+        "note": "The call's own guidance gives an indicative total budget of EUR 150,000 across about 6 grants for this round; the per-grant cap was not stated in what was read. The 2026 edition of this specific call capped individual grants at EUR 25,000, but the 2027 cap is not confirmed. Not confirmed on the funder's own page."
+      },
+      "deadline": "2027-02-15",
+      "deadlineType": "fixed",
+      "opensAt": null,
+      "status": "open",
+      "geoScope": [
+        "UA",
+        "europe"
+      ],
+      "sourceId": "coe-youth-foundation",
+      "lastVerified": "2026-12-08",
+      "confidence": "medium",
+      "provenance": "auto",
+      "notes": "New entry, found via WebSearch only (funder page fetch failed with HTTP 403 in yesterday's snapshot and was not re-fetched today). Only applicants already registered on the EYF granting platform (support4youth.coe.int) may apply. Not confirmed on the funder's own page."
     }
   ]
 }
