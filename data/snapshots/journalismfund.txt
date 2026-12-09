@@ -1,6 +1,6 @@
 SOURCE: Journalismfund Europe
 URL: https://www.journalismfund.eu/grants
-FETCHED: 2026-12-03T02:53:10.192Z
+FETCHED: 2026-12-09T17:10:14.607Z
 TITLE: Grants | Journalismfund Europe
 
 === MAIN PAGE ===
@@ -109,6 +109,7 @@ Journalismfund Europe provides support for its grantees t o present their invest
 Next application deadline (CET):
 This grant supports collaborative investigative projects led by Dutch-speaking and French-speaking Belgian journalists who work together on local issues of ...
 Next application deadline (CET):
+25 March 2027, 13:00 CET
 This grant programme supports cross-border teams of professional journalists and/or news outlets to conduct investigations into environmental affairs related to geographical ...
 Next application deadline (CET):
 This grant programme is open for organisations with project proposals for collective development and support services to build the capacities ...
@@ -232,7 +233,10 @@ Country
 Choose a country Afghanistan Åland Islands Albania Algeri
 
 --- relevant lines ---
-1813 supported projects match your criteria. View the awarded projects
+1816 supported projects match your criteria. View the awarded projects
+PRAGUE/ BRATISLAVA/ WARSAW - Soft Power is a data-driven cross-border investigation by journalists from Prague, Bratislava and Berlin into how American actors help Europe’s far right push “remigration”, the demand for the mass removal of people with a migrant background, into mainstream politics in ...
+CIULNITA - In Ciulnița, a village in eastern Romania, the combined stenches of pollution and corruption swirl around a poultry byproduct processing factory that stands beside a Natura 2000 protected site. Whilst German owner Saria profits, locals choke and are silenced with SLAPP suits.
+PAZARDZHIK/ BUCHAREST - As Bulgaria and Romania expand solar capacity, grid connections and project permits are becoming tradable assets. Municipal land, EU funding and substation access are secured before production begins, while ownership records point to links with politicians and public ...
 BRUSSELS - Deadlines missed, hearings cancelled, judges under pressure: in Brussels, the judicial system is buckling under the weight of structural shortcomings and a bilingual administrative framework that has become difficult to manage.
 HUELVA / BASILICATA / ALENTEJO – What are the risks faced by women farmworkers exposed to pesticides? The team of journalists investigated the situation in Spain, Portugal and Italy: Many of them are migrants who work in precarious conditions, with limited access to healthcare and labour rights.
 Forged Romanian citizenships opens EU to Kremlin-linked Russians

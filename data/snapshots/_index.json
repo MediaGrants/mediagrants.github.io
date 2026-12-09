@@ -1,5 +1,123 @@
 {
-  "generatedAt": "2026-12-08T14:46:07.539Z",
-  "captured": {},
-  "failed": {}
+  "generatedAt": "2026-12-09T17:10:37.468Z",
+  "captured": {
+    "ejc-funding": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 1684,
+      "pages": 5
+    },
+    "fij": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 3194,
+      "pages": 5
+    },
+    "gfmd-fellowships": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 3018,
+      "pages": 13
+    },
+    "gfmd-fundings": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 4638,
+      "pages": 11
+    },
+    "ij4eu": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 1283,
+      "pages": 3
+    },
+    "ijnet-opportunities": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 4276,
+      "pages": 11
+    },
+    "iwmf": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 1920,
+      "pages": 5
+    },
+    "journalismfund": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 2217,
+      "pages": 5
+    },
+    "pulitzer-center": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 2432,
+      "pages": 15
+    },
+    "ec-journalism-partnerships": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 2983,
+      "pages": 5
+    },
+    "ecpmf": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 3887,
+      "pages": 9
+    },
+    "free-press-unlimited": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 590,
+      "pages": 2
+    },
+    "irex": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 875,
+      "pages": 3
+    },
+    "journalismfund-scholarships": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 2092,
+      "pages": 5
+    },
+    "journalismgrants": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 2130,
+      "pages": 5
+    },
+    "jx-fund": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 800,
+      "pages": 1
+    },
+    "mfrr": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 241,
+      "pages": 1
+    },
+    "ned": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 2254,
+      "pages": 5
+    },
+    "unesco-ipdc": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 1026,
+      "pages": 3
+    },
+    "western-balkans-fund": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 4613,
+      "pages": 9
+    },
+    "trag-foundation": {
+      "fetchedAt": "2026-12-09T17:10:37.469Z",
+      "words": 1787,
+      "pages": 5
+    }
+  },
+  "failed": {
+    "earth-journalism": "HTTP 403",
+    "gijn-grants": "HTTP 403",
+    "civitates": "HTTP 404",
+    "eed": "HTTP 404",
+    "fritt-ord": "HTTP 404",
+    "icfj": "HTTP 404",
+    "one-world-media": "HTTP 520",
+    "osf": "HTTP 404",
+    "rory-peck": "fetch failed",
+    "unesco-gmdf": "fetch failed",
+    "unhcr-iom-migration": "HTTP 403"
+  }
 }

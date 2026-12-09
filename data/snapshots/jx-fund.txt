@@ -1,6 +1,6 @@
 SOURCE: JX Fund — European Fund for Journalism in Exile
 URL: https://jx-fund.org/
-FETCHED: 2026-12-03T02:53:14.295Z
+FETCHED: 2026-12-09T17:10:19.658Z
 TITLE: JX Fund – European Fund for Journalism in Exile
 
 === MAIN PAGE ===
@@ -72,10 +72,16 @@ News and press releases
 
 CURRENT DEVELOPMENTS AND UPDATES
 
-Report: Independent Exiled Media Continue Reaching Audiences at Home
-Authoritarian regimes block, persecute, and pursue independent journalists across borders. How do exiled media still reach audiences at home? Based on monitoring 246 outlets in eight countries and a surve
+Report: Growing Resilience under Growing Exposure
+
+Russian Exiled Media One Year On
+
+Although the pressure is growing in every direction, this year s JX Fund report on Russian independent media in exile shows media outlets are more professional, more digital and more stabl
 
 --- relevant lines ---
+e, than at any point since 2022. But they are also more visible targets. This report examines how the media landscape and audiences have changed over the past year, but also how means of repression shifted.
+December 3, 2026
+JX Fund
 November 12, 2026
 JX Fund
 September 16, 2026

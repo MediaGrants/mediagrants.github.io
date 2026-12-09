@@ -1,6 +1,6 @@
 SOURCE: National Endowment for Democracy
 URL: https://www.ned.org/apply-for-grant/
-FETCHED: 2026-12-03T02:53:13.818Z
+FETCHED: 2026-12-09T17:10:19.911Z
 TITLE: English - NATIONAL ENDOWMENT FOR DEMOCRACY
 
 === MAIN PAGE ===
@@ -100,10 +100,6 @@ Emerging Technologies
 
 Forum Publications
 
-Power 3.0 Blog Podcast
-
-Sharp Power Research Portal
-
 Democracy Resource Center
 
 Forum News Feed
@@ -132,11 +128,14 @@ Español
 فارسی
 
 Learn About Where We Work
-Exp
+Explore Regions
+
+ONLINE Application PORTAL
+
+NED is now a
 
 --- relevant lines ---
-ONLINE Application PORTAL
-NED is now accepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
+ccepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
 About the NED Grants Program
 Each year, the National Endowment for Democracy (NED) makes more than 2,000 grants to support the projects of nongovernmental groups abroad who are working to advance democratic goals and strengthen democratic institutions in more than 100 countries.
 Who NED Funds
@@ -152,7 +151,7 @@ Upcoming Board of Directors meeting dates and proposal submission deadlines are 
 Proposal Submission Deadline
 September 21, 2026
 January 27, 2027
-June 28, 2027
+May 28, 2027
 *Proposals submitted after the deadline will be considered at the following Board Meeting.
 January 22, 2027
 May 7, 2027
@@ -283,10 +282,6 @@ Emerging Technologies
 
 Forum Publications
 
-Power 3.0 Blog Podcast
-
-Sharp Power Research Portal
-
 Democracy Resource Center
 
 Forum News Feed
@@ -315,11 +310,14 @@ Español
 فارسی
 
 Learn About Where We Work
-Exp
+Explore Regions
+
+ONLINE Application PORTAL
+
+NED is now a
 
 --- relevant lines ---
-ONLINE Application PORTAL
-NED is now accepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
+ccepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
 About the NED Grants Program
 Each year, the National Endowment for Democracy (NED) makes more than 2,000 grants to support the projects of nongovernmental groups abroad who are working to advance democratic goals and strengthen democratic institutions in more than 100 countries.
 Who NED Funds
@@ -335,14 +333,14 @@ Upcoming Board of Directors meeting dates and proposal submission deadlines are 
 Proposal Submission Deadline
 September 21, 2026
 January 27, 2027
-June 28, 2027
+May 28, 2027
 *Proposals submitted after the deadline will be considered at the following Board Meeting.
 January 22, 2027
 May 7, 2027
 September 10, 2027
 Application Requirements
 NED is now accepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
-You will be asked to provide the information about your organization and your application proposal. The information is li…
+You will be asked to provide the information about your organization and your application proposal. The information is listed in the Organizational Profile Form…
 
 === https://www.ned.org/apply-for-grant/fr/ ===
 Press Room
@@ -441,10 +439,6 @@ Emerging Technologies
 
 Forum Publications
 
-Power 3.0 Blog Podcast
-
-Sharp Power Research Portal
-
 Democracy Resource Center
 
 Forum News Feed
@@ -473,7 +467,9 @@ Español
 فارسی
 
 Learn About Where We Work
-Ex
+Explore Regions
+
+La NED accepte désormais les demandes 
 
 --- relevant lines ---
 Chaque année, le National Endowment for Democracy (NED) accorde plus de 2000 subventions pour soutenir des projets des groupes non-gouvernementales à l’étranger qui travaillent à avancer les buts démocratiques et à renforcer les institutions démocratiques dans plus de 100 pays.
@@ -594,10 +590,6 @@ Emerging Technologies
 
 Forum Publications
 
-Power 3.0 Blog Podcast
-
-Sharp Power Research Portal
-
 Democracy Resource Center
 
 Forum News Feed
@@ -626,7 +618,9 @@ Español
 فارسی
 
 Learn About Where We Work
-E
+Explore Regions
+
+A NED está a aceitar candidaturas a s
 
 --- relevant lines ---
 Todo ano, a Fundação Nacional para a Democracia (NED) concede subsídios diretos a centenas de organizações não governamentais ao redor do mundo, com o objetivo de promover metas democráticas e fortalecer as instituições democráticas.
@@ -748,10 +742,6 @@ Emerging Technologies
 
 Forum Publications
 
-Power 3.0 Blog Podcast
-
-Sharp Power Research Portal
-
 Democracy Resource Center
 
 Forum News Feed
@@ -780,7 +770,9 @@ Español
 فارسی
 
 Learn About Where We Work
-Exp
+Explore Regions
+
+НЕД теперь принимает заявки на гранты ч
 
 --- relevant lines ---
 21 сентября 2026

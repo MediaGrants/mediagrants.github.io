@@ -1,26 +1,26 @@
 SOURCE: GFMD — Funding opportunities
 URL: https://gfmd.info/fundings/feed/
-FETCHED: 2026-12-03T02:53:08.684Z
+FETCHED: 2026-12-09T17:10:13.047Z
 TITLE: (feed)
 
 === FEED ITEMS ===
-Call for Applications – The Rest Resilience Fellowship 2027
-Thu, 26 Nov 2026 16:01:32 +0000
-The taz Panter Foundation—the nonprofit foundation linked to the German newspaper taz—invites two journalists from countries with restricted press and information freedom to spend six months in Berlin for rest, recovery, and professional development. The programme, held annually since 2015, provides a temporary safe space for journalists who have experienced threats, censorship, harassment, or other [ ]
+Sustainable Media for Democracy (SM4D)
+Fri, 04 Dec 2026 16:22:48 +0000
+The Sustainable Media for Democracy Grant Program, launched by Journalismfund Europe alongside International Media Support and Reporters Without Borders, seeks to bolster a diverse and vibrant media landscape across Europe. The programme provides financial support to local, regional, community, and investigative media outlets that operate in news deserts or areas where media pluralism is under [ ]
 
-The post Call for Applications – The Rest Resilience Fellowship 2027 appeared first on GFMD .
-
-]]>
-https://gfmd.info/fundings/call-for-applications-the-rest-resilience-fellowship-2027/
-
-Kim Wall Memorial Fund 2027
-Thu, 26 Nov 2026 15:56:11 +0000
-The IWMF s Kim Wall Memorial Fund awards annual USD 5,000 reporting grants to women and nonbinary journalists whose work embodies the spirit, curiosity, courage, and adventurous approach to journalism demonstrated by the late Swedish journalist Kim Wall—particularly those pursuing underreported stories about subcultures and the undercurrents of rebellion around the world. Established in 2018 in [ ]
-
-The post Kim Wall Memorial Fund 2027 appeared first on GFMD .
+The post Sustainable Media for Democracy (SM4D) appeared first on GFMD .
 
 ]]>
-https://gfmd.info/fundings/kim-wall-memorial-fund-2027/
+https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/
+
+AGILE Community Journalism Projects
+Fri, 04 Dec 2026 16:16:26 +0000
+Funded by the European Union under the AGILE project and implemented by CFI – the French Media Development Agency, the programme provides grants of up to €15,000 for projects that strengthen community journalism, civic participation, and inclusive discourse. In addition to grant funding, successful applicants receive editorial mentoring, technical guidance, and capacity-building support throughout project [ ]
+
+The post AGILE Community Journalism Projects appeared first on GFMD .
+
+]]>
+https://gfmd.info/fundings/agile-community-journalism-projects/
 
 Together in Purpose Open Call
 Fri, 20 Nov 2026 12:49:43 +0000
@@ -112,7 +112,7 @@ The post Fund for Investigative Journalism grants appeared first on GFMD .
 ]]>
 https://gfmd.info/fundings/fund-for-investigative-journalism-grants-3/
 
-=== https://gfmd.info/fundings/call-for-applications-the-rest-resilience-fellowship-2027/ ===
+=== https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/ ===
 Support journalism GFMD IMPACT
 Policy and Advocacy
 Briefings
@@ -135,37 +135,35 @@ Partner with us
 
 Subscribe
 
-« Back to all Fundings Call for Applications – The Rest Resilience Fellowship 2027
-Organisation: German taz Panter Foundation
+« Back to all Fundings Sustainable Media for Democracy (SM4D)
+Organisation: Journalismfund Europe
 
 Status: Open
-Type: Fellowship
+Type: Grant
 
-Theme: Emergency support
+Theme: Media support
 
-Funding Size: Fully funded
-Deadline: 06/12/2026
+Funding Size: €812,500 total available
+Deadline: 11/02/2027
 
-The taz Panter Foundation—the nonprofit foundation linked to the German newspaper taz—invites two journalists from countries with restricted press and information freedom to spend six months in Berlin for rest, recovery, and professional development. The programme, held annually since 2015, provides a temporary safe space for journalists who have experienced threats, censorship, harassment, or other serious professional risks, giving them time to step away from immediate pressures, reflect on their work, and strengthen their resilience for continued reporting.
+The Sustainable Media for Democracy Grant Program, launched by Journalismfund Europe alongside International Media Support and Reporters Without Borders, seeks to bolster a diverse and vibrant media landscape across Europe. The programme provides financial support to local, regional, community, and investigative media outlets that operate in news deserts or areas where media pluralism is under strain. The programme is backed by the European Union and the Limelight Foundation and runs from 2026 to 2028.
 Eligibility
-Journalists facing threats, persecution, censorship,
+Legal entities with a registered seat in EU27 countries, Iceland, Norway, Liechtenstein, Albania, Bosnia and Herzegovina, Montenegro, No
 
 --- relevant lines ---
- and difficult working conditions because of their profession are invited to apply.
-Applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes; journalists in permanent exile in
-Germany are not eligible under this criterion.
-The planned fellowship period in Berlin is May 1 to October 31, 2027; applicants should be prepared for and able to commit to the full six-month period.
-A completed and signed application form, including personal information and professional background.
-A motivation letter (1 page) explaining why the applicant is applying for the Rest & Resilience
-Fellowship and how the six-month fellowship in Berlin will positively impact their current work situation.
+rth Macedonia, and Serbia are eligible to apply.
+Projects that support local and regional media, community media, investigative journalism, and public interest news in news deserts are eligible.
+Media outlets must be small corporate legal entities officially incorporated at least one year before the application deadline of the grant call.
+Media outlets should already have made journalistic content available to the general public before 1 January 2024. Training organisations cannot apply for this grant.
+Project proposal must have a focus on innovation, business sustainability, or audience engagement
 How to Apply
-Complete the online application form via the official taz Panter Foundation portal before 06/12/2026 at 11:59 PM CET. For enquiries contact stiftung@taz.de or +49 (0)30 25 902-213. Apply here .
+Submit the application through the Journalismfund Europe application portal before 11 February 2027 at 13:00 CET. Each call provides a total of €812,500 to be distributed among the supported projects. Apply here .
 For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter
 Find Funding Funding Opportunities
 Fundraising Guide
 Funder Profiles
 
-=== https://gfmd.info/fundings/kim-wall-memorial-fund-2027/ ===
+=== https://gfmd.info/fundings/agile-community-journalism-projects/ ===
 Support journalism GFMD IMPACT
 Policy and Advocacy
 Briefings
@@ -188,27 +186,31 @@ Partner with us
 
 Subscribe
 
-« Back to all Fundings Kim Wall Memorial Fund 2027
-Organisation: International Women s Media Foundation
+« Back to all Fundings AGILE Community Journalism Projects
+Organisation: Canal France International (CFI)
 
 Status: Open
 Type: Grant
 
-Theme: Gender equality in media
+Theme: Media support
 
-Funding Size: USD 5,000
-Deadline: 06/12/2026
+Funding Size: Up to €15,000
+Deadline: 28/02/2027
 
-The IWMF s Kim Wall Memorial Fund awards annual USD 5,000 reporting grants to women and nonbinary journalists whose work embodies the spirit, curiosity, courage, and adventurous approach to journalism demonstrated by the late Swedish journalist Kim Wall—particularly those pursuing underreported stories about subcultures and the undercurrents of rebellion around the world. Established in 2018 in partnership with Kim Wall s family and friends, the fund has supported journalists whose work has ranged from Cuba s underground digital culture market to women Tamil Tiger combatants in Sri Lanka.
+Funded by the European Union under the AGILE project and implemented by CFI – the French Media Development Agency, the programme provides grants of up to €15,000 for projects that strengthen community journalism, civic participation, and inclusive discourse. In addition to grant funding, successful applicants receive editorial mentoring, technical guidance, and capacity-building support throughout project implementation.
 Eligibility
-Open to women and nonbinary journalists worldw
+Eligible applicants must be legally registered organisations.
+Projects must be implemented in one or more eligible countries; projects must begin no earlier than 1 October 2026 and end no later than 30 September 2027; the 
 
 --- relevant lines ---
-The IWMF cannot consider time-sensitive proposals; applicants should ensure their proposed reporting project can accommodate the review and notification schedule (reviews take place January–February 2027, with applicants notified by mid-March 2027 and winners announced on 23 March 2027.
-A reporting project proposal describing the story, its relevance, and a realistic reporting-related budget.
-Submitted through the official IWMF Submittable portal by 06/12/2026 at 11:59 PM Eastern Standard Time.
+At least one project team member must have successfully completed the AGILE Community Journalism Training before the grant agreement is signed.
+Applicants must choose either Community Journalism Projects or Collaborative Reporting — they cannot apply to both funding calls.
+Eligible countries span Africa, Asia, and the Americas across 32 countries within the AGILE project s geographic scope
+Applicants must have a completed application form with project proposal and detailed budget estimate
+Projects should contribute to community journalism, civic participation, and inclusive discourse. fundsforngos
+Applications accepted in English or French
 How to Apply
-Submit a completed application via the IWMF Submittable portal before 06/12/2026 at 11:59 PM EST. For accessibility or connectivity questions, contact Program Coordinator Rachael Smith at the IWMF. Apply here .
+Submit applications through CFI s official call for applications portal before 28 February 2027. Apply here.
 For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter
 Find Funding Funding Opportunities
 Fundraising Guide

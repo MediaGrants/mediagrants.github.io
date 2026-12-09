@@ -1,6 +1,6 @@
 SOURCE: IJ4EU — Investigative Journalism for Europe
 URL: https://investigativejournalismforeu.net/grants/
-FETCHED: 2026-12-03T02:53:08.805Z
+FETCHED: 2026-12-09T17:10:13.305Z
 TITLE: Grants - IJ4EU
 
 === MAIN PAGE ===

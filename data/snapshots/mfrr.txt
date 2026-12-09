@@ -1,6 +1,6 @@
 SOURCE: Media Freedom Rapid Response
 URL: https://www.mfrr.eu/
-FETCHED: 2026-12-03T02:53:14.172Z
+FETCHED: 2026-12-09T17:10:19.757Z
 TITLE: Media Freedom Rapid Response
 
 === MAIN PAGE ===

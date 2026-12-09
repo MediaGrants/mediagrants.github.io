@@ -1,6 +1,6 @@
 SOURCE: GFMD — Fellowships archive
 URL: https://gfmd.info/type_fund/fellowship/feed/
-FETCHED: 2026-12-03T02:53:09.487Z
+FETCHED: 2026-12-09T17:10:13.553Z
 TITLE: (feed)
 
 === FEED ITEMS ===
@@ -138,7 +138,7 @@ Subscribe
 « Back to all Fundings Call for Applications – The Rest Resilience Fellowship 2027
 Organisation: German taz Panter Foundation
 
-Status: Open
+Status: Closed
 Type: Fellowship
 
 Theme: Emergency support
@@ -148,7 +148,7 @@ Deadline: 06/12/2026
 
 The taz Panter Foundation—the nonprofit foundation linked to the German newspaper taz—invites two journalists from countries with restricted press and information freedom to spend six months in Berlin for rest, recovery, and professional development. The programme, held annually since 2015, provides a temporary safe space for journalists who have experienced threats, censorship, harassment, or other serious professional risks, giving them time to step away from immediate pressures, reflect on their work, and strengthen their resilience for continued reporting.
 Eligibility
-Journalists facing threats, persecution, censorship,
+Journalists facing threats, persecution, censorshi
 
 === https://gfmd.info/fundings/rsf-berlin-fellowship-program/ ===
 Support journalism GFMD IMPACT

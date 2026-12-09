@@ -1,6 +1,6 @@
 SOURCE: IREX
 URL: https://www.irex.org/participate-projects-0
-FETCHED: 2026-12-03T02:53:12.826Z
+FETCHED: 2026-12-09T17:10:18.166Z
 TITLE: Participate in Programs | IREX
 
 === MAIN PAGE ===
@@ -122,10 +122,8 @@ RE
 
 --- relevant lines ---
 QUEST FOR PROPOSALS (RFP) for Arabic and Mathematics Professional Development Services
-Apply Now
-Submit a Proposal
-Apply Now
 2027 YLAI Fellowship Housing - REQUEST FOR PROPOSALS
+Apply Now
 Apply Now
 2026 IREX
 

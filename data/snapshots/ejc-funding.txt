@@ -1,6 +1,6 @@
 SOURCE: European Journalism Centre — Funding
 URL: https://ejc.net/funding
-FETCHED: 2026-12-03T02:53:08.216Z
+FETCHED: 2026-12-09T17:10:12.626Z
 TITLE: Funding | EJC.net
 
 === MAIN PAGE ===
@@ -73,8 +73,10 @@ Country of residence * Country of residence Afghanistan Albania Algeria Andorra 
 --- relevant lines ---
 Funding
 We support and fund journalism and media innovation through grants and fellowships.
+Up to €20,000 for cross-border investigations
+Teams of freelance journalists can apply for grants, mentoring and training to investigate stories of public interest across Europe.
+Funding
 The Journalism & Science Alliance: €2.7 million to strengthen investigative journalism based on science
-The two-year programme (2025-2027) will offer funding opportunities, training, mentoring, and networking
 Feb 28 2025
 Journalism Science Alliance 2026 call
 The Journalism Science Alliance (JSA) programme delivers grant funding, training, mentoring and networking to drive the production of local, regional, and transnational investigative journalism backed by science, and enhance cross-sectoral collaboration between journalism and research institutions.
@@ -84,9 +86,10 @@ Applications open: ODA Germany Grants for reporting on maternal and child health
 Official Development Assistance (ODA) Germany Grants - Round 2
 Applications closed
 Funding
-IJ4EU Freelancer Support Scheme 2026
-IJ4EU’s Freelancer Support Scheme 2026 offers grants of up to €20,000 to cross-border investigative teams made up predominantly of freelance journalists.
-Applications closed
+Up to €20,000 for cross-border investigations
+IJ4EU s Freelancer Support Scheme is now open for applications.
+Application deadline
+02 Feb 2027, 23:59 (CET)
 Funding
 Journalism Science Alliance 2026 call
 The Journalism Science Alliance (JSA) programme delivers grant funding, training, mentoring and networking to drive the production of local, regional, and transnational investigative journalism backed by science, and enhance cross-sectoral collaboration between journalism and research institutions.
