@@ -1,6 +1,6 @@
 SOURCE: EU Delegation to Serbia — calls for proposals
 URL: https://europa.rs/
-FETCHED: 2026-10-25T08:38:12.172Z
+FETCHED: 2026-12-10T18:43:17.919Z
 TITLE: Početna - EU u Srbiji
 
 === MAIN PAGE ===
@@ -77,33 +77,34 @@ EVROPSKA KUĆA
 
 Search for:
 
-Početna EUinfo Admin 2026-10-16T10:34:55+02:00
-Vesti
+Početna EUinfo Admin 2026-12-01T11:44:11+02:00
+Aktuelno Vesti
 
-Saopštenje Delegacije EU povodom parlamentarnih izbora u Srbiji
+Dan ljudskih prava: Izjava visoke predstavnice u ime EU
 
-13/10/2026
+10/12/2026
 
 Aktuelno Vesti
 
-EU ambasador Andreas fon Bekerat: Odgovornost javnih servisa je da obezbede nezavisno izveštavanje
+Dodatnih 30 miliona evra EU za inovativne kompanije sa Zapadnog Balkana
 
-08/10/2026
+27/11/2026
 
-Vesti Vesti iz B
+Aktuelno Vesti
+
+Džulijan Vasalo i Aleksand
 
 --- relevant lines ---
-06/10/2026
-Aktivistkinje udruženja Kulturni Cerak – „Heroine nasleđa“ za 2026. godinu
-06/10/2026
-Poznati dobitnici nagrada „Ekoopština“ 2026
-24/09/2026
-15/09/2026
-02/09/2026
-19/10/2026
-19/10/2026
-16/10/2026
-14/10/2026
+21/11/2026
+07/11/2026
+04/11/2026
+Godišnji izveštaj o Srbiji 2026: Paket proširenja za 2026. pokazuje da posvećenost reformama donosi napredak ka članstvu u EU
+04/11/2026
+26/10/2026
+10/12/2026
+10/12/2026
+10/12/2026
+09/12/2026
 
 === https://europa.rs/eu-funding/wbif/ ===
 Skip to content

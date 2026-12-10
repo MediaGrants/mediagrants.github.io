@@ -1,6 +1,6 @@
 SOURCE: Open Technology Fund
 URL: https://www.opentech.fund/funds/rapid-response-fund/
-FETCHED: 2026-10-25T08:38:11.225Z
+FETCHED: 2026-12-10T18:43:19.946Z
 TITLE: Rapid Response Fund | OTF
 
 === MAIN PAGE ===

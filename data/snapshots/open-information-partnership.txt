@@ -1,6 +1,6 @@
 SOURCE: Open Information Partnership
 URL: https://openinformationpartnership.org/
-FETCHED: 2026-10-25T08:38:13.328Z
+FETCHED: 2026-12-10T18:43:18.617Z
 TITLE: Homepage - Open Information Partnership
 
 === MAIN PAGE ===

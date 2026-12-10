@@ -1,6 +1,6 @@
 SOURCE: EU mogućnosti — donor calls in Serbia
 URL: https://eumogucnosti.rs/
-FETCHED: 2026-10-25T08:38:13.060Z
+FETCHED: 2026-12-10T18:43:17.942Z
 TITLE: EU mogućnosti
 
 === MAIN PAGE ===
@@ -62,39 +62,40 @@ FOTO
 
 Search for:
 
-COST poziv 2026: Podrška za nove evropske mreže istraživača i inovatora
-
-Biznis i inovacije
-Inovacije
-Obrazovanje
-
-Otvoren poziv Programa finansijske podrške ŠTIT u zajednici
-
-Civilno društvo
-Kultura, mediji i civilno društvo
-
-HORIZON Europe Excellence Hubs 2027: Podrška regionalnim inovacionim ekosistemima
+Restack: Grantovi do 50.000 evra za razvoj otvorenih internet tehnologija
 
 Biznis
 Biznis i inovacije
 Inovacije
 
-Kultura pokreće Evropu: Individualna mobilnost
+Konkurs za nagradu „DOBRILA“ 2027: Nominujte kandidata koji osnažuje žene u Srbiji
 
+Civilno društvo
+Kultura
+
+EUINFONET: Otvoren konkurs za novo radno mesto u Evropskoj kući Beograd
+
+EUDEL Otvoreni pozivi i tenderi
+
+Kreativna Evropa: Medijska partnerstva – Pluralizam 2027
+
+Civilno društvo
 Kultura
 Kultura, mediji i civilno društvo
+Lokalni razvoj
 Mediji
 
-Kreativna Evropa 2027: Razvoj video-igara i imerzivnog sadržaja
+Kreativna Evropa: Medijska pismenost 2027
 
-Kultura
-Kultu
+Civilno društv
 
 --- relevant lines ---
-Filmovi u pokretu 2027: EU podrška distribuciji evropskih filmova
-13 - 16/10/2026
-28/10/2026
-11/06/2025
+Kreativna Evropa: Promet evropskih književnih dela 2027
+14/12/2026
+15/12/2026
+23/12/2026
+13/11/2026
+07/10/2026
 05/10/2026
 23/09/2026
 11/09/2026
@@ -105,7 +106,6 @@ Evropska fondacija za mlade (EYF): Kako organizacije iz Srbije mogu do grantova 
 Evropska fondacija za mlade (EYF): Kako organizacije iz Srbije mogu do grantova Saveta Evrope
 23/07/2026
 14/03/2026
-13/03/2026
 Fond za Zapadni Balkan: ERC grantovi 2026
 EU nedelja mogućnosti 2026: Mladi, obrazovanje i sport
 EU nedelja mogućnosti 2026: Lokalni razvoj i zelena tranzicija
@@ -113,15 +113,92 @@ EU nedelja mogućnosti 2026: Kultura i civilno društvo
 EU nedelja mogućnosti 2026: Biznis i inovacije
 Info dan EU mogućnosti: WBF grantovi za lokalne inicijative koje povezuju region
 EU programi podrške: Info sesija o CERV pozivu Uključivanje i učešće građana 06.03.2026.
-📅 28. октобар 2026. | 11.00–15.00
-📅 28. октобар 2026. | 11.00–15.00
-📅 Rok za prijavu je 2. februar 2027.
-🔹 Automated Scientific Discovery (RAISE pilot), €29 miliona, uz oko €10 miliona očekivanog EU doprinosa po projektu i indikativno tri projekta.
-🔹 Automated Scientific Discovery – Food, €3 miliona, uz oko €3 miliona očekivanog EU doprinosa za jedan projekat.
-📅 Rok za prijavu je 2. februar 2027.
-🔹 Automated Scientific Discovery (RAISE pilot), €29 miliona, uz oko €10 miliona očekivanog EU doprinosa po projektu i indikativno tri projekta.
-🔹 Automated Scientific Discovery – Food, €3 miliona, uz oko €3 miliona očekivanog EU doprinosa za jedan projekat.
+📅 23. decembar 2026.
+📅 23. decembar 2026.
+📅 Рок за подношење пројектних предлога: 24. фебруар 2027.
+📅 Рок за подношење пројектних предлога: 24. фебруар 2027.
+📅 Рок за подношење пројектних предлога: 24. фебруар 2027.
+📅 Рок за подношење пројектних предлога: 24. фебруар 2027.
+📅 Rok za prijavu: 26. novembar 2026. u 23.59 časova
+📅 Rok za prijavu: 26. novembar 2026. u 23.59 časova
+📅 Rok za prijavu: 26. novembar 2026. u 23.59 časova
+📅 Rok za prijavu: 26. novembar 2026. u 23.59 časova
+📅 25. новембар 2026. | 11.00–15.00
+📅 25. новембар 2026. | 11.00–15.00
+📅 Наредни рок за пријаву је 31. децембар, а након тога следи још један, у фебруару 2027.
+📅 Наредни рок за пријаву је 31. децембар, а након тога следи још један, у фебруару 2027.
 Copyright © EU Delegacija u Srbiji 2026. Sva prava zadržana.
+
+=== https://eumogucnosti.rs/restack-grantovi-do-50-000-evra-za-razvoj-otvorenih-internet-tehnologija/ ===
+Skip to content
+
+X Facebook YouTube Instagram
+
+Kontakt
+
+Search for:
+
+POČETNA
+O NAMA
+SEKTORI
+MOGUĆNOSTI
+VESTI I PRIČE
+DOGAĐAJI ENM 2026
+ARHIVA ENM 2024
+ARHIVA ENM 2023
+
+MEDIA CENTAR PODKAST
+PUBLIKACIJE
+VIDEO
+FOTO
+
+EU u Srbiji
+Evropska kuća
+
+POČETNA
+O NAMA
+SEKTORI
+MOGUĆNOSTI Biznis i inovacije Biznis
+Inovacije
+
+Obrazovanje, mladi i sport Obrazovanje
+Mladi
+Sport
+
+Kultura, mediji i civilno društvo Kultura
+Mediji
+Civilno društvo
+
+Poljoprivreda
+Lokalni razvoj i teritorijalna saradnja Lokalni razvoj
+Teritorijalna saradnja
+
+Zelena tranzicija
+EUDEL Otvoreni pozivi i tenderi
+
+VESTI I PRIČE
+DOGAĐAJI ARHIVA ENM 2023
+
+MEDIA CENTAR PODKAST
+PUBLIKACIJE
+VIDEO
+FOTO
+
+Search for:
+
+Restack: Grantovi do 50.000 evra za razvoj otvorenih internet tehnologija
+
+Konkurs je: OTVOREN
+
+Rok za prijavu: 3.1.2027
+
+Finansijska podrška: od 5.000 do 50.000 evra za prvu prijavu
+
+Oblast: biznis i inovacije
+
+Konkurs je za: pojedince i formalne i neformalne organizacije, uključujući kandidate iz Srbije
+
+Holandska fondacija NLnet otvorila je drugi krug poziva Restack za istraživanje i razvoj tehnologija koje doprinose otvorenom, bezbednom i pouzdanom internetu. Podrška je namenjena projektima koji razvijaju nova rešenja i
 
 === https://eumogucnosti.rs/evropska-fondacija-za-mlade-eyf-kako-organizacije-iz-srbije-mogu-do-grantova-saveta-evrope/ ===
 Skip to content
@@ -129,7 +206,6 @@ Skip to content
 X Facebook YouTube Instagram
 
 Kontakt
-SR
 
 Search for:
 
@@ -186,4 +262,4 @@ Sanja 2026-07-23T14:35:33+02:00 23/07/2026 | Categories: Vesti | Tags: sve na je
 
 View Larger Image
 
-European Youth Foundation – EYF , odnosno Evropska fondacija za mlade, već više od pola veka podržava projekte koje mladi osmišljavaju i sprovode zajedno. Fondacija je osnovana 1972. godine kao instrument Saveta Evrope za učešće mladih u demokratskim društvima, a danas raspolaže godišnjim budžetom od približno pet mil
+European Youth Foundation – EYF , odnosno Evropska fondacija za mlade, već više od pola veka podržava projekte koje mladi osmišljavaju i sprovode zajedno. Fondacija je osnovana 1972. godine kao instrument Saveta Evrope za učešće mladih u demokratskim društvima, a danas raspolaže godišnjim budžetom od približno pet milion

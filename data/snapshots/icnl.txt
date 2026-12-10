@@ -1,6 +1,6 @@
 SOURCE: ICNL — International Center for Not-for-Profit Law
 URL: https://www.icnl.org/work-with-us/grants-fellowships
-FETCHED: 2026-10-25T08:38:12.834Z
+FETCHED: 2026-12-10T18:43:17.396Z
 TITLE: Grants - ICNL
 
 === MAIN PAGE ===

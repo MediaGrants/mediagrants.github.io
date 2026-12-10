@@ -1,6 +1,6 @@
 SOURCE: Canada Fund for Local Initiatives
 URL: https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=eng
-FETCHED: 2026-10-25T08:38:10.986Z
+FETCHED: 2026-12-10T18:43:17.109Z
 TITLE: The Canada Fund for Local Initiatives
 
 === MAIN PAGE ===
@@ -76,12 +76,12 @@ Call per country Status Deadline
 2026-03-25 at 23:59 (GMT+8)
 2026-03-25 at 23:59 (GMT+8)
 2026-04-12 at 23:59 (GMT-5)
-2026-03-09 at 23:59 ( GMT+5:30 )
-2026-03-09 at 23:59 ( GMT+5:30 )
+2026-12-10 at 23:59 (Maldives time GMT+5:00 )
+2026-12-10 at 23:59 ( Sri Lanka time GMT+5:30 )
+2026-12-15 at 23:59 (GMT+10)
 2026-03-20 at 23:59 (GMT+10)
-2026-03-20 at 23:59 (GMT+10)
-2026-03-20 at 23:59 (GMT+10)
-2026-03-20 at 23:59 (GMT+10)
+2026-12-15 at 23:59 (GMT+10)
+2026-12-15 at 23:59 (GMT+10)
 2026-03-04 at 13:00 (GMT-3)
 2026-03-04 at 13:00 (GMT-3)
 2026-02-28 at 23:59 (GMT-5)
@@ -179,7 +179,7 @@ Eligibility requirements
 Organizations that can apply for CFLI funding include:
 Most CFLI funding is for local civil society organizations. However, other groups can apply if they partner with local organizations on projects that align with CFLI goals.
 The CFLI is always looking to fund innovative projects that support meaningful change in communities abroad.
-Date modified: 2026-08-14
+Date modified: 2026-12-09
 Mobile applications
 
 === https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=fra ===
@@ -1245,14 +1245,48 @@ Canadian funding for international initiatives
 Canadian funding for international development projects
 Funding opportunities for international assistance
 The Canada Fund for Local Initiatives
-The Canada Fund for Local Initiatives – Maldives and Sri Lanka (2026)
+The Canada Fund for Local Initiatives – Sri Lanka and Maldives (2027)
 
-The Canada Fund for Local Initiatives – Maldives and Sri Lanka (2026)
-Current status of the call for proposals: Closed
-We thank you for your interest. The deadline for submitting a proposal has now passed.
+The Canada Fund for Local Initiatives – Sri Lanka and Maldives (2027)
+The High Commission for Canada in Sri Lanka and Maldives is pleased to launch its annual call for proposals for the Canada Fund for Local Initiatives (CFLI).
+Program description
+The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priority areas for engagement. The program is dir
 
+=== https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/solomon-islands-iles-salomon.aspx?lang=eng ===
+Skip to main content
+Skip to "About government"
+Language selection
+Français
+
+Government of Canada
+Search
+Search website
+Search
+
+Menu
+Main Menu Jobs
+Immigration and citizenship
+Travel and tourism
+Business
+Benefits
+Health
+Taxes
+Environment and natural resources
+National security and defence
+Culture, history and sport
+Policing, justice and emergencies
+Transport and infrastructure
+Canada and the world
+Money and finances
+Science and innovation
+
+You are here:
+Canada.ca
+
+The Canada Fund for Local Initiatives – Solomon Islands (2026)
+The High Commission of Canada in Australia is pleased to launch its annual call for proposals for the Canada Fund for Local Initiatives (CFLI) for the Solomon Islands.
 Program/Opportunity overview
-The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priority areas for engagement. The program is directed at pro
+The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priority areas for engagement. The program is directed at projects conceived and designed predominantly by local partners. Projects are selected and approved by the relevant Canadian embassy or high commission. The CFLI also serves to support positive bilateral relations between Canada and recipient countries and their
 
 === https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/nauru-papua-ng-solomon-vanuatu.aspx?lang=eng ===
 Skip to main content
@@ -1297,6 +1331,81 @@ We thank you for your interest. The deadline for submitting a proposal has now p
 
 Program/Opportunity overview
 The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priorit
+
+=== https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/papua-new-guinea-papouasie-nouvelle-guinee.aspx?lang=eng ===
+Skip to main content
+Skip to "About government"
+Language selection
+Français
+
+Government of Canada
+Search
+Search website
+Search
+
+Menu
+Main Menu Jobs
+Immigration and citizenship
+Travel and tourism
+Business
+Benefits
+Health
+Taxes
+Environment and natural resources
+National security and defence
+Culture, history and sport
+Policing, justice and emergencies
+Transport and infrastructure
+Canada and the world
+Money and finances
+Science and innovation
+
+You are here:
+Canada.ca
+
+The Canada Fund for Local Initiatives – Papua New Guinea (2026)
+The High Commission of Canada in Australia is pleased to launch its annual call for proposals for the Canada Fund for Local Initiatives (CFLI) for Papua New Guinea.
+Program/Opportunity overview
+The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priority areas for engagement. The program is directed at projects conceived and designed predominantly by local partners. Projects are selected and approved by the relevant Canadian embassy or high commission. The CFLI also serves to support positive bilateral relations between Canada and recipient countries and their c
+
+=== https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/vanuatu.aspx?lang=eng ===
+Skip to main content
+Skip to "About government"
+Language selection
+Français
+
+Government of Canada
+Search
+Search website
+Search
+
+Menu
+Main Menu Jobs
+Immigration and citizenship
+Travel and tourism
+Business
+Benefits
+Health
+Taxes
+Environment and natural resources
+National security and defence
+Culture, history and sport
+Policing, justice and emergencies
+Transport and infrastructure
+Canada and the world
+Money and finances
+Science and innovation
+
+You are here:
+Canada.ca
+Canada and the world
+Canadian funding for international initiatives
+The Canada Fund for Local Initiatives – Vanuatu (2026)
+
+The Canada Fund for Local Initiatives – Vanuatu (2026)
+The High Commission of Canada in Australia is pleased to launch its annual call for proposals for the Canada Fund for Local Initiatives (CFLI) for Vanuatu.
+Program/Opportunity overview
+The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priority areas for engagement. The program is directed at projects conceived and designed predominantly by local partners. Projects are selected and approved by the relevant Canadian embassy or high commission. The CF
 
 === https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/argentina-argentine.aspx?lang=eng ===
 Skip to main content
@@ -2714,133 +2823,3 @@ We thank you for your interest. The deadline for submitting a proposal has now p
 Office of the Embassy of Canada to Laos, in Vientiane is pleased to launch its annual call for proposals for the Canada Fund for Local Initiatives (CFLI).
 Program description
 The CFLI is a program designed to support small-scale, high-impact projects in developing countries, w
-
-=== https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/thailand-thailande.aspx?lang=eng ===
-Skip to main content
-Skip to "About government"
-Language selection
-Français
-
-Government of Canada
-Search
-Search website
-Search
-
-Menu
-Main Menu Jobs
-Immigration and citizenship
-Travel and tourism
-Business
-Benefits
-Health
-Taxes
-Environment and natural resources
-National security and defence
-Culture, history and sport
-Policing, justice and emergencies
-Transport and infrastructure
-Canada and the world
-Money and finances
-Science and innovation
-
-You are here:
-Canada.ca
-Canada and the world
-Canadian funding for international initiatives
-Canadian funding for international development projects
-Funding opportunities for international assistance
-The Canada Fund for Local Initiatives
-The Canada Fund for Local Initiatives – Thailand (2026)
-
-The Canada Fund for Local Initiatives – Thailand (2026)
-Current status of the call for proposals: Closed
-We thank you for your interest. The deadline for submitting a proposal has now passed.
-
-Program/Opportunity overview
-The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priority areas for engagement. The program is directed at projects conceived and designed
-
-=== https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/jamaica-jamaique.aspx?lang=eng ===
-Skip to main content
-Skip to "About government"
-Language selection
-Français
-
-Government of Canada
-Search
-Search website
-Search
-
-Menu
-Main Menu Jobs
-Immigration and citizenship
-Travel and tourism
-Business
-Benefits
-Health
-Taxes
-Environment and natural resources
-National security and defence
-Culture, history and sport
-Policing, justice and emergencies
-Transport and infrastructure
-Canada and the world
-Money and finances
-Science and innovation
-
-You are here:
-Canada.ca
-Canada and the world
-Canadian funding for international initiatives
-Canadian funding for international development projects
-Funding opportunities for international assistance
-The Canada Fund for Local Initiatives
-The Canada Fund for Local Initiatives – Jamaica (2026)
-
-The Canada Fund for Local Initiatives – Jamaica (2026)
-The High Commission of Canada in Jamaica is pleased to launch its annual call for proposals for the Canada Fund for Local Initiatives (CFLI).
-Program/Opportunity overview
-The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priority areas for engagement. The program is directed at projects conceived and desig
-
-=== https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/armenia-armenie.aspx?lang=eng ===
-Skip to main content
-Skip to "About government"
-Language selection
-Français
-
-Government of Canada
-Search
-Search website
-Search
-
-Menu
-Main Menu Jobs
-Immigration and citizenship
-Travel and tourism
-Business
-Benefits
-Health
-Taxes
-Environment and natural resources
-National security and defence
-Culture, history and sport
-Policing, justice and emergencies
-Transport and infrastructure
-Canada and the world
-Money and finances
-Science and innovation
-
-You are here:
-Canada.ca
-Canada and the world
-Canadian funding for international initiatives
-Canadian funding for international development projects
-Funding opportunities for international assistance
-The Canada Fund for Local Initiatives
-The Canada Fund for Local Initiatives – Armenia
-
-CFLI-RDW Publication Template
-Current status of the call for proposals: Closed
-We thank you for your interest. The deadline for submitting a proposal has now passed.
-
-Program/Opportunity overview
-The CFLI is a program designed to support small-scale, high-impact projects in developing countries, which align with Global Affairs Canada's thematic priority areas for engagement. The program is directed at projects conceived and designed predominantly by local partners. 

@@ -1,6 +1,6 @@
 SOURCE: EU — EIDHR / NDICI human rights & civil society calls
 URL: https://international-partnerships.ec.europa.eu/funding-and-technical-assistance_en
-FETCHED: 2026-10-25T08:38:11.453Z
+FETCHED: 2026-12-10T18:43:18.488Z
 TITLE: Funding and technical assistance - International Partnerships
 
 === MAIN PAGE ===

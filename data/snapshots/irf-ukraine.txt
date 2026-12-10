@@ -1,6 +1,6 @@
 SOURCE: International Renaissance Foundation (Ukraine)
 URL: https://www.irf.ua/en/contest/
-FETCHED: 2026-10-25T08:38:11.158Z
+FETCHED: 2026-12-10T18:43:17.963Z
 TITLE: Contests - International Renaissance Foundation
 
 === MAIN PAGE ===
