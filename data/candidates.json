@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-10T04:15:06.672Z",
+  "generatedAt": "2026-12-11T04:22:00.048Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -93,14 +93,14 @@
     {
       "name": "Tech Policy Press",
       "url": "https://www.techpolicy.press/fellowships/",
-      "why": "Funds a $10,000, year-long fellowship for journalists, researchers and policy professionals reporting on tech and democracy.",
+      "why": "Funds a $10,000, year-long fellowship for journalists, researchers and policy professionals reporting on tech and democracy; already tracked as a grant under gfmd-fellowships, reconfirmed again today.",
       "seenAt": [
         "gfmd-fellowships",
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-06",
-      "timesSeen": 21,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 22,
       "status": "new"
     },
     {
@@ -355,15 +355,15 @@
     {
       "name": "Journalists for Human Rights (JHR)",
       "url": "https://jhr.ca/",
-      "why": "Canadian media-development NGO training journalists in 23 countries to report on human rights, democratic reform and climate, with small reporting grants available to journalists who complete its training.",
+      "why": "Canadian media-development NGO training journalists in 23 countries to report on human rights, democratic reform and climate; its Gordon N. Fisher / JHR Fellowship (tracked as a grant under gfmd-fellowships) was reconfirmed again today.",
       "seenAt": [
         "weekly-discovery",
         "gfmd-fellowships",
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-12-10",
-      "timesSeen": 15,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 16,
       "status": "new",
       "evidence": "Re-seen today via the GFMD funding feed (Gordon N. Fisher / JHR Fellowship listing)."
     },
@@ -377,8 +377,8 @@
         "weekly-discovery"
       ],
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-11-27",
-      "timesSeen": 10,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 11,
       "status": "new"
     },
     {
@@ -718,8 +718,8 @@
         "journalismgrants"
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-09-29",
-      "timesSeen": 2,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 3,
       "status": "new"
     },
     {
@@ -737,15 +737,15 @@
     {
       "name": "European Fact-Checking Standards Network (EFCSN)",
       "url": "https://efcsn.com/",
-      "why": "Runs 'Innovation Grants' funding technical tools and disinformation interventions for European fact-checking organisations — a direct media/verification funder in the information-integrity space OIP covers, missing from the registry.",
+      "why": "Runs 'Innovation Grants' and emergency-response microgrants funding technical tools and disinformation interventions for European fact-checking organisations — a direct media/verification funder in the information-integrity space OIP covers, missing from the registry.",
       "seenAt": [
         "open-information-partnership",
         "weekly-discovery",
         "ecpmf"
       ],
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-11-18",
-      "timesSeen": 5,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 6,
       "status": "new"
     },
     {
@@ -788,13 +788,13 @@
     {
       "name": "Canal France International (CFI)",
       "url": "https://www.cfi.fr/",
-      "why": "Runs recurring calls for Moldovan and other Eastern Partnership independent media countering disinformation, surfaced via gfmd-fundings but not tracked as its own funder source.",
+      "why": "Runs recurring calls for Moldovan, Eastern Partnership and AGILE community-journalism grants across Africa/Asia/Americas, surfaced repeatedly via gfmd-fundings but not tracked as its own funder source.",
       "seenAt": [
         "gfmd-fundings"
       ],
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-18",
-      "timesSeen": 15,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 16,
       "status": "new"
     },
     {
@@ -1466,14 +1466,15 @@
     {
       "name": "Reporters Without Borders (RSF) Germany - Fellowship Programs (Berlin Fellowship)",
       "url": "https://www.reporter-ohne-grenzen.de/fellowship-programs",
-      "why": "A Berlin-based digital-security/resilience fellowship for journalists from countries with restricted press freedom; the 2026 cycle is already closed and no 2027 call was found yet.",
+      "why": "A Berlin-based digital-security/resilience fellowship for journalists from countries with restricted press freedom; now also seen co-running the taz Panter Foundation's Rest & Resilience Fellowship via the same GFMD listings.",
       "seenAt": [
         "gijn-grants",
-        "gfmd-fundings"
+        "gfmd-fundings",
+        "gfmd-fellowships"
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-27",
-      "timesSeen": 2,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 3,
       "status": "new"
     },
     {
@@ -1551,14 +1552,14 @@
     {
       "name": "International Journalists' Programmes (IJP)",
       "url": "https://ijp.org/en/programmes/",
-      "why": "Runs recurring German-Northern European and German-British (Weidenfeld) journalist exchange fellowships, each with a €3,800 scholarship.",
+      "why": "Runs recurring German-Northern European and German-British (Weidenfeld) journalist exchange fellowships, each already tracked as grants under gfmd-fellowships, reconfirmed again today.",
       "seenAt": [
         "gfmd-fellowships",
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-09",
-      "timesSeen": 29,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 30,
       "status": "new"
     },
     {
@@ -2035,14 +2036,14 @@
     {
       "name": "Nieman Foundation for Journalism at Harvard",
       "url": "https://nieman.harvard.edu/fellowships/applying-for-a-nieman-fellowship/",
-      "why": "A major, well-funded (~$87,500 stipend) annual international journalism fellowship surfaced via the gfmd-fundings aggregator; a dedicated source for direct tracking could give higher-confidence deadline data than aggregator reposts.",
+      "why": "A major, well-funded international journalism fellowship; now also recorded as a full grants.json entry under gfmd-fellowships (International Nieman Fellowship) since deadline/eligibility detail was available today.",
       "seenAt": [
         "gfmd-fundings",
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-12-03",
-      "timesSeen": 2,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 3,
       "status": "new"
     },
     {
@@ -2171,14 +2172,14 @@
     {
       "name": "Wallace House Center for Journalists (Knight-Wallace Fellowships)",
       "url": "https://wallacehouse.umich.edu/",
-      "why": "Runs the Knight-Wallace Fellowship (international track now added) plus a U.S. track; recurring annual academic-year journalism fellowship.",
+      "why": "Runs the Knight-Wallace Fellowship (international track now also recorded as a full grants.json entry under gfmd-fellowships) plus a U.S. track; recurring annual academic-year journalism fellowship.",
       "seenAt": [
         "gfmd-fundings",
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-07",
-      "timesSeen": 3,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 4,
       "status": "new"
     },
     {
@@ -2382,8 +2383,8 @@
         "journalismfund"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -2948,13 +2949,13 @@
     {
       "name": "MDIF Western Balkans Fund (Media Development Investment Fund)",
       "url": "https://www.mdif.org/our-work/initiatives-and-programs/mdif-western-balkans-fund",
-      "why": "A financing-without-strings-attached initiative (investment/loans, not grants) for independent media businesses in Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia, surfaced in GFMD's funding feed today; distinct from the already-tracked 'Western Balkans Fund' source (MDIF explicitly notes the two are unrelated).",
+      "why": "A financing-without-strings-attached initiative (investment/loans, not grants) for independent media businesses in Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia; now also recorded as a full grants.json entry under gfmd-fundings since deadline/eligibility detail was available today.",
       "seenAt": [
         "gfmd-fundings"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-07",
-      "timesSeen": 2,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 3,
       "status": "new"
     },
     {
@@ -3014,19 +3015,115 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-11",
+      "timesSeen": 2,
       "status": "new"
     },
     {
       "name": "World Conference of Science Journalists (WCSJ)",
       "url": "https://gfmd.info/fundings/wcsj2027-travel-fellowship/",
-      "why": "Runs recurring travel fellowships (WCSJ2027 in London, 6-9 Sep 2027) for journalists and journalism students who otherwise could not attend; own conference-site URL not confirmed in evidence read today, GFMD listing given as placeholder.",
+      "why": "Runs recurring travel fellowships (WCSJ2027 in London, 6-9 Sep 2027, already tracked as a grant under gfmd-fellowships) for journalists and journalism students who otherwise could not attend; own conference-site URL still not confirmed in evidence read today.",
       "seenAt": [
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "timesSeen": 2,
+      "status": "new"
+    },
+    {
+      "name": "taz Panter Foundation",
+      "url": "https://www.reporter-ohne-grenzen.de/fellowship-programs",
+      "why": "German newspaper taz's nonprofit foundation, jointly running the Rest & Resilience Fellowship with RSF Germany (already tracked as a grant under gfmd-fellowships); no independent taz Panter Foundation website could be confirmed today, so the RSF Germany co-organiser's fellowship page is given instead.",
+      "seenAt": [
+        "gfmd-fellowships"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Journalismfund Europe",
+      "url": "https://journalismfund.eu/",
+      "why": "Runs the Sustainable Media for Democracy (SM4D) grant programme with IMS and RSF, now tracked as a grant under gfmd-fundings; flagged in case it is not already covered by the 'journalismfund' source referenced elsewhere in candidates.json's seenAt lists.",
+      "seenAt": [
+        "gfmd-fundings"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "NLnet Foundation — NGI0 / Restack grants (open internet technologies)",
+      "url": "https://nlnet.nl/propose/",
+      "why": "Dutch foundation running recurring open-call small grants (EUR 5,000-50,000) for open, secure and trustworthy internet technologies, open to individuals and organisations including from Serbia, surfaced via eu-mogucnosti's 'Restack' item; primarily a tech-development fund rather than a journalism fund, so not recorded as a grant entry without clearer media-eligible wording, but worth tracking given occasional relevance to secure-communications/anti-censorship tools journalists use.",
+      "seenAt": [
+        "eu-mogucnosti"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Global Media Defence Fund (UNESCO)",
+      "url": "https://www.unesco.org/en/fight-impunity/global-media-defence-fund",
+      "why": "UNESCO-run fund (distinct from Media Defence, the tracked funder of the same general cause) providing USD 15,000-50,000 grants to strengthen legal protection for journalists, with recurring 'Call for Partnerships' rounds (6th round closed 2 Jan 2026); surfaced while re-checking Media Defence's own partner-call status.",
+      "seenAt": [
+        "media-defence"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "BIRN (Balkan Investigative Reporting Network) Travel & Reporting Grants",
+      "url": "https://birn.eu.com/",
+      "why": "Runs a recurring 'Travel & Reporting Grants' call (2026 round found) for journalists reporting in/on the Western Balkans; surfaced while re-checking Trag Foundation for any direct media grant in the region.",
+      "seenAt": [
+        "trag-foundation"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Engaged Democracy Initiative — Regional Investigative Journalism Grants",
+      "url": "https://gfmd.info/fundings/regional-investigative-journalism-grants-2026/",
+      "why": "Offers EUR 2,000 regional investigative-journalism grants (2026 round, deadline 15 Aug 2026, now closed) in the Western Balkans/Black Sea area; surfaced while re-checking Trag Foundation. Not yet assessed in depth.",
+      "seenAt": [
+        "trag-foundation"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Persephone Miel Fellowship (Pulitzer Center / Internews)",
+      "url": "https://pulitzercenter.org/",
+      "why": "A Pulitzer Center fellowship run in partnership with Internews, for journalists from outside the US/Western Europe; surfaced while re-checking Internews' current opportunities. No confirmed current deadline found.",
+      "seenAt": [
+        "internews"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "IOM country-office migration-journalism grants (e.g. IOM Thailand Ethical Migration Journalism Fellowship)",
+      "url": "https://thailand.iom.int/ethical-migration-journalism-grant-programme",
+      "why": "IOM country offices run small (~USD 1,000), country-specific fellowships for journalists reporting on migration (Thailand's 2026 round closed 22 Sep 2026); evidence that IOM funds media work directly in specific countries even though the tracked unhcr-iom-migration source's own global partners page (403 today) shows no current global call.",
+      "seenAt": [
+        "unhcr-iom-migration"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
       "timesSeen": 1,
       "status": "new"
     }
