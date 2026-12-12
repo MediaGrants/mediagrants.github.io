@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-11T04:22:00.048Z",
+  "generatedAt": "2026-12-12T04:12:19.708Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -257,11 +257,12 @@
       "url": "https://pijlab.substack.com/",
       "why": "Runs an emergency/operational grants programme (several open calls per year, plus a 2026 scholarship call with ECPMF) for Ukrainian regional media outlets and individual journalists, prioritising frontline regions.",
       "seenAt": [
-        "ecpmf"
+        "ecpmf",
+        "ejc-funding"
       ],
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
-      "timesSeen": 12,
+      "lastSeen": "2026-12-12",
+      "timesSeen": 13,
       "status": "new"
     },
     {
@@ -3124,6 +3125,54 @@
       ],
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Eyebeam",
+      "url": "https://eyebeam.org/",
+      "why": "Arts nonprofit that independently administers the Eyebeam Center for the Future of Journalism (ECFJ), a rolling $500-5,000 micro-grant for artist-journalist teams, funded by Craig Newmark Philanthropies but run through its own distinct application process.",
+      "seenAt": [
+        "craig-newmark"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "IDFA Bertha Fund",
+      "url": "https://www.idfa.nl/en/info/idfa-bertha-fund",
+      "why": "Joint programme of IDFA (International Documentary Film Festival Amsterdam) and Bertha Foundation funding independent, author-driven documentaries; adjacent to but not squarely journalism/newsroom funding, flagged for a fit judgement rather than added directly.",
+      "seenAt": [
+        "bertha"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "Stringer Foundation",
+      "url": "https://www2.fundsforngos.org/fellowships/entries-open-for-stringer-awards-2027/",
+      "why": "Reported $9k-$100k 'Stringer Awards 2027' open call (deadline 31 Dec 2026) surfaced via aggregators, but a funder-profile search found conflicting evidence that The Stringer Foundation (EIN 11-3288229) is invitation-only and does not accept unsolicited proposals; a second, unrelated small South Carolina 'Stringer Foundation' may be getting conflated with it. Needs manual resolution before being added as a real grant.",
+      "seenAt": [
+        "gfmd-fundings"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "National Press Club Journalism Institute",
+      "url": "https://www.press.org/institute",
+      "why": "Runs its own training/support programmes for journalists; surfaced as a recent MacArthur Foundation operating-grant recipient, worth a one-off look as a direct funder/resource in its own right.",
+      "seenAt": [
+        "macarthur"
+      ],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
       "timesSeen": 1,
       "status": "new"
     }
