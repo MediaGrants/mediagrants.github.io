@@ -1,6 +1,6 @@
 SOURCE: Sigrid Rausing Trust
 URL: https://www.sigrid-rausing-trust.org/
-FETCHED: 2026-11-28T12:08:00.542Z
+FETCHED: 2026-12-13T18:12:16.115Z
 TITLE: The Sigrid Rausing Trust
 
 === MAIN PAGE ===
@@ -163,11 +163,11 @@ Current grantee
 Current grantee
 Current grantee
 Current grantee
+Current grantee
+Current grantee
+Current grantee
+Current grantee
 Bard College Anthony Lester Fellowships Programme
-Current grantee
-Current grantee
-Current grantee
-Current grantee
 Current grantee
 Current grantee
 Current grantee
@@ -294,19 +294,17 @@ See all current grantees in this Programme
 Academy of St Martin in the Fields
 United Kingdom
 
+Argosaronic Environment Foundation
+Greece
+
+Artichoke
+United Kingdom
+
 Bard College Anthony Lester Fellowships
 United States
 
 Bookbanks
-United Kingdom
-
-Caine Prize
-United Kingdom
-
-Charleston Trust
-United Kingdom
-
-First
+United Kingdo
 
 --- relevant lines ---
 The Whitley Fund for Nature

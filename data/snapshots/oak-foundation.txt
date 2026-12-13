@@ -1,6 +1,6 @@
 SOURCE: Oak Foundation
 URL: https://oakfnd.org/
-FETCHED: 2026-11-28T12:08:00.507Z
+FETCHED: 2026-12-13T18:12:16.143Z
 TITLE: Oak Foundation - Through our grant-making, we support others to make the world a safer, fairer, and more sustainable place to live.
 
 === MAIN PAGE ===

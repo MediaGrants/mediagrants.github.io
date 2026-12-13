@@ -1,5 +1,33 @@
 {
-  "generatedAt": "2026-12-12T18:44:01.066Z",
-  "captured": {},
-  "failed": {}
+  "generatedAt": "2026-12-13T18:12:19.121Z",
+  "captured": {
+    "mdif": {
+      "fetchedAt": "2026-12-13T18:12:19.121Z",
+      "words": 1702,
+      "pages": 5
+    },
+    "oak-foundation": {
+      "fetchedAt": "2026-12-13T18:12:19.121Z",
+      "words": 1057,
+      "pages": 3
+    },
+    "sembramedia": {
+      "fetchedAt": "2026-12-13T18:12:19.121Z",
+      "words": 249,
+      "pages": 1
+    },
+    "sigrid-rausing": {
+      "fetchedAt": "2026-12-13T18:12:19.121Z",
+      "words": 1617,
+      "pages": 5
+    },
+    "thomson-reuters-foundation": {
+      "fetchedAt": "2026-12-13T18:12:19.121Z",
+      "words": 970,
+      "pages": 3
+    }
+  },
+  "failed": {
+    "luminate": "HTTP 500"
+  }
 }

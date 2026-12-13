@@ -1,6 +1,6 @@
 SOURCE: Thomson Reuters Foundation
 URL: https://www.trust.org/
-FETCHED: 2026-11-28T12:08:00.337Z
+FETCHED: 2026-12-13T18:12:16.165Z
 TITLE: Thomson Reuters Foundation - We are the corporate foundation of Thomson Reuters, the global news and information services company.
 
 === MAIN PAGE ===

@@ -1,6 +1,6 @@
 SOURCE: Media Development Investment Fund
 URL: https://www.mdif.org/
-FETCHED: 2026-11-28T12:08:00.559Z
+FETCHED: 2026-12-13T18:12:16.169Z
 TITLE: Media Development Investment Fund
 
 === MAIN PAGE ===
@@ -62,25 +62,24 @@ We invest in businesses that keep society informed and democracy alive
 
 Who we are
 
-We are the only global non-profit impact investment fund financing businesses that keep society informed and democracy alive. Through investment and strategic support, we build the commercial strength these businesses need to stay independent and better serve the public. When they grow stronger, so does society.
+We are the only global nonprofit impact investment fund financing businesses that keep society informed and democracy alive. Through investment and strategic support, we build the commercial strength these businesses need to stay independent and better serve the public. When they grow stronger, so does society.
 
 We have done this since 1995, in places where access to independent information is under threat and democracy is under strain. We operate in the space between philanthropy and commercial investment, backed by blended capital from foundations, development institutions and private investors.
 
 Our approach
 
-$34
+$349
 
 --- relevant lines ---
 $106 million
 of surveyed clients said MDIF’s funding or support led to changes in how they operate or perform
 Some of our funders and investors
 More funders & investors
+8 December 2026
 20 October 2026
 Media Development Investment Fund (MDIF) has invested in La No Ficción, the Bogotá-based podcast production company, its fourth investment in Colombia.
 MDIF update MDIF Western Balkans Fund
 2 October 2026
-MDIF Western Balkans Fund
-25 September 2026
 Apply for financing
 
 === https://www.mdif.org/apply-for-financing/ ===
@@ -310,8 +309,7 @@ GLS Treuhand e.V .
 I
 
 --- relevant lines ---
-nternational Fund for Public Interest Media (IFPIM)
-Impact Fund Denmark
+mpact Fund Denmark
 MDIF is committed to transparency and sustainability. Read our Funding Policy and SFDR Compliance Statement .
 Investment & funding opportunities
 Apply for financing
