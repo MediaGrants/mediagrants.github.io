@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-12T04:12:19.708Z",
+  "generatedAt": "2026-12-13T04:13:02.656Z",
   "candidates": [
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
@@ -3173,6 +3173,18 @@
       ],
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-12",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "EUKI (European Climate Initiative) journalist fellowships",
+      "url": "https://www.euki.de/en/euki-projects/fellowships-journalists/",
+      "why": "Surfaced while researching the EJC/Solutions Journalism Network climate fellowship: EUKI appears to fund its own climate/energy reporting fellowships for journalists (e.g. 'Climate Energy Fellowship for Journalists'), separate from the EJC programme and not currently tracked anywhere in grants.json/candidates.json. Worth a dedicated look to see if a current round is open.",
+      "seenAt": [
+        "journalismgrants"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
       "timesSeen": 1,
       "status": "new"
     }
