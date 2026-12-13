@@ -1,7 +1,46 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-13T04:13:02.656Z",
+  "generatedAt": "2026-12-13T05:10:00.000Z",
   "candidates": [
+    {
+      "name": "BBC Media Action",
+      "url": "https://www.bbcmediaaction.org/",
+      "why": "The BBC's international development charity; its EU-co-funded 'Brave Media' initiative (2024-2027) gives direct financial support to around 40 independent media outlets and trains 150+ journalists across more than 20 countries, mainly in Africa, the Middle East and Asia.",
+      "seenAt": [
+        "weekly-discovery"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "timesSeen": 1,
+      "status": "new",
+      "evidence": "capacity4dev.europa.eu EU project page on 'Brave Media' and ReliefWeb coverage, both updated around October 2025; corroborated on bbcmediaaction.org. Read December 2026."
+    },
+    {
+      "name": "Global Ireland Media Challenge Fund (Irish Department of Foreign Affairs)",
+      "url": "https://www.gov.ie/en/department-of-foreign-affairs/services/global-ireland-media-challenge-fund/",
+      "why": "Recurring Irish government fund giving direct grants (reported roughly EUR 25,000-575,000) to Irish media organisations for coverage of global developments relevant to Ireland.",
+      "seenAt": [
+        "weekly-discovery"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "timesSeen": 1,
+      "status": "new",
+      "evidence": "gov.ie's own Global Ireland Media Challenge Fund page, with its 2025-26 award announcements naming RTE, Business Post, Irish Examiner, Irish News, Bauer Media and Reach Media. Read December 2026."
+    },
+    {
+      "name": "Pacific Media Assistance Scheme (PACMAS) — DFAT Australia",
+      "url": "https://www.dfat.gov.au/geo/pacific/people-connections/media-partnerships-in-the-pacific",
+      "why": "Recurring Australian government programme (entering a new phase covering 2027-2036) funding media organisations and consortia across the Pacific Islands for journalist training and content support.",
+      "seenAt": [
+        "weekly-discovery"
+      ],
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "timesSeen": 1,
+      "status": "new",
+      "evidence": "dfat.gov.au's own Media Partnerships in the Pacific page describing the scheme's next phase; fills a Pacific-region gap this registry is thin on. Read December 2026."
+    },
     {
       "name": "Safety in Numbers (ACOS Alliance / IFEX / IWMF / Media Defence)",
       "url": "https://safetyofjournalists.org/",
