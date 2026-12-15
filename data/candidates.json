@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json \u2014 an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-14T04:19:31.626Z",
+  "generatedAt": "2026-12-15T04:30:00.000Z",
   "candidates": [
     {
       "name": "BBC Media Action",
@@ -442,11 +442,12 @@
       "url": "https://www.presspartners.org/",
       "why": "Runs a six-month fellowship placing early-career journalists (aged 25-35, 3+ years' experience) from developing countries in U.S. newsrooms via the Missouri School of Journalism, with a $2,000 living stipend and essentials covered, plus a separate four-week programme for journalists living in exile in the US. Surfaced as a Scholars at Risk 'Practitioners at Risk' host-institution partner.",
       "seenAt": [
-        "scholars-at-risk"
+        "scholars-at-risk",
+        "gijn-grants"
       ],
       "firstSeen": "2026-09-21",
-      "lastSeen": "2026-12-10",
-      "timesSeen": 2,
+      "lastSeen": "2026-12-15",
+      "timesSeen": 3,
       "status": "new"
     },
     {
@@ -2176,13 +2177,14 @@
     {
       "name": "Innovation. Media. Minds (IMM) \u2014 Western Balkans independent media support",
       "url": "https://www.eeas.europa.eu/delegations/montenegro/poziv-za-prijave-finansijska-podr%C5%A1ka-za-nezavisne-medije-i-medijske-organizacije-zapadnog-balkana_me",
-      "why": "An EU-backed programme funding independent media organisations across the Western Balkans (including Serbia); search results show it opening a second call for applications. Not currently in sources.json; a clearly media-eligible funder worth adding as its own source.",
+      "why": "An EU-backed programme funding independent media organisations across the Western Balkans (including Serbia); search results show it opening a second call for applications. Not currently in sources.json; a clearly media-eligible funder worth adding as its own source. Also encountered via balkan-trust research today as an EU Delegation Montenegro 'Call for Proposals for Independent Media Organisations' page at a different URL path on the same eeas.europa.eu/delegations/montenegro host -- likely the same underlying programme, not confirmed as a separate call.",
       "seenAt": [
-        "eu-mogucnosti"
+        "eu-mogucnosti",
+        "balkan-trust"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-15",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -3297,6 +3299,18 @@
       ],
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
+      "timesSeen": 1,
+      "status": "new"
+    },
+    {
+      "name": "ARIJ \u2014 Report for the Mediterranean (RFM)",
+      "url": "https://en.arij.net/report",
+      "why": "New Levant-led cross-border journalism partnership network launched at ARIJ's 18th Forum; explicitly not a grant scheme per its own page, but worth watching in case a funding call emerges from it.",
+      "seenAt": [
+        "arij"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
       "timesSeen": 1,
       "status": "new"
     }
