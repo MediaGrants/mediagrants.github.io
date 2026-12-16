@@ -1,5 +1,67 @@
 {
-  "generatedAt": "2026-12-15T23:37:52.379Z",
-  "captured": {},
-  "failed": {}
+  "generatedAt": "2026-12-16T14:43:20.163Z",
+  "captured": {
+    "creative-europe": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 1206,
+      "pages": 4
+    },
+    "fundacion-gabo": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 1869,
+      "pages": 5
+    },
+    "heinrich-boell": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 309,
+      "pages": 1
+    },
+    "iwm-milena-jesenska": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 3294,
+      "pages": 7
+    },
+    "jsk-stanford": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 757,
+      "pages": 2
+    },
+    "national-geographic": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 2691,
+      "pages": 5
+    },
+    "nieman": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 1622,
+      "pages": 4
+    },
+    "osce-rfom": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 242,
+      "pages": 1
+    },
+    "reuters-institute": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 2725,
+      "pages": 5
+    },
+    "robert-bosch": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 1590,
+      "pages": 3
+    },
+    "splice": {
+      "fetchedAt": "2026-12-16T14:43:20.163Z",
+      "words": 1545,
+      "pages": 3
+    }
+  },
+  "failed": {
+    "council-of-europe": "HTTP 403",
+    "judith-neilson": "HTTP 503",
+    "knight-wallace": "HTTP 403",
+    "konrad-adenauer": "HTTP 404",
+    "taz-panter": "HTTP 404"
+  }
 }

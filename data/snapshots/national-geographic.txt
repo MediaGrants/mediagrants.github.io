@@ -1,7 +1,7 @@
 SOURCE: National Geographic Society — grants
 URL: https://www.nationalgeographic.org/society/grants-and-investments/
-FETCHED: 2026-12-01T21:47:12.465Z
-TITLE: Grants and Investments - National Geographic Society
+FETCHED: 2026-12-16T14:43:15.630Z
+TITLE: Icons/Content/map
 
 === MAIN PAGE ===
 Museum Tickets Donate
@@ -51,9 +51,6 @@ We fund individuals working on projects in science, conservation, storytelling, 
 A grant from the National Geographic Society means more than just funding! Learn what it really means to be a National Geographic Explorer and get to know our community.
 We offer grant opportunities at various entry points to provide a dynamic pathway to join our community and engage with us.
 Whether you are an aspiring Explorer or already a luminary in the field, each opportunity has unique criteria and benefits to ensure that our Explorers receive support and funding aligned to their specific needs and goals. Each year, a small number of grants are awarded to individuals who are just beginning their National Geographic journey, as well as those who are working on more advanced projects.
-Apply by December 1, 2026
-With support from Lilly Endowment Inc., this RFP is seeking proposals for storytelling projects that illuminate the vast spectrum of the human experience.
-Apply
 For Grant Seekers
 Our Approach to Grantmaking
 Historically, our grants program was structured around an "open call" application model to support general exploration, research, conservation, storytelling and technology initiatives.
@@ -77,7 +74,7 @@ Project start dates should be a minimum of six months after the submission deadl
 You may submit a proposal as the project leader for only one project at a time.
 You must submit a final report and media from any previous National Geographic Society grants for which you were the leader before applying to lead a new project.
 The individual responsible for carrying out the project should write the application and be listed as the project leader.
-The National Geographic Society has zero tolerance for bribery and corruption, and complies with all applicable laws prohibiting such conduct including the U.S. Foreign Corrupt Practices Act and the U.K. Bribery Act. Grantees may not: offer o…
+The National Geographic Society has zero tolerance for bribery and corruption, and complies with all applicable laws prohibiting such conduct including the U.S. Foreign Corrupt Practices Act and the U.K. Bribery Act. Grantees may not: offer or give anything of value to a government official or any other person as an incentive to, or in exchange or as a reward for, obtaining an improper advantage for National Geographic; or gi…
 
 === https://www.nationalgeographic.org/learn/educators/grosvenor-teacher-fellows ===
 Museum Tickets Donate

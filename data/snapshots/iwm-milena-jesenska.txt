@@ -1,6 +1,6 @@
 SOURCE: IWM Vienna — Milena Jesenská Fellowships
 URL: https://www.iwm.at/
-FETCHED: 2026-12-01T21:47:12.268Z
+FETCHED: 2026-12-16T14:43:14.895Z
 TITLE: Main | IWM WEBSITE
 
 === MAIN PAGE ===
@@ -94,24 +94,26 @@ DONATE
 
 Latest News
 
+IWMpost 138 Out Now!
+
 New Fellows Joining the IWM in December
 
 Patočka, Havel, and Michnik: Read the 2026 Jan Patočka Memorial Lecture by Michael Ignatieff
-
-Applications Open: Seven Fellowship Opportunities at the IWM
-
-Across Disciplines: Notes from the Autumn Fellows' Conference
 
 Previous Next
 
 Current Fellows' research
 
-Navigating Digital Booms and Busts on Europe’s Periphery: A Study of IT Outsourcing in Serbia
+Modernity as a Second Axial Age between Limitless Progress and Radical Evil
 
-The explosive growth of the digital economy, and the subsequent rise of software development outsourcing to lower-cost regions such as Eastern Europe, has drawn millions of workers into glo
+In the present day, European modernity can only be adequately interpreted within the context of global discourse.
+
+Hans Schelkshorn
+University of Vienna
+In the present day, European modernity can only be adequately interpreted within the context of global discourse. Building on Karl Jaspers’ theory of the Axi
 
 --- relevant lines ---
-The Holocaust on the Margins: Representation and Memory of Jewish Catastrophe in Ukrainian and Ukrainian Canadian Fiction, 1945–2020
+al Age, which, although restricted in its view on modernity, opens up an intercultural horizon, Hans Schelkshorn is working on a philosophical theory of global modernity as a second Axial Age.
 Paul Celan Fellowship for Translators
 26.11.2026
 Application Deadline: 20 January 2027
@@ -124,37 +126,32 @@ Application Deadline: 20 January 2027
 Józef Tischner Fellowship
 26.11.2026
 Application Deadline: 10 February 2027
+07.12.2026
 01.12.2026
 This month, three fellows are joining the Institute. Learn more about their fellowships and research projects by clicking on their names. For interview requests or media inquiries, please contact [email protected] .
 Patočka, Havel, and Michnik: Read the 2026 Jan Patočka Memorial Lecture by Michael Ignatieff
 30.11.2026
 On 24 November, IWM Distinguished Affiliated Scholar Michael Ignatieff delivered this year's Jan Patočka Memorial Lecture, honoring the work and legacy of the philosopher, co-founder, and spokesman of the civil rights…
-Applications Open: Seven Fellowship Opportunities at the IWM
-26.11.2026
-We are delighted to announce the opening of seven new fellowship application calls for the academic year 2027-2028 aimed at researchers, journalists, and translators. You can find more information on the various…
-2 Dec 2026
-3 Dec 2026
-3 Dec 2026
-7 Dec 2026
-9 Dec 2026
-9 Dec 2026
-Time to Decide Europe Summit 2026
-2 Dec 2026
-3 Dec 2026
-3 Dec 2026
-7 Dec 2026
-9 Dec 2026
-9 Dec 2026
-Time to Decide Europe Summit 2026
+16 Dec 2026
+10 Jan 2027
+10 Jan 2027
+11 Jan 2027
+18 Jan 2027
+16 Dec 2026
+10 Jan 2027
+10 Jan 2027
+11 Jan 2027
+18 Jan 2027
+07.12.2026
 01.12.2026
 This month, three fellows are joining the Institute. Learn more about their fellowships and research projects by clicking on their names. For interview requests or media inquiries, please contact [email protected] .
 Patočka, Havel, and Michnik: Read the 2026 Jan Patočka Memorial Lecture by Michael Ignatieff
 30.11.2026
 On 24 November, IWM Distinguished Affiliated Scholar Michael Ignatieff delivered this year's Jan Patočka Memorial Lecture, honoring the work and legacy of the philosopher, co-founder, and spokesman of the civil rights…
-Applications Open: Seven Fellowship Opportunities at the IWM
-26.11.2026
-We are delighted to announce the opening of seven new fellowship application calls for the academic year 2027-2028 aimed at researchers, journalists, and translators. You can find more information on the various…
 The Holocaust on the Margins: Representation and Memory of Jewish Catastrophe in Ukrainian and Ukrainian Canadian Fiction, 1945–2020
+History of Ukraine: The Long 20th Century (1914–2022)
+The aim of this project is to write a new synthesis of the 20th-century history of Ukraine under the working title History of Ukraine: The Long 20th Century (1914–2022).
+The aim of this project is to write a new synthesis of the 20th-century history of Ukraine under the working title History of Ukraine: The Long 20th Century (1914–2022).
 Paul Celan Fellowship for Translators
 26.11.2026
 Application Deadline: 20 January 2027
@@ -308,7 +305,7 @@ Digital Humanism Fellowship
 .06.2026
 Application Deadline: 14 January 2027
 
-=== https://www.iwm.at/news/applications-open-seven-fellowship-opportunities-at-the-iwm ===
+=== https://www.iwm.at/fellow/anna-wojciuk ===
 Skip to main content
 
 Search
@@ -397,29 +394,34 @@ Open Calls
 
 DONATE
 
-Applications Open: Seven Fellowship Opportunities at the IWM
+Anna Wojciuk
 
-26.11.2026
+University of Warsaw
 
-News
+Most recent fellowship dates
 
-We are delighted to announce the opening of seven new fellowship application calls for the academic year 2027-2028 aimed at researchers, journalists, and translators. You can find more information on the various programs below.
+01.09.2026
+- 30.06.2027
 
-Milena Jesenská Fellowship for Journalists
-The call for applications is open to professional journalists. The fellowship offers journalists from across Europe (including Armenia, Azerbaijan, Georgia, and Turkey) time off from their professional duties to pursue in-depth research on a topic
+Fellowships
+
+Fellowships
+
+New Institutional Designs
+
+01.09.2026
+- 30.06.2027
+
+Program
+
+Facing the Future
+
+Anna Wojciuk’s current research focuses on the future of liberal democracy in the context of deep political polarization, democratic backsliding, and the growing challenge posed by contemporary radical rightwing movements: what happens when the traditional center right—historically one of the key stabilizing pillars of liberal-democratic orders—weakens, radicalizes, or loses its capacity to sustain 
 
 --- relevant lines ---
-Milena Jesenská Fellowships are intended as an award for excellence and are directed at cultural journalists, with the term cultural being interpreted in a broad sense to encompass a wide variety of intellectual and artistic fields. However, applicants' work may also be related to one of the IWM's main research fields.
-Deadline for applications: 20 January 2027
-Paul Celan Fellowship for Translators
-The call for applications is open to translators working with Eastern European languages. The aim of the fellowship is to overcome deficits and asymmetries in the exchange of ideas and the reception of scholarly literature that result from the division of Europe in the 20th century. Therefore, the program supports translations of canonical texts, as well as key contemporary works in the humanities, social sciences, and cultural studies.
-Deadline for applications: 20 January 2027
-Lesia Ukraїnka Fellowship
-The call for applications is open to scholars in all academic disciplines in the humanities and social sciences. Lesia Ukraїnka Junior Visiting Fellowships are awarded every academic year to outstanding scholars in the social sciences and humanities, to support their research and development. Fellowships are awarded to selected candidates whose scholarship addresses global issues in culture, society, or politics with reference to the Ukrainian past and present. Projects that consider feminism, literary history, anti-imperialism, and illness and disability—key facets of Lesia Ukraїnka’s life and work—are particularly welcome. Preference will be given to candidates currently based in Ukraine.
-Deadline for applications: 20 January 2027
-Digital Humanism Fellowship
-The call for applications is open to all academic disciplines and regions of the world. Digital Humanism is an approach that describes, analyzes, and, most importantly, aims to influence the complex interplay between technology and humankind. From 2027 onward, the program will target three major areas of debate surrounding artificial intelligence and its deployment, and therefore invites submissions of research projects that address one of the following thematic areas: AI and (geo)politics, AI and society, or AI and culture.
-The program’s research area is clearly distinguished from the Digital Humanities. Plea…
+During her fellowship, Wojciuk intends to comparatively and theoretically research the question of how democratic systems can remain stable and legitimate in societies characterized by durable ideological disagreement and increasingly incompatible visions of what constitutes good political order. Taking as its departure point the arguments laid out in the book Let’s Agree on Poland: A Case Study in Strategic Constitutional Design (Oxford: Oxford University Press, 2026), which she co-edited with Maciej Kisilowski, the project explores whether the current crisis of liberal democracy should be understood not merely as democratic decline, but also as a broader transformation of democratic governance, legitimacy, representation, and constitutionalism amid cultural fragmentation and geopolitical uncertainty. In particular, it examines how different democratic systems respond to long-term polarization, how constitutional orders adapt to persistent ideological conflict, and whether new forms of institutional design can help democratic societies preserve both stability and political pluralism.
+During her fellowship, Wojciuk intends to comparatively and theoretically research the question of how democratic systems can remain stable and legitimate in societies characterized by durable ideological disagreement and increasingly incompatible visions of what constitutes good political order. Taking as its departure point the arguments laid out in the book Let’s Agree on Poland: A Case Study in Strategic Constitutional Design (Oxford: Oxford University Press, 2026), which she co-edited with Maciej Kisilowski, the project explores whether the current crisis of liberal democracy should be understood not merely as democratic decline, but also as a broader transformation of democratic governance, legitimacy, representation, and constitutionalism amid cultural fragmentation and geopolitical uncertainty. In particular, it examines how different democratic systems respond to long-term polarization, how constitutional orders adapt to persistent ideological conflict, and whether new forms of institutional design can help democratic societies preserve both stability and political pluralism.
+23 Sep 2026
 
 === https://www.iwm.at/calls/paul-celan-fellowship-for-translators ===
 Skip to main content
@@ -645,7 +647,7 @@ Fellowship Program Coordinator
 
 Call for Applications for the 2027–2028 Academic Year
 The Milena Jesenská Fellowship is part of the Milena Jesenská Program .
-The call for applications is open to professional journalists. The Fellowship offers journalists from across Europe (including Armenia, Azerbaijan, Georgia, and Turkey) time off from their professional duties to pursue in-depth research on a topic of their choice.
+The call for applications is open to professional journalists. The fellowship offers journalists from across Europe (including Armenia, Azerbaijan, Georgia, and Turkey) time off from their professional duties to pursue in-depth research on a topic of their choice.
 Milena Jesenská Fellowships are intended as an award for excellence
 
 --- relevant lines ---

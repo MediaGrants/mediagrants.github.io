@@ -1,6 +1,6 @@
 SOURCE: Creative Europe — CROSS / MEDIA calls
 URL: https://culture.ec.europa.eu/creative-europe
-FETCHED: 2026-12-01T21:47:11.471Z
+FETCHED: 2026-12-16T14:43:14.198Z
 TITLE: Creative Europe - Culture and Creativity
 
 === MAIN PAGE ===

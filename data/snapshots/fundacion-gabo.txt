@@ -1,6 +1,6 @@
 SOURCE: Fundación Gabo
 URL: https://fundaciongabo.org/es/convocatorias
-FETCHED: 2026-12-01T21:47:11.499Z
+FETCHED: 2026-12-16T14:43:13.784Z
 TITLE: Convocatorias | Fundación Gabo
 
 === MAIN PAGE ===

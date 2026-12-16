@@ -1,6 +1,6 @@
 SOURCE: OSCE Representative on Freedom of the Media
 URL: https://www.osce.org/representative-on-freedom-of-media
-FETCHED: 2026-12-01T21:47:17.050Z
+FETCHED: 2026-12-16T14:43:19.545Z
 TITLE: OSCE Representative on Freedom of the Media
 
 === MAIN PAGE ===
@@ -79,4 +79,5 @@ E-learning course- Guidelines for Monitoring Online Violence Against Female Jour
 13 October 2026
 8 October 2026
 5 October 2026
+1 March 2027 Hofburg, Vienna
 OSCE Representative on Freedom of the Media (RFoM), Jan Braathu, delivering his first report to the OSCE Permanent Council, 10 April 2025.

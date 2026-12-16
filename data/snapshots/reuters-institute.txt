@@ -1,6 +1,6 @@
 SOURCE: Reuters Institute — Journalist Fellowships
 URL: https://reutersinstitute.politics.ox.ac.uk/journalist-fellowship-programme
-FETCHED: 2026-12-01T21:47:13.507Z
+FETCHED: 2026-12-16T14:43:17.998Z
 TITLE: Our Journalist Fellowship Programme | Reuters Institute for the Study of Journalism
 
 === MAIN PAGE ===
@@ -135,7 +135,6 @@ How to apply
 Fellowship Takeaways podcast series
 Our funders
 Our Journalist Fellowship Programme
-Fellowships
 The Journalist Fellowship Programme at the Reuters Institute is one of the world’s leading schemes for practising, mid-career journalists to take some time out from their day jobs to explore journalism in depth. The majority of our Journalist Fellows are fully-funded and they also receive a stipend to cover living and travel costs.
 Applications are now closed for Fellowships for the 2026-27 academic year. They will open again in January 2027.
 Our Fellowships
@@ -145,7 +144,7 @@ Are Fellowships fully funded?
 Can I apply?
 Fellowships last three or six months, depending on their funding. They begin in either October, January or April. We will advise you on the best days to arrive in Oxford. Our calendar follows the university’s term dates .
 You are expected to be here during term time for the entire duration of your fellowship. You will be able to travel for short periods as long as you don’t miss any scheduled events.
-Most journalists on the programme are fully funded. Successful applicants get their fees covered and receive a monthly stipend of £2,000, which will be enough to cover the cost of accommodation, food, and general living expenses. We will also cover the cost of travel to and from the UK and any visa costs. Fellows should refrain from professional work during the fellowship.
+Most journalists on the programme are fully funded. Successful applicants get their fees covered and receive a monthly stipend of £2,100, which will be enough to cover the cost of accommodation, food, and general living expenses. We will also cover the cost of travel to and from the UK and any visa costs. Fellows should refrain from professional work during the fellowship.
 Additionally, some Journalist Fellows are employees of sponsoring organisations which run their own application process and selection criteria. Please contact us if you want more information on joining the fellowship with these or any other sources of funding.
 See our funders
 Applications are now open for fellowships beginning in October 2026, January 2027 or April 2027.
@@ -157,7 +156,7 @@ How long are the Fellowships?
 Fellowships last three or six months, depending on their funding. They begin in either October, January or April. We will advise you on the best days to arrive in Oxford. Our calendar follows the university’s term dates .
 You are expected to be here during term time for the entire duration of your fellowship. You will be able to travel for short periods as long as you don’t miss any scheduled events.
 Are Fellowships fully funded?
-Most journalists on the programme are fully funded. Successful applicants get their fees covered and receive a monthly stipend of £2,000, which will be enough to cover the cost of accommodation, food, and general living expenses. We will also cover the cost of travel to and from the UK and any visa costs. Fellows should refrain from professional work during the fellowship.
+Most journalists on the programme are fully funded. Successful applicants get their fees covered and receive a monthly stipend of £2,100, which will be enough to cover the cost of accommodation, food, and general living expenses. We will also cover the cost of travel to and from the UK and any visa costs. Fellows should refrain from professional work during the fellowship.
 Additionally, some Journalist Fellows are employees of sponsoring organisations which run their own application process and selection criteria. Please contact us if you want more information on joining the fellowship with these or any other sources of funding.
 See our funders
 Can I apply?
@@ -167,7 +166,7 @@ Our Journalist Fellowships are open to journalists from all over the world, incl
 Applicants must plan to return to journalism after completing their fellowship.
 Apply now
 How to apply
-Applications are now closed f…
+Applications are now closed for Fellowshi…
 
 === https://reutersinstitute.politics.ox.ac.uk/fellowships ===
 Skip to main content
@@ -312,19 +311,17 @@ Who funds our Fellowships?
 Our programme is funded by different organisations, including foundations, nonprofits, public broadcasters and private news companies. | More on our funders
 What you need to apply
 A one-page motivation statement. Why are you ready for a fellowship? Why do you want to do this project?
-14 Nov 2025
-14 Oct 2025
-10 Oct 2025
-2 Oct 2025
-30 Sep 2025
-25 Sep 2025
-2 Sep 2025
-26 Aug 2025
-22 Aug 2025
-19 Aug 2025
-14 Aug 2025
-5 Aug 2025
-1 Aug 2025
+8 Dec 2026
+4 Dec 2026
+30 Nov 2026
+22 Sep 2026
+11 Aug 2026
+21 Jul 2026
+22 May 2026
+A call for a strong foreign press In Japan
+26 Feb 2026
+3 Feb 2026
+20 Jan 2026
 Our Fellowship team
 Fellowship Officer
 Funders
@@ -747,7 +744,6 @@ Fellowship Takeaways podcast series
 Our funders
 "This year will require even more intentional leadership," writes Federica Cherubini, highlighting challenges facing newsrooms in 2022
 20 January 2022
-JournalismAI Festival 2026: Why newsrooms are moving from hype to evaluation, value and survival
 Funders
 Fellowship
 2026
