@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T04:12:23.270Z",
+ "generatedAt": "2026-12-17T04:16:28.705Z",
  "grants": [
   {
    "id": "access-now-digital-security-helpline",
@@ -15468,6 +15468,45 @@
     "media-literacy",
     "disinformation"
    ]
+  },
+  {
+   "id": "iwmf-new-reporting-fund",
+   "funder": "International Women's Media Foundation",
+   "programme": "New Reporting Fund",
+   "summary": "A fund for journalists reporting in the United States on the forces shaping intolerance, discrimination and identity-based harm. Reporting must be published in U.S. outlets within a year of the grant and must credit the IWMF.",
+   "url": "https://www.iwmf.org/programs/",
+   "applyUrl": "https://iwmf.submittable.com/submit/f8b1761b-8064-40c6-b8c0-e349b0bc3881/new-reporting-fund",
+   "applicantTypes": [
+    "freelancer",
+    "organisation"
+   ],
+   "supportTypes": [
+    "project"
+   ],
+   "topics": [
+    "discrimination",
+    "identity",
+    "civil-rights"
+   ],
+   "track": "media",
+   "amount": {
+    "min": null,
+    "max": null,
+    "currency": null,
+    "note": null
+   },
+   "deadline": null,
+   "deadlineType": "rolling",
+   "opensAt": null,
+   "status": "open",
+   "geoScope": [
+    "US"
+   ],
+   "sourceId": "iwmf",
+   "lastVerified": "2026-12-17",
+   "confidence": "medium",
+   "provenance": "auto",
+   "notes": "Seen via IWMF's Submittable listing, found through search rather than iwmf.org directly; no fixed deadline stated there. Not confirmed on the funder's own page."
   }
  ]
 }

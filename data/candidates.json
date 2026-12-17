@@ -1,6 +1,6 @@
 {
  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
- "generatedAt": "2026-12-17T04:12:09.999Z",
+ "generatedAt": "2026-12-17T04:16:36.160Z",
  "candidates": [
   {
    "name": "BBC Media Action",
@@ -3322,6 +3322,42 @@
    "why": "Runs sustainability/financial-resilience grants for fact-checking organisations (e.g. a reported $750,000 across 25 fact-checkers in 2026) — a direct verification/media funder adjacent to the disinformation space this registry already watches via OIP, not currently a tracked source.",
    "seenAt": [
     "open-information-partnership"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "McCloy Fellowships on Global Trends (American Council on Germany)",
+   "url": "https://www.acgusa.org/mccloy-fellowships/",
+   "why": "Listed on GIJN's grants-and-fellowships resource page alongside journalism fellowships; a US-Germany exchange fellowship not limited to journalists, worth a human look to see if journalists are a realistic eligible pool.",
+   "seenAt": [
+    "gijn-grants"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "British Embassy Zagreb — Impact Fund",
+   "url": "https://www.gov.uk/government/news/british-embassy-zagreb-invites-bids-for-impact-fund-2026-to-2027",
+   "why": "A UK FCDO-embassy civil-society grant fund in Croatia, structurally identical to the already-tracked uk-embassy-belgrade source but for a neighbouring Western Balkans/EU country; surfaced while searching for British Embassy Belgrade calls.",
+   "seenAt": [
+    "uk-embassy-belgrade"
+   ],
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "UK FCDO — Foundations for Stability Programme (Kosovo)",
+   "url": "https://www.gov.uk/government/news/foundations-for-stability-programme-call-for-proposals-kosovo",
+   "why": "A UK-funded civil-society/stability call for proposals in Kosovo, surfaced in the same search; not yet watched as its own source.",
+   "seenAt": [
+    "uk-embassy-belgrade"
    ],
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17",
