@@ -1,6 +1,6 @@
 SOURCE: Robert Bosch Stiftung
 URL: https://www.bosch-stiftung.de/en/funding
-FETCHED: 2026-12-16T14:43:18.869Z
+FETCHED: 2026-12-17T10:17:38.336Z
 TITLE: The Support We Offer | Robert Bosch Stiftung
 
 === MAIN PAGE ===
