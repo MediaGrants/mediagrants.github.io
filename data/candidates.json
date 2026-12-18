@@ -1,6 +1,6 @@
 {
  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
- "generatedAt": "2026-12-17T04:16:36.160Z",
+ "generatedAt": "2026-12-18T04:10:48.000Z",
  "candidates": [
   {
    "name": "BBC Media Action",
@@ -670,11 +670,12 @@
    "seenAt": [
     "one-world-media",
     "gijn-grants",
-    "ijnet-opportunities"
+    "ijnet-opportunities",
+    "earth-journalism"
    ],
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-27",
-   "timesSeen": 9,
+   "lastSeen": "2026-12-18",
+   "timesSeen": 10,
    "status": "new"
   },
   {
@@ -2091,18 +2092,6 @@
    "status": "new"
   },
   {
-   "name": "Wallace House Center for Journalists / Knight-Wallace Fellowships",
-   "url": "https://wallacehouse.umich.edu/knight-wallace/",
-   "why": "A major annual academic-year fellowship (international and U.S. tracks) at the University of Michigan, surfaced via the gfmd-fundings aggregator; worth direct tracking for reliability.",
-   "seenAt": [
-    "gfmd-fundings"
-   ],
-   "firstSeen": "2026-11-08",
-   "lastSeen": "2026-11-08",
-   "timesSeen": 1,
-   "status": "new"
-  },
-  {
    "name": "Communication Foundation — Climate Communication Fund",
    "url": "https://communicationfoundation.org/climate-communication-fund",
    "why": "Runs a recurring EUR 10,000 grant explicitly open to climate-focused civil society organisations, and per at least one call text, freelance journalists/writers and media startups, for climate communications capacity-building — a plausible adjacent-track media funder not currently tracked.",
@@ -2212,19 +2201,6 @@
    "firstSeen": "2026-11-10",
    "lastSeen": "2026-11-10",
    "timesSeen": 1,
-   "status": "new"
-  },
-  {
-   "name": "Wallace House Center for Journalists (Knight-Wallace Fellowships)",
-   "url": "https://wallacehouse.umich.edu/",
-   "why": "Runs the Knight-Wallace Fellowship (international track now also recorded as a full grants.json entry under gfmd-fellowships) plus a U.S. track; recurring annual academic-year journalism fellowship.",
-   "seenAt": [
-    "gfmd-fundings",
-    "gfmd-fellowships"
-   ],
-   "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-11",
-   "timesSeen": 4,
    "status": "new"
   },
   {
@@ -3361,6 +3337,30 @@
    ],
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "Woodrow Wilson International Center for Scholars",
+   "url": "https://www.wilsoncenter.org/fellowship",
+   "why": "General nine-month policy research fellowship (not journalism-specific) that explicitly admits journalists alongside scholars and practitioners; surfaced inside an old IJNet archive post, and its 2027-28 cycle deadline (30 Sep/1 Oct 2026) has already passed, with the next cycle opening summer 2027.",
+   "seenAt": [
+    "ijnet-opportunities"
+   ],
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-18",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "SMEX Digital Rights Fund",
+   "url": "https://smex.org/",
+   "why": "SMEX has relaunched its Digital Rights Fund for 2026 (West Asia/North Africa focus); surfaced while checking whether Access Now Grants had a current open call.",
+   "seenAt": [
+    "access-now"
+   ],
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-18",
    "timesSeen": 1,
    "status": "new"
   }
