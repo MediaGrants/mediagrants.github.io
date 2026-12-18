@@ -1,32 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:17:41.910Z",
-  "captured": {
-    "robert-bosch": {
-      "fetchedAt": "2026-12-17T10:17:41.910Z",
-      "words": 1590,
-      "pages": 3
-    },
-    "splice": {
-      "fetchedAt": "2026-12-17T10:17:41.910Z",
-      "words": 1545,
-      "pages": 3
-    },
-    "czech-transition": {
-      "fetchedAt": "2026-12-17T10:17:41.910Z",
-      "words": 255,
-      "pages": 1
-    },
-    "digital-defenders": {
-      "fetchedAt": "2026-12-17T10:17:41.910Z",
-      "words": 2083,
-      "pages": 5
-    }
-  },
-  "failed": {
-    "council-of-europe": "HTTP 403",
-    "judith-neilson": "HTTP 503",
-    "knight-wallace": "HTTP 403",
-    "konrad-adenauer": "HTTP 404",
-    "taz-panter": "HTTP 404"
-  }
+  "generatedAt": "2026-12-18T09:56:19.575Z",
+  "captured": {},
+  "failed": {}
 }
