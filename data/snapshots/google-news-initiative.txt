@@ -1,6 +1,6 @@
 SOURCE: Google News Initiative
 URL: https://newsinitiative.withgoogle.com/
-FETCHED: 2026-12-04T04:41:20.414Z
+FETCHED: 2026-12-19T09:31:23.250Z
 TITLE: Google News Initiative - Home
 
 === MAIN PAGE ===

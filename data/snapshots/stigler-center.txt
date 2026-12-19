@@ -1,6 +1,6 @@
 SOURCE: Stigler Center, Chicago Booth — Journalists in Residence
 URL: https://www.chicagobooth.edu/research/stigler/education/journalists-in-residence-program
-FETCHED: 2026-12-04T04:41:25.892Z
+FETCHED: 2026-12-19T09:31:27.958Z
 TITLE: Journalists in Residence Program - Stigler Center | Chicago Booth
 
 === MAIN PAGE ===

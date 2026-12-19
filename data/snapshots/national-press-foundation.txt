@@ -1,6 +1,6 @@
 SOURCE: National Press Foundation
 URL: https://www.nationalpress.org/
-FETCHED: 2026-12-04T04:41:23.889Z
+FETCHED: 2026-12-19T09:31:27.146Z
 TITLE: National Press Foundation | NPF
 
 === MAIN PAGE ===
@@ -27,39 +27,33 @@ Annual Report
 
 Donate
 
-Rare Diseases
+Vallejo Sun, Tegna Collaboration Win NPF Wounded Warrior Project® Awards for Coverage of Veterans
 
-When Researchers Race To Save Their Own Lives
+REGISTER: What’s in the Vial? Reporting on Unapproved Weight-Loss Products and Peptides
 
 Rare Diseases
 
 Carrie Ostrea: How Little Miss Hannah s Story Helps Other Families
 
+2027 NPF Journalism Awards Dinner – Feb. 25, 2027
+
+Covering Rare Diseases Worldwide: Advice From Journalists
 Rare Diseases
 
-Navigating the Global Gap in Sickle Cell Treatment Access
+NPF Rare Disease Reporting Alums Offer Solid Advice for 2026 Fellows
 
+2025 NPF Rare Disease Reporting alums Simon Spichak, Sharon Muzaki and Charlie Cordero offered story development advice to international journalists in the 2026 program.
+
+Telling the Rare Disease Story in Japan
 Rare Diseases
 
-The FDA Rare Disease Framework: What Journalists Need to Know
+Even With A National Policy, Japanese Rare Disease Stories Can Be Hard To Find
 
-A Daughter s Diagnosis, A Mother s Determination
-Rare Diseases
-
-How Nell Choi and Maggie Kang Support Rare Disease Families
-
-After Nell Choi's rare disease diagnosis, her physician mother Maggie Kang used the lessons learned to coach other parents through the diagnostic odyssey. Meanwhile, Nell produced two books about navigating life with a rare disease.
-
-Why Access to Rare Disease Clinical Trials Matters
-Rare Diseases
-
-Lack of Data, Operational Barriers Block Access to Clinical Trials for Rare Disease Treatments
-
-Researcher Miro Pastrnak has spent years helping design and implement clinical tr
+Japanese journalist Asako Takaguchi lives with a rare disease and advised NPF fellows about barriers to information for patients
 
 --- relevant lines ---
-Jean Saslawsky, CEO of EURORDIS, launched the 2026 NPF Rare Disease Reporting Fellowship by outlining his organization's collaborative strategy for scaling rare disease advocacy.
 2027 NPF Journalism Awards Dinner – Feb. 25, 2027
+Vallejo Sun, Tegna Collaboration Win NPF Wounded Warrior Project® Awards for Coverage of Veterans
 NPF Selects 82 Journalists Worldwide for 2026 Rare Disease Reporting Fellowship
 NPF Names 32 Journalists for October 2026 Local Business Journalism Fellowship
 NPF Names 26 Journalists for 2026 Diagnosing the U.S. Healthcare System Fellowship
@@ -69,19 +63,8 @@ NPF Names 12 Journalists for 2026 Covering Workplace Mental Health Fellowship
 Miami Herald Wins Stokes Award for Energy Environment Writing
 NPF Names 35 Journalists for 2026 Local Business Journalism Fellowship
 National Press Foundation, Easterseals Launch Award to Advance Reporting on Disabilities
-Bureau of Investigative Journalism Wins Hinrich Trade Reporting Award
-Bill Owens, Longtime 60 Minutes Executive Producer, Wins Editor of the Year Award
-Kansas City Star Wins NPF Chamber Award for Business Reporting
-The Associated Press Wins 2025 Innovative Storytelling Award
 NPF Names 15 Journalists for Widening the Pipeline 2026 Class
 NPF Names 20 Journalists for Paul Miller Fellowship 2026 Class
-Miami Herald Wins 2025 Feddie Award
-Patricia Kime, Ilie Mitaru Win Wounded Warrior Project® Awards for Coverage of Veterans
-Politico’s Matt Wuerker Wins 2025 Berryman Cartoonist Award
-FOX 9 Minneapolis, CT Mirror Win 2025 AARP Awards for Excellence in Journalism on Aging
-Bob Costas Wins 2025 National Press Foundation Taishoff Award
-Jennifer Shutt of States Newsroom Wins 2025 Dirksen Award
-NPF Selects More Than 60 International Journalists for 2025 Rare Disease Reporting Fellowship
 I received a raise since I began the fellowship. I ve also applied for – and received – a reporting grant. The Widening the Pipeline fellowship helped me advocate for myself and push myself to be a better journalist who trusts her skills and abilities.
 Widening the Pipeline, 2024
 This was an excellent fellowship, and I connected with some of the people I met the next week Thank you so much for bringing us together and creating a space where I felt comfortable raising questions and concerns with the speakers.
@@ -366,6 +349,58 @@ Awards
 Fellowships Widening the Pipeline Fellowship
 Paul Miller Washington Reporting Fellowship
 
+=== https://nationalpress.org/topic/the-power-of-youth-advocacy-for-rare-disease-families/ ===
+National Press
+Foundation Upcoming
+Fellowships Widening the Pipeline
+Paul Miller for D.C. Press
+All Fellows
+
+Awards Editor of the Year
+Kiplinger Winner
+Taishoff Winner
+
+Resources Beats
+Skills
+Training Videos
+Newsletter
+
+About About NPF
+Staff Board
+NPF AI Principles
+Funding FAQ
+Annual Report
+
+Donate
+
+Health
+Public Health
+Rare Diseases
+Science
+
+The Power of Youth Advocacy for Rare Disease Families
+
+Young Advocates Drive Global Progress in Rare Disease Policies, Support
+
+Ida Mirković Knaus of Croatia and Vincent Mugwati of Zimbabwe are global leaders in rare disease advocacy. They briefed NPF fellows about their drive to amplify awareness and empowerment for people living with rare disease.
+
+Program Date: Nov. 20, 2026
+
+By Rachel Jones
+Updated Thu Dec 17, 2026
+
+Young people living with rare diseases offer powerful insights and advice for journalists interested in healthcare reporting. But another group of youth advocates have leveraged their lived experience and expertise and to elevate rare disease issues worldwide.
+On Nov. 20, two of these young leaders briefed NPF Rare Disease Reporting fellows about the power of youth advocacy in the rare disease realm. First, Ida Mirković Knaus o
+
+--- relevant lines ---
+Widening the Pipeline Fellowship
+Paul Miller Washington Fellowship
+Awards Editor of the Year
+2026 National Press Foundation. All Rights Reserved
+Awards
+Fellowships Widening the Pipeline Fellowship
+Paul Miller Washington Reporting Fellowship
+
 === https://nationalpress.org/topic/a-daughters-diagnosis-a-mothers-determination/ ===
 National Press
 Foundation Upcoming
@@ -419,7 +454,7 @@ Awards
 Fellowships Widening the Pipeline Fellowship
 Paul Miller Washington Reporting Fellowship
 
-=== https://nationalpress.org/topic/building-strength-in-community-online-and-beyond/ ===
+=== https://nationalpress.org/newsfeed/npf-selects-82-journalists-worldwide-for-2026-rare-disease-reporting-disease-fellowship/ ===
 National Press
 Foundation Upcoming
 Fellowships Widening the Pipeline
@@ -443,82 +478,17 @@ Annual Report
 
 Donate
 
-Children & Families
-Health
-Public Health
-Rare Diseases
+NPF Selects 82 Journalists Worldwide for 2026 Rare Disease Reporting Fellowship
 
-Building Strength in Community — Online and Beyond
+Updated Thu Nov 05, 2026
 
-How Rare Disease Parents Worldwide Navigate Systemic Healthcare Caps
-
-Christine Mutena, co-founder of Rare Disorders Kenya, briefed NPF fellows about challenges for parents seeking information and community support. Journalists should highlight the whole journey, not just the drama of a diagnosis.
-
-Program Date: Nov. 19, 2026
-
-By Rachel Jones
-Updated Thu Dec 03, 2026
-
-Parents of children living with rare diseases often say that they have no choice but to become quasi-experts on their often deadly, complex medical conditions.
-That’s especially true for people like Christine Mutena . The Kenyan mother of two daughters born with rare genetic conditions joined the NPF Rare Disease Reporting fellowship on Nov. 19 to discuss her advocacy as a co-founder of Rare Disorders Kenya (RDK), a 
+The National Press Foundation has selected 82 journalists from around the world to participate in the 2026 Rare Disease Reporting Fellowship, Nov. 16-20.
+The journalism training program, sponsored by the Paris-based Fondation Ipsen, will explore many issues affecting people living with one of more than 7,000 rare diseases globally. Core themes for this year’s training include mental health and policy supports for rare disease families, access to clinical trials, the future of research on rare childhood brain cancers and the power of youth advocacy.
+Twenty of the journalists will receive a $2,000 grant to cover travel expenses and time to execute a rare disease reporting project of their choosing.
+All accepted journalism fellows can participate in a week of on-the-record briefings a
 
 --- relevant lines ---
-Widening the Pipeline Fellowship
-Paul Miller Washington Fellowship
-Awards Editor of the Year
-2026 National Press Foundation. All Rights Reserved
-Awards
-Fellowships Widening the Pipeline Fellowship
-Paul Miller Washington Reporting Fellowship
-
-=== https://nationalpress.org/topic/eurordis-crafting-an-action-plan-for-rare-disease-advocacy-in-europe/ ===
-National Press
-Foundation Upcoming
-Fellowships Widening the Pipeline
-Paul Miller for D.C. Press
-All Fellows
-
-Awards Editor of the Year
-Kiplinger Winner
-Taishoff Winner
-
-Resources Beats
-Skills
-Training Videos
-Newsletter
-
-About About NPF
-Staff Board
-NPF AI Principles
-Funding FAQ
-Annual Report
-
-Donate
-
-Health
-Public Health
-Rare Diseases
-Science
-
-EURORDIS: Crafting an Action Plan for Rare Disease Advocacy in Europe
-
-Building Rare Disease Policy Networks Takes Time and Focus, EURORDIS CEO Explained
-
-Jean Saslawsky, CEO of EURORDIS, launched the 2026 NPF Rare Disease Reporting Fellowship by outlining his organization's collaborative strategy for scaling rare disease advocacy.
-
-Program Date: Nov. 16, 2026
-
-By Rachel Jones
-Updated Wed Nov 25, 2026
-
-When a whole continent collaborates for rare disease advocacy, the rest of the world gets a master class in strategic planning.
-That was the message delivered by Jean Saslawsky , CEO of EURORDIS (Rare Diseases Europe) , during the launch of the 2026 NPF Rare Disease Reporting Fellowship on Nov. 16.
-“When you want to have things moving in Europe, a little bit like in the U.S.,you have to act at national level in the member states, but also at EU 
-
---- relevant lines ---
-EURORDIS represents over 1,000 patient organizations across 48 European countries, working to strengthen national alliances and drive policy change at both national and EU levels. Saslawsky said key priorities include reducing the average five-year diagnostic journey for rare disease patients and caregivers, improving access to treatment (currently available for only 5% of the 30 million European patients), and securing an EU-wide action plan on rare diseases.
-Saslawsky emphasized the critical mental health burden on patients and families, with seven out of ten reporting poor mental health, and highlighted how psychological support can shorten diagnosis times. The organization has successfully established European Reference Networks connecting 400 hospitals to share expertise across borders, though significant barriers remain in funding, regulation, and equitable access to medicines. Saslawsky stressed the essential role of journalism in raising awareness about rare diseases, noting that increased public understanding helps families recognize symptoms earlier and prompts healthcare providers to consider rare disease diagnoses.
-The presentation included a discussion of global advocacy efforts through Rare Diseases International, emerging applications of AI to accelerate diagnosis, and the importance of combining patient lived experience with policy expertise to achieve meaningful change.
+The grantees are:
 Widening the Pipeline Fellowship
 Paul Miller Washington Fellowship
 Awards Editor of the Year

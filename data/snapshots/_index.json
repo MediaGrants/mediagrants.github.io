@@ -1,5 +1,96 @@
 {
-  "generatedAt": "2026-12-18T09:56:19.575Z",
-  "captured": {},
-  "failed": {}
+  "generatedAt": "2026-12-19T09:31:31.716Z",
+  "captured": {
+    "akademie-solitude": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 1798,
+      "pages": 7
+    },
+    "artists-at-risk-connection": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 2174,
+      "pages": 5
+    },
+    "carter-mental-health": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 159,
+      "pages": 1
+    },
+    "cjid": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 234,
+      "pages": 1
+    },
+    "eea-grants": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 4074,
+      "pages": 11
+    },
+    "fulbright": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 2122,
+      "pages": 6
+    },
+    "gnf": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 192,
+      "pages": 1
+    },
+    "google-news-initiative": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 772,
+      "pages": 3
+    },
+    "humphrey-fellowship": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 2398,
+      "pages": 7
+    },
+    "icorn": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 790,
+      "pages": 3
+    },
+    "ksj-mit": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 1115,
+      "pages": 3
+    },
+    "national-press-foundation": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 2996,
+      "pages": 9
+    },
+    "rias-berlin": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 565,
+      "pages": 1
+    },
+    "rji-fellowships": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 2230,
+      "pages": 5
+    },
+    "scholars-at-risk": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 15,
+      "pages": 1
+    },
+    "stigler-center": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 1511,
+      "pages": 4
+    },
+    "thefix": {
+      "fetchedAt": "2026-12-19T09:31:31.716Z",
+      "words": 504,
+      "pages": 1
+    }
+  },
+  "failed": {
+    "daad": "HTTP 403",
+    "hamburger-stiftung": "HTTP 503",
+    "ipi": "HTTP 403",
+    "reporters-shield": "fetch failed"
+  }
 }

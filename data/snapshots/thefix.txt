@@ -1,6 +1,6 @@
 SOURCE: The Fix — media innovation programmes
 URL: https://thefix.media/
-FETCHED: 2026-11-06T11:18:42.328Z
+FETCHED: 2026-12-19T09:31:28.506Z
 TITLE: The Fix
 
 === MAIN PAGE ===
@@ -18,58 +18,60 @@ Industry News
 Media Financing
 Organisation building
 
-Editorial The newsroom vs. the creator: where should journalists draw the line on AI?
+Interview AI in the Balkans: How newsrooms are adapting and what comes next
 
-by David Tvrdon
-November 05, 2026, 08:37 • 9 min read
-
-Featured
-
-Ahead of Ukraine’s most difficult winter, Ukrainian media are trying to survive (and find some time to worry about AI)
-November 03, 2026, 12:11 • 6 min read
-
-How did The Outlaw Ocean Project use AI in its five-year investigation of the global fishmeal trade?
-October 26, 2026, 15:15 • 3 min read
-
-Editorial The newsroom vs. the creator: where should journalists draw the line on AI?
-
-by David Tvrdon
-• November 05, 2026, 08:37 • 9 min read
+by Orsolya Seregély
+December 17, 2026, 11:10 • 9 min read
 
 Featured
 
-Ahead of Ukraine’s most difficult winter, Ukrainian media are trying to survive (and find some time to worry about AI)
-November 03, 2026, 12:11 • 6 min read
+The Local invests in citizenship-tracking app Belong Europe
+December 16, 2026, 08:30 • 3 min read
 
-How did The Outlaw Ocean Project use AI in its five-year investigation of the global fishmeal trade?
-October 26, 2026, 15:15 • 3 min read
+Russia keeps classifying statistics. Where can journalists still find the data?
+December 14, 2026, 06:46 • 5 min read
+
+Interview AI in the Balkans: How newsrooms are adapting and what comes next
+
+by Orsolya Seregély
+• December 17, 2026, 11:10 • 9 min read
+
+Featured
+
+The Local invests in citizenship-tracking app Belong Europe
+December 16, 2026, 08:30 • 3 min read
+
+Russia keeps classifying statistics. Where can journalists still find the data?
+December 14, 2026, 06:46 • 5 min read
 
 Top Stories
 
-by Romain Chauvet • September 7, 2026
+by Anton Protsiuk • December 12, 2026 10:02 AM
+
+How Cukr runs a 26-person local newsroom 30 km from the Russian border
+
+by Anton Protsiuk • November 19, 2026 12:12 PM
+
+Simon Owens on Google Zero, AI-written 
 
 --- relevant lines ---
-by Jakub Parusinski • October 1, 2026 8:15 AM
-by Anton Protsiuk • August 13, 2026 2:42 PM
-The Fix’s 12 most popular stories of 2026 so far
-November 5, 2026 8:37 AM • 9 min read
-by David Tvrdon • November 5, 2026 8:37 AM • 9 min read
-November 3, 2026 12:11 PM • 6 min read
-by Anton Protsiuk • November 3, 2026 12:11 PM • 6 min read
-October 29, 2026 2:55 PM • 5 min read
-by Anna Efremenko • October 29, 2026 2:55 PM • 5 min read
-October 26, 2026 3:15 PM • 3 min read
-by Anton Protsiuk • October 26, 2026 3:15 PM • 3 min read
-October 22, 2026 12:57 PM • 4 min read
-by Alberto Puliafito • October 22, 2026 12:57 PM • 4 min read
-October 22, 2026 9:28 AM • 1 min read
-by Anastasiia Kuzmenko • October 22, 2026 9:28 AM • 1 min read
-October 22, 2026, 12:57
-October 14, 2026, 15:47
-October 29, 2026, 14:55
-February 20, 2025, 12:55
-October 15, 2026, 12:18
-October 26, 2026, 15:15
+by Alberto Puliafito • November 13, 2026 10:28 AM
+December 17, 2026 11:10 AM • 9 min read
+by Orsolya Seregély • December 17, 2026 11:10 AM • 9 min read
+December 16, 2026 8:30 AM • 3 min read
+by Anton Protsiuk • December 16, 2026 8:30 AM • 3 min read
+Analysis Paid €100 for a war report: French freelance journalists denounce precarious working conditions
+December 15, 2026 6:54 AM • 4 min read
+by Romain Chauvet • December 15, 2026 6:54 AM • 4 min read
+December 14, 2026 6:46 AM • 5 min read
+by Veronica Snoj • December 14, 2026 6:46 AM • 5 min read
+December 10, 2026 11:03 AM • 5 min read
+by Romain Chauvet • December 10, 2026 11:03 AM • 5 min read
+December 8, 2026 2:52 PM • 5 min read
+by Orsolya Seregély • December 8, 2026 2:52 PM • 5 min read
+December 08, 2026, 14:52
+December 07, 2026, 19:26
+December 10, 2026, 11:03
 by Mick Reed • September 30, 2025 9:09 AM
 by Jakub Parusinski • August 20, 2025 3:42 PM
 10 reflections on the 2025 International Journalism Festival in Perugia
@@ -78,8 +80,8 @@ by Anton Protsiuk • August 13, 2026 2:42 PM
 The Fix’s 12 most popular stories of 2026 so far
 by Eva Vajda • August 20, 2025 3:42 PM
 by Irina Matchavariani • August 20, 2025 3:42 PM
-by Veronica Snoj • October 22, 2026 9:30 AM
-by Kseniia Vilna • October 8, 2026 11:50 AM
-by Hleb Liapeika • June 17, 2026 11:02 AM
-What we learned from Digital News Report 2026 – three insights that stand out
+by Anton Protsiuk • December 16, 2026 8:30 AM
+by Romain Chauvet • December 15, 2026 6:54 AM
+Paid €100 for a war report: French freelance journalists denounce precarious working conditions
+by Veronica Snoj • December 17, 2026 11:13 AM
 © Copyright by The Fix. 2022 All right reserved

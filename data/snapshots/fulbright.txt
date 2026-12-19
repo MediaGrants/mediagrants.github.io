@@ -1,6 +1,6 @@
 SOURCE: Fulbright — foreign student and scholar programmes
 URL: https://foreign.fulbrightonline.org/
-FETCHED: 2026-12-04T04:41:19.071Z
+FETCHED: 2026-12-19T09:31:22.792Z
 TITLE: Foreign Fulbright Program - Home Page
 
 === MAIN PAGE ===

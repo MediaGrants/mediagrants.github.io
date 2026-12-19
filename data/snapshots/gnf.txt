@@ -1,6 +1,6 @@
 SOURCE: Global Network Initiative / tech-for-media funds
 URL: https://globalnetworkinitiative.org/
-FETCHED: 2026-12-04T04:41:20.204Z
+FETCHED: 2026-12-19T09:31:23.087Z
 TITLE: Home - Global Network Initiative
 
 === MAIN PAGE ===
@@ -110,9 +110,6 @@ View all members
 
 Latest News
 
-Events
+Confluence Blog
 
-Event Resources: GNI Annual Learning Forum 2026 on Bridging AI
-
---- relevant lines ---
-GNI was pleased to virtually host our 2026 Annual Learning Forum, Bridging AI, Governance, &...
+Bangladesh’s Proposed Cyber Law Amendments Risk Repea

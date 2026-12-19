@@ -1,6 +1,6 @@
 SOURCE: EEA & Norway Grants — civil society funds
 URL: https://eeagrants.org/
-FETCHED: 2026-12-04T04:41:18.454Z
+FETCHED: 2026-12-19T09:31:22.915Z
 TITLE: EEA & Norway Grants
 
 === MAIN PAGE ===
@@ -152,28 +152,36 @@ Home
 
 EEA & Norway Grants
 
-Every step of the way
+Agreement signed for Justice Programme in Lithuania
 
-Laws to protect women and girls subjected to violence matter, but justice depends just as much on the people a
+On 14 December 2026 Lithuania and Norway signed an agreement for a new Justice P
 
 --- relevant lines ---
-nd systems that make them work. For 20 years, Iceland, Liechtenstein and Norway have supported this work through the EEA and Norway Grants. Meet a crisis centre manager in Norway, a civil
-30/10/2026
-Floods, fires, conflict, industrial accidents: Europe’s disaster challenges don’t stop at borders, and neither should the solutions. That was the message this week, when 50 EEA and Norway Grants partners from across the continent gathered in Stavanger to swap ideas, compare notes and plan what comes...
-25/10/2026
-Today, Iceland, Liechtenstein and Norway have signed agreements with Hungary under the EEA and Norway Grants funding period 2021–2028. The signing of the Memoranda of Understanding marks a new chapter of cooperation between Hungary and Iceland, Liechtenstein and Norway.
-21/10/2026
-Through the EEA and Norway Grants, Croatia, Iceland, Liechtenstein and Norway are joining forces to speed up Croatia’s green transition, strengthen local communities and improve access to justice. With €133.1 million in place and the agreements now signed, the first calls for projects are expected...
-20/10/2026
-Croatia is taking further steps towards a cleaner, more resilient energy system. A new €30.5 million Green Transition Programme, funded by the EEA and Norway Grants, will support the development and testing of renewable energy solutions, strengthen local energy systems and build the knowledge and...
+rogramme in the Norway Grants of €43.7 million from the Norway Grants 2021–2028. The programme will make courts easier to access, improve how courts and prosecutors serve the public, and strengthen prison and probation
+14/12/2026
+Lithuania faces growing pressure to prepare for crises, from hybrid threats to climate emergencies and health risks. A new €46.3 million programme, funded through the EEA Grants, will strengthen disaster preparedness and societal and health resilience in cooperation with the Norwegian Directorate...
+10/12/2026
+The EEA Grants will provide €45.5 million to the Culture programme in the Czech Republic, together with national co-financing. The programme will support the restoration of heritage monuments as community spaces, new ways of presenting museum collections, contemporary art outside major cities...
+10/12/2026
+10/12/2026
+A programme agreement has been signed for the Health programme in Czechia, with €25.15 million from the Norway Grants and about €4.4 million in national co-financing. The programme will strengthen prevention, early detection and emergency care, focusing on children's mental health, parenting support...
 Submission Deadline
-08/02/2027
+19/04/2027
 Call for projects
 Submission Deadline
-06/03/2027
+19/04/2027
 Call for projects
 Submission Deadline
-22/01/2027
+19/04/2027
+Call for projects
+Submission Deadline
+19/04/2027
+Call for projects
+Submission Deadline
+31/03/2027
+Call for projects
+Submission Deadline
+31/03/2027
 Call for projects
 Apply for funding
 Access grants that support projects reducing social and economic disparities in Europe. Funding is awarded through open calls managed in each country, open to public bodies, NGOs, businesses and research institutions.
@@ -507,15 +515,14 @@ Are you interested in bilateral cooperation?
 Wonderin
 
 --- relevant lines ---
-Through the EEA and Norway Grants, cooperation is encouraged between entities in Iceland, Liechtenstein and Norway and the 15 Beneficiary States. As bilateral project partners, you take part in hands-on cooperation built on shared values and mutual learning.
+Through the EEA and Norway Grants, cooperation is encouraged between entities from Donor states, Iceland, Liechtenstein and Norway, and the 15 Beneficiary States . As bilateral project partners, you take part in hands-on cooperation built on shared values and mutual learning.
 Part 3 - Information about further cooperation opportunities under the funds for bilateral relations for both Donor and Beneficiary state entities.
 Part 4 - A glossary with information about some of the main stakeholders under the Grants.
 Disclaimer: The information given here is intended to provide general guidance on frequently asked questions that come up in the context of bilateral partnership under the EEA and Norway Grants. This space is not part of the legal framework of the EEA and Norway Grants and cannot replace consulting the applicable rules on your partnership. Neither the Financial Mechanism Committee (FMC), Norwegian Ministry of Foreign Affairs (NMFA), the Financial Mechanism Office (FMO) nor any person acting on their behalf can be held responsible for the use made of the guidance given here.
 The EEA and Norway Grants offer entities from Iceland, Liechtenstein and Norway to work in partnership with entities across 15 Beneficiary States to address the common challenges across Europe. As a Donor project partner, you can gain access to European professional networks, international experience and cultural competence through direct involvement in joint bilateral projects. Working with project partners in the Beneficiary States can also strengthen your organisation's visibility, expertise and reach.
 Please note that specific eligibility criteria might apply to the individual calls for proposals. These criteria are outlined in the relevant call texts and may further specify the types of Donor project partner entities that are eligible.
 The EEA and Norway Grants support cooperation across a range of programme areas , each designed to address concrete challenges in Europe.
-You can also become a Donor partner in activities funded under the Civil Society Fund (CSF) in a Beneficiary State. See further information here .
-Opportunities to take part in project cooperation under the EEA and Norway Grants programmes in the Beneficiary States arise when calls for proposals are launched under programmes relev…
+Donor Programme Partners are public entities from Iceland, Liechtenstein and Norway. They act as official contact points in the Donor States for specific programmes under the EEA and Norway Grants. They can provide guidance on programme priorities, explain how partnerships work, and advise on opportunities to bec…
 
 === https://eeagrants.org/en/fmo/partnership-opportunities/donor-programme-partners ===
 Skip to main content
@@ -857,6 +864,8 @@ The Council of Europe is a key partner for the EEA and Norway Grants, thanks to 
 It also enables precise identification of gaps and challenges across member States. These insights inform the development of a high-level strategy for the Grants, guaranteeing they are implemented in ways that improve the quality of life of people and democratic governance in the beneficiary countries.
 European Union Agency for Fundamental Rights
 The Agency cooperates with the EEA and Norway Grants as a strategic partner in the protection, promotion and fulfillment of fundamental rights. The cooperation aims to support the design and implementation of EEA and Norway Grants funded programmes and projects in selected EU Member States. It also aims to raise awareness on fundamental rights, combating social exclusion and discrimination, and supporting related civil society initiatives.
+Factsheets for all Mission Driven Initiatives (Dec 26)
+18/12/2026
 03/06/2025
 Renewed partnership to reinforce fundamental rights across Europe
 21/11/2025
@@ -1019,14 +1028,14 @@ Mission-Driven Initiatives
 
 Mission-Driven Initiatives
 
-Filters
-
-Type in your keywords
-
-International Partner Orga
+For more details on planned activities, see the factsheets
 
 --- relevant lines ---
+ on all Mission-Driven Initiatives (updated December 2026).
 European Union Agency for Fundamental Rights
+August 2026
+- December 2027
+€1,131,055
 September 2025
 - December 2028
 €1,600,000
@@ -1064,9 +1073,6 @@ June 2025
 June 2025
 - May 2030
 €2,000,000
-June 2025
-- May 2030
-€2,500,000
 Do you have general enquiries about the EEA and Norway Grants?
 Stay updated on the EEA and Norway Grants' new funding opportunities and news directly in your inbox!
 Copyright 2026. All rights reserved.
@@ -1398,7 +1404,7 @@ Calls
 
 Calls
 
-Subscribe
+Subscribe to call announcements
 
 Filters
 
@@ -1411,18 +1417,53 @@ Closed
 
 Countries
 
-No Items Selected
-
-Poland
-
-Greece
-
-
+No Items Sele
 
 --- relevant lines ---
+Bilateral Fund
 Civil Society Fund
 Call for projects
 Call for bilateral initiatives
+Submission Deadline:
+19/04/2027
+Call for projects
+Is open for applications
+Submission Deadline:
+19/04/2027
+Call for projects
+Is open for applications
+Submission Deadline:
+19/04/2027
+Call for projects
+Is open for applications
+Submission Deadline:
+19/04/2027
+Call for projects
+Is open for applications
+Submission Deadline:
+31/03/2027
+Call for projects
+Is open for applications
+Submission Deadline:
+31/03/2027
+Call for projects
+Is open for applications
+Organisational grants
+Civil Society Fund
+Submission Deadline:
+01/03/2027
+Call for projects
+Is open for applications
+Small Project Grant on Leadership Sustainability
+Civil Society Fund
+Submission Deadline:
+01/03/2027
+Call for projects
+Is open for applications
+CALL FOR PROPOSALS FOR THE FUNDING OF BILATERAL INITIATIVES UNDER THE BILATERAL RELATIONS FUND OF THE EUROPEAN ECONOMIC AREA FINANCIAL MECHANISM FOR THE PERIOD 2021-2028 (EEA FM 2021-2028)
+Bilateral Fund
+Call for bilateral initiatives
+Is open for applications
 Call for proposals - Medium & large projects and thematic networks
 Civil Society Fund
 Submission Deadline:
@@ -1434,43 +1475,6 @@ Call for bilateral initiatives
 Is open for applications
 Submission Deadline:
 16/03/2027
-Call for projects
-Is open for applications
-Submission Deadline:
-16/02/2027
-Call for projects
-Is open for applications
-Submission Deadline:
-08/02/2027
-Call for projects
-Is open for applications
-Submission Deadline:
-06/03/2027
-Call for projects
-Is open for applications
-Submission Deadline:
-22/01/2027
-Call for projects
-Is open for applications
-Submission Deadline:
-22/01/2027
-Call for projects
-Is open for applications
-Submission Deadline:
-22/01/2027
-Call for projects
-Is open for applications
-Small Project Emergency Grants
-Civil Society Fund
-Call for projects
-Is open for applications
-Submission Deadline:
-18/01/2027
-Call for projects
-Is open for applications
-Civil Society Fund
-Submission Deadline:
-15/12/2026
 Call for projects
 Is open for applications
 Funding
@@ -1817,41 +1821,47 @@ Filters
 Type i
 
 --- relevant lines ---
-EEA Civil Society Fund in Hungary
+People in Peril 2030: Strategic Development for Independence, Impact and Sustainability
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€93561.00
-EEA Civil Society Fund in Hungary
+€120000.00
+Bilateral Fund
 Grant amount:
-€200000.00
-EEA Civil Society Fund in Hungary
+€70557.00
+Bilateral Fund
 Grant amount:
-€200000.00
+€54174.00
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€2383724.00
+€120000.00
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€3001.00
+€120000.00
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€300000.00
+€120000.00
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€2500000.00
+€120000.00
 Grant amount:
-€2426470.00
+€6918253.35
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€1020000.00
-EEA Civil Society Fund in Romania
+€69860.00
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€992629.00
-EEA Civil Society Fund in Hungary
+€77235.20
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€24960.00
-EEA Civil Society Fund in Poland
+€70000.00
+EEA Civil Society Fund in Slovakia
 Grant amount:
-€1215927.00
+€69976.49
 Do you have general enquiries about the EEA and Norway Grants?
 Stay updated on the EEA and Norway Grants' new funding opportunities and news directly in your inbox!
 Copyright 2026. All rights reserved.
 
-=== https://eeagrants.org/en/poland/programmes/justice/calls/public-awareness-and-educational-campaigns-educational-activities ===
+=== https://eeagrants.org/en/poland/programmes/green-transition/calls/circular-economy-construction-sector ===
 Skip to main content
 
 EEA and Norway Grants
@@ -1923,15 +1933,15 @@ Poland
 
 Programmes
 
-Justice
+Green Transition
 
-Programme calls
+Be one step ahead and find out about the planned areas of support and calls for proposals under the Green Transition Programme
 
-Public awareness and educational campaigns, educational activities
+Circular Economy in the Construction Sector
 
-Justice
+Green Transition
 
-Public awareness and educational campaigns, educational activities
+Circular Economy in the Construction Sector
 
 Call for projects
 
@@ -1939,67 +1949,79 @@ Open
 
 Submission Deadline:
 
-08/02/2027
+19/04/2027
 
-Thematic scope of activities:
+Start date for submission of applications: 18 January 2027
 
-Organisation of educational initiatives and public awareness campaigns aimed at enhancing understanding of the role and importance of an independent judiciary in a democratic state. These activities may address the general public or specific target groups, including young people, students, senior citizens, rural communities, and groups with diverse levels of digital, linguistic, cultural, and social competencies. They may also be tar
+The focus of this call for proposals is to support the transition of the Polish construction sector toward a circular economy by developing knowledge, competencies, and cross-sector collaboration, as well as by building a market for the circular use of construction materials and increasing institutional and technical readin
 
 --- relevant lines ---
+This call for proposals addresses the identified barriers limiting the development of circular construction in Poland, in particular:
+Support may be granted to projects involving, among other things:
 Eligible Applicants
-Only applicants able to demonstrate compliance with the values and principles listed in Article 1.3.1 of the Regulation shall be eligible.
-06/11/2026
+In accordance with Article 7.2.1 of the Regulations, eligible applicants include any entity, public or private, commercial or non-commercial, and non-governmental organizations established as a legal person.
+To provide practical guidance, eligible applicants include, but are not limited to: local governments units, municipal companies, SMEs and large enterprises, NGOs, academia (such as universities, research institutes, etc.).
+16/12/2026
 Questions deadline date
-25/01/2027
+09/04/2027
 Submission Deadline
-08/02/2027
+19/04/2027
+Apply here
 €2,000,000
 Grant amount from
-€50,000
+€200,000
 Grant amount to
-€400,000
-Only partners able to demonstrate full compliance with the values and principles listed in Article 1.3.1 of the Regulation shall be eligible.
-05/11/2026
+€500,000
+Any public or private entity, commercial or non-commercial, as well as non-governmental organisations, established as a legal person either in the Donor States, Beneficiary States or a country outside the European Economic Area that has a common border with Poland, or any international organisation or body or agency thereof, actively involved in, and effectively contributing to, the implementation of a project, are considered eligible project partners.
+15/12/2026
 2021-2028
-04 C5 Application form
-04/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-04/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-04/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-04/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+Annex 1 EN Application Form Call 9 v.2
+15/12/2026
 2021-2028
-04/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
-05/11/2026
+Annex 5 Criteria for an in depth verification of grant applications
+15/12/2026
 2021-2028
-05/11/2026
+15/12/2026
 2021-2028
+15/12/2026
+2021-2028
+15/12/2026
+2021-2028
+15/12/2026
+2021-2028
+Information on Upcoming Calls for Applications
 Can't find what you are looking for or need further information? Get in touch with the EEA and Norway Grants team in Poland for assistance.
 Stay informed with updates and stories from the EEA and Norway Grants in Poland. News articles and highlights will be published here.
 Copyright 2026. All rights reserved.

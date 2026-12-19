@@ -1,6 +1,6 @@
 SOURCE: RIAS Berlin Kommission — journalist exchange
 URL: https://www.riasberlin.org/
-FETCHED: 2026-12-04T04:41:25.283Z
+FETCHED: 2026-12-19T09:31:28.056Z
 TITLE: RIAS Berlin Kommission – Transatlantischer Journalismus
 
 === MAIN PAGE ===
@@ -65,11 +65,10 @@ Aktuelles · 16.09.2026 Jetzt für das transatlantische Studentenprogramm bewerb
 Aktuelles · 14.07.2026 Was zwölf amerikanische Journalisten aus ihrem RIAS-Programm in Deutschland mitgenommen haben
 Fahrplan 2027
 7. März 2027 – 20. März 2027
-Stand: Freitag, 4. Dezember 2026 Häufig gestellte Fragen →
+Stand: Samstag, 19. Dezember 2026 Häufig gestellte Fragen →
 RIAS Media Awards
 Verleihung 20. Mai 2027
 Preisgeld 10.000 €
-Gewinner 2026 → Frühere Gewinner ansehen
 Verleihung am 20. Mai 2027
 RIAS Media Awards
 Jahre RIAS 1946–2026
