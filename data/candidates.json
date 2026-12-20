@@ -1,6 +1,6 @@
 {
  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
- "generatedAt": "2026-12-20T04:23:36.000Z",
+ "generatedAt": "2026-12-20T05:10:00.000Z",
  "candidates": [
   {
    "name": "BBC Media Action",
@@ -3364,6 +3364,19 @@
    "lastSeen": "2026-12-18",
    "timesSeen": 1,
    "status": "new"
+  },
+  {
+   "name": "Samir Kassir Foundation (SKeyes Center for Media and Cultural Freedom) — Emergency Journalist Assistance Fund",
+   "url": "https://www.skeyesmedia.org/",
+   "why": "Lebanese press-freedom NGO running a pooled Emergency Journalist Assistance Fund giving relocation, medical, psychosocial and legal support directly to journalists affected by the Israel-Lebanon war, reopened for applications in 2026 after the conflict that began 2 March 2026.",
+   "seenAt": [
+    "weekly-discovery"
+   ],
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20",
+   "timesSeen": 1,
+   "status": "new",
+   "evidence": "GFMD funding listing \"skf-support-initiatives-2026\" describing the fund's 2026 call tied to the war that began 2 March 2026, and skeyesmedia.org's own annual reports documenting the fund since its October 2024 launch. Read via WebSearch, December 2026."
   }
  ]
 }
