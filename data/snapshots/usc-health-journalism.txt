@@ -1,6 +1,6 @@
 SOURCE: USC Annenberg Center for Health Journalism
 URL: https://centerforhealthjournalism.org/
-FETCHED: 2026-11-07T10:33:10.054Z
+FETCHED: 2026-12-20T09:39:11.258Z
 TITLE: USC Center for Health Journalism
 
 === MAIN PAGE ===
@@ -122,9 +122,9 @@ Connecting with other journalists also pursuing ambitious projects helped motiva
 Coming into this project, I had never tackled a systemic issue on a large scale like this before. It's something that can be intimidating at times, especially coming from an under-resourced newsroom. Moving forward, I'm excited to apply many of the lessons I learned during my project.
 The Fellowship helped me feel part of a larger endeavor and reminded me that no matter the size of your newsroom or scope of your coverage, issues that you hear about on the national news are felt locally, and reporting on them with a deep respect for people and place makes the greatest impact.
 San Antonio native Laura Garcia had a keen sense of the health inequities dividing her hometown. The National Fellowship helped her tell that story in a way that led to major changes in the city s health care landscape.
-October 30, 2026
-October 27, 2026
-October 27, 2026
+December 17, 2026
+December 15, 2026
+December 15, 2026
 
 === https://centerforhealthjournalism.org/about/our-leadership-funders ===
 Skip to main content
@@ -355,7 +355,7 @@ Through our Fellowships and Impact Fund grants, the USC Center for Health Journa
 Our Fellowships
 Our competitive Fellowship programs offer individualized mentorship, generous reporting stipends ranging from $2,000 to $10,000, and a week-long training institute that includes inspiring trips in the field and interactive sessions with some of the nation’s most sought-after journalists, policymakers, community health leaders and healthcare experts. W e’ve supported more than 1,400 journalists since 2005. Our Fellows' work has changed policies and laws, raised awareness of critical health issues and contributed to building healthier communities. Participating reporters have won top awards and honors along the way, including three journalists who earned Pulitzers for their reporting.
 National Fellowship
-Our National Fellowship provides mentorship and support to journalists pursuing groundbreaking projects in the United States. Need help producing a blockbuster story on children, youth and family wellbeing? This is the Fellowship for you.
+Our National Fellowship provides mentorship and support to journalists pursuing groundbreaking projects in the United States. Need help producing a blockbuster story on children, youth and family well-being? This is the Fellowship for you.
 California Health Equity Fellowship
 Our California Fellowship helps journalists pursue ambitious, enterprising projects on overlooked health and health equity issues . This program is d esigned for reporters in the Golden State.
 Data Fellowship
@@ -363,7 +363,7 @@ Our Data Fellowship offers intensive training in Excel, R-Studio and data visual
 Health and Climate Change Reporting Fellowship
 The Health and Climate Change Reporting Fellowship supports ambitious investigative or explanatory projects about health in the context of wildfires, flooding, extreme heat and other disastrous impacts of climate change.
 Our Grants
-Our Impact Funds provide up to five months of professional mentorship and generous reporting stipends to journalists advancing public…
+Our Impact Funds provide up to five months of professional mentorship and generous reporting stipends to journalists advancing publi…
 
 === https://centerforhealthjournalism.org/fellowships-grants/national-fellowship ===
 Skip to main content
@@ -597,7 +597,8 @@ Reporti
 --- relevant lines ---
 California Health Equity Fellowship
 Upcoming fellowship dates
-Week of March 15, 2027
+In-person training: March 15-17, 2027
+Journalists spending time together during our 2026 California Health Equity Fellowship Week in March in Los Angeles.
 Our California Fellowship is designed to support reporters in the Golden State pursuing ambitious, enterprising projects on overlooked health and health equity issues. You decide what stories need to be told in your community to improve health outcomes and we work to support you.
 A $2,000-$10,000 grant to help with reporting costs
 Fellows also are eligible to apply for five months of professional mentorship in engaged journalism and $1,000-$2,000 to support those creative efforts.
@@ -1095,5 +1096,4 @@ Five months of professional mentorship from a veteran journalist beginning in De
 Eligible to compete for a $1,000-$2,000 engagement grant. We are especially interested in projects that partner with community-based organizations and their clients for first-person storytelling.
 Interested in applying? We encourage you to discuss your proposal with a member of our team. Please fill out the contact form below and someone from our Center will reach out to you.
 How to Apply
-Apply now
 Sign-up for our newsletter as well for updates and deadlines for future opportunities to apply.

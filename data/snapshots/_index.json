@@ -1,96 +1,73 @@
 {
-  "generatedAt": "2026-12-19T09:31:31.716Z",
+  "generatedAt": "2026-12-20T09:39:20.989Z",
   "captured": {
-    "akademie-solitude": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 1798,
-      "pages": 7
+    "au-embassy-belgrade": {
+      "fetchedAt": "2026-12-20T09:39:20.989Z",
+      "words": 246,
+      "pages": 1
     },
-    "artists-at-risk-connection": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 2174,
+    "canada-fund-cfli": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 11245,
+      "pages": 61
+    },
+    "eidhr-ncidi": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 1300,
       "pages": 5
     },
-    "carter-mental-health": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 159,
-      "pages": 1
+    "eu-delegation-serbia": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 440,
+      "pages": 2
     },
-    "cjid": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 234,
-      "pages": 1
-    },
-    "eea-grants": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 4074,
-      "pages": 11
-    },
-    "fulbright": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 2122,
-      "pages": 6
-    },
-    "gnf": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 192,
-      "pages": 1
-    },
-    "google-news-initiative": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 772,
+    "eu-mogucnosti": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 820,
       "pages": 3
     },
-    "humphrey-fellowship": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 2398,
-      "pages": 7
-    },
-    "icorn": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 790,
+    "icnl": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 615,
       "pages": 3
     },
-    "ksj-mit": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 1115,
+    "irf-ukraine": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 1272,
       "pages": 3
     },
-    "national-press-foundation": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 2996,
+    "open-information-partnership": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 195,
+      "pages": 1
+    },
+    "open-tech-fund": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 3846,
       "pages": 9
     },
-    "rias-berlin": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 565,
-      "pages": 1
-    },
-    "rji-fellowships": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 2230,
-      "pages": 5
-    },
-    "scholars-at-risk": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 15,
-      "pages": 1
-    },
-    "stigler-center": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 1511,
+    "terra-viva-grants": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 1679,
       "pages": 4
     },
-    "thefix": {
-      "fetchedAt": "2026-12-19T09:31:31.716Z",
-      "words": 504,
+    "uk-embassy-belgrade": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 316,
       "pages": 1
+    },
+    "ire-fellowships": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 2888,
+      "pages": 9
+    },
+    "usc-health-journalism": {
+      "fetchedAt": "2026-12-20T09:39:20.990Z",
+      "words": 4016,
+      "pages": 9
     }
   },
   "failed": {
-    "daad": "HTTP 403",
-    "hamburger-stiftung": "HTTP 503",
-    "ipi": "HTTP 403",
-    "reporters-shield": "fetch failed"
+    "us-embassy-belgrade": "fetch failed"
   }
 }

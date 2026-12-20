@@ -1,6 +1,6 @@
 SOURCE: Canada Fund for Local Initiatives
 URL: https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=eng
-FETCHED: 2026-12-10T18:43:17.109Z
+FETCHED: 2026-12-20T09:39:08.694Z
 TITLE: The Canada Fund for Local Initiatives
 
 === MAIN PAGE ===
@@ -76,8 +76,8 @@ Call per country Status Deadline
 2026-03-25 at 23:59 (GMT+8)
 2026-03-25 at 23:59 (GMT+8)
 2026-04-12 at 23:59 (GMT-5)
-2026-12-10 at 23:59 (Maldives time GMT+5:00 )
-2026-12-10 at 23:59 ( Sri Lanka time GMT+5:30 )
+2026-12-24 at 23:59 (GMT+5:00)
+2026-12-24 at 23:59 (GMT+5:30)
 2026-12-15 at 23:59 (GMT+10)
 2026-03-20 at 23:59 (GMT+10)
 2026-12-15 at 23:59 (GMT+10)
@@ -179,7 +179,7 @@ Eligibility requirements
 Organizations that can apply for CFLI funding include:
 Most CFLI funding is for local civil society organizations. However, other groups can apply if they partner with local organizations on projects that align with CFLI goals.
 The CFLI is always looking to fund innovative projects that support meaningful change in communities abroad.
-Date modified: 2026-12-09
+Date modified: 2026-12-11
 Mobile applications
 
 === https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=fra ===

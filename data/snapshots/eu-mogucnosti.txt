@@ -1,6 +1,6 @@
 SOURCE: EU mogućnosti — donor calls in Serbia
 URL: https://eumogucnosti.rs/
-FETCHED: 2026-12-10T18:43:17.942Z
+FETCHED: 2026-12-20T09:39:09.354Z
 TITLE: EU mogućnosti
 
 === MAIN PAGE ===
@@ -62,6 +62,16 @@ FOTO
 
 Search for:
 
+Ready4EIC: Otvorene preliminarne prijave za program podrške inovativnim startapima i MSP
+
+Biznis
+Biznis i inovacije
+Inovacije
+
+Projekat CBIB+ – faza V: Oglas za konsultantske usluge u oblasti komunikacija
+
+EUDEL Otvoreni pozivi i tenderi
+
 Restack: Grantovi do 50.000 evra za razvoj otvorenih internet tehnologija
 
 Biznis
@@ -73,26 +83,12 @@ Konkurs za nagradu „DOBRILA“ 2027: Nominujte kandidata koji osnažuje žene 
 Civilno društvo
 Kultura
 
-EUINFONET: Otvoren konkurs za novo radno mesto u Evropskoj kući Beograd
-
-EUDEL Otvoreni pozivi i tenderi
-
 Kreativna Evropa: Medijska partnerstva – Pluralizam 2027
 
-Civilno društvo
-Kultura
-Kultura, mediji i civilno društvo
-Lokalni razvoj
-Mediji
-
-Kreativna Evropa: Medijska pismenost 2027
-
-Civilno društv
+Civil
 
 --- relevant lines ---
-Kreativna Evropa: Promet evropskih književnih dela 2027
-14/12/2026
-15/12/2026
+Kreativna Evropa: Medijska pismenost 2027
 23/12/2026
 13/11/2026
 07/10/2026
@@ -113,6 +109,16 @@ EU nedelja mogućnosti 2026: Kultura i civilno društvo
 EU nedelja mogućnosti 2026: Biznis i inovacije
 Info dan EU mogućnosti: WBF grantovi za lokalne inicijative koje povezuju region
 EU programi podrške: Info sesija o CERV pozivu Uključivanje i učešće građana 06.03.2026.
+📅 15. decembar 2026. | 9.30–11.30 | Onlajn
+📅 15. decembar 2026. | 9.30–11.30 | Onlajn
+📅 23. децембар 2026. | 11.00–15.00
+📅 23. децембар 2026. | 11.00–15.00
+🇪🇺 Evropa 2027: Koja je tvoja uloga?
+📍 Omladinski centar OPENS, Bulevar despota Stefana 5, Novi Sad
+📅 14. decembar 2026. | ⏰ 11.00
+🇪🇺 Evropa 2027: Koja je tvoja uloga?
+📍 Omladinski centar OPENS, Bulevar despota Stefana 5, Novi Sad
+📅 14. decembar 2026. | ⏰ 11.00
 📅 23. decembar 2026.
 📅 23. decembar 2026.
 📅 Рок за подношење пројектних предлога: 24. фебруар 2027.
@@ -123,10 +129,6 @@ EU programi podrške: Info sesija o CERV pozivu Uključivanje i učešće građa
 📅 Rok za prijavu: 26. novembar 2026. u 23.59 časova
 📅 Rok za prijavu: 26. novembar 2026. u 23.59 časova
 📅 Rok za prijavu: 26. novembar 2026. u 23.59 časova
-📅 25. новембар 2026. | 11.00–15.00
-📅 25. новембар 2026. | 11.00–15.00
-📅 Наредни рок за пријаву је 31. децембар, а након тога следи још један, у фебруару 2027.
-📅 Наредни рок за пријаву је 31. децембар, а након тога следи још један, у фебруару 2027.
 Copyright © EU Delegacija u Srbiji 2026. Sva prava zadržana.
 
 === https://eumogucnosti.rs/restack-grantovi-do-50-000-evra-za-razvoj-otvorenih-internet-tehnologija/ ===

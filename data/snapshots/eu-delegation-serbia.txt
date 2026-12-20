@@ -1,6 +1,6 @@
 SOURCE: EU Delegation to Serbia — calls for proposals
 URL: https://europa.rs/
-FETCHED: 2026-12-10T18:43:17.919Z
+FETCHED: 2026-12-20T09:39:09.201Z
 TITLE: Početna - EU u Srbiji
 
 === MAIN PAGE ===
@@ -77,34 +77,35 @@ EVROPSKA KUĆA
 
 Search for:
 
-Početna EUinfo Admin 2026-12-01T11:44:11+02:00
+Početna EUinfo Admin 2026-12-16T16:32:32+02:00
 Aktuelno Vesti
 
-Dan ljudskih prava: Izjava visoke predstavnice u ime EU
+Fon der Lajen u Beogradu: EU izdvaja 60 miliona evra za oporavak nakon tragedije u Bariču
 
-10/12/2026
-
-Aktuelno Vesti
-
-Dodatnih 30 miliona evra EU za inovativne kompanije sa Zapadnog Balkana
-
-27/11/2026
+17/12/2026
 
 Aktuelno Vesti
 
-Džulijan Vasalo i Aleksand
+Srbija aktivirala Mehanizam civilne zaštite EU i program Kopernikus
+
+16/12/2026
+
+Aktuelno Ves
 
 --- relevant lines ---
+Kulturnom Ceraku uručena nagrada Heroji nasleđa za 2026.
+11/12/2026
+10/12/2026
 21/11/2026
 07/11/2026
 04/11/2026
-Godišnji izveštaj o Srbiji 2026: Paket proširenja za 2026. pokazuje da posvećenost reformama donosi napredak ka članstvu u EU
-04/11/2026
-26/10/2026
-10/12/2026
-10/12/2026
-10/12/2026
-09/12/2026
+17/12/2026
+17/12/2026
+16/12/2026
+16/12/2026
+Epizoda 02 / 16. decembar 2026.
+01 Prikazana Ep. 01 · 9.12.2026. Ko najviše ulaže u Srbiju: Kina, Rusija ili EU?
+02 Prikazana Ep. 02 · 16.12.2026. Srbija aktivirala evropski spasilački mehanizam. Evo kako funkcioniše.
 
 === https://europa.rs/eu-funding/wbif/ ===
 Skip to content
