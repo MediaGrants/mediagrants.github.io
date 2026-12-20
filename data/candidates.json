@@ -1,6 +1,6 @@
 {
  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
- "generatedAt": "2026-12-18T04:10:48.000Z",
+ "generatedAt": "2026-12-20T04:23:36.000Z",
  "candidates": [
   {
    "name": "BBC Media Action",
@@ -314,8 +314,8 @@
     "thefix"
    ],
    "firstSeen": "2026-09-19",
-   "lastSeen": "2026-12-03",
-   "timesSeen": 13,
+   "lastSeen": "2026-12-20",
+   "timesSeen": 14,
    "status": "new"
   },
   {
@@ -2996,11 +2996,12 @@
    "url": "https://www.journalism.cuny.edu/",
    "why": "Knight Foundation-funded, up-to-one-year fellowship placing journalists facing censorship or repression at partner academic institutions, administered by CUNY's Journalism Protection Initiative.",
    "seenAt": [
-    "weekly-discovery"
+    "weekly-discovery",
+    "scholars-at-risk"
    ],
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-06",
-   "timesSeen": 1,
+   "lastSeen": "2026-12-20",
+   "timesSeen": 2,
    "status": "new",
    "evidence": "CUNY Craig Newmark Graduate School of Journalism announcement (journalism.cuny.edu, 16 Dec 2024) of the Knight Press Freedom Fellowship Program, corroborated by Stanford JSK and Wallace House/Michigan partner pages; funded by the Knight Foundation. Read December 2026."
   },
