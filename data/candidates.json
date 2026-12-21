@@ -1,6 +1,6 @@
 {
  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
- "generatedAt": "2026-12-20T05:10:00.000Z",
+ "generatedAt": "2026-12-21T04:17:56.736Z",
  "candidates": [
   {
    "name": "BBC Media Action",
@@ -138,8 +138,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-09-18",
-   "lastSeen": "2026-12-11",
-   "timesSeen": 22,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 23,
    "status": "new"
   },
   {
@@ -403,8 +403,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-09-20",
-   "lastSeen": "2026-12-11",
-   "timesSeen": 16,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 17,
    "status": "new",
    "evidence": "Re-seen today via the GFMD funding feed (Gordon N. Fisher / JHR Fellowship listing)."
   },
@@ -499,8 +499,8 @@
     "ijnet-opportunities"
    ],
    "firstSeen": "2026-09-22",
-   "lastSeen": "2026-12-10",
-   "timesSeen": 36,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 37,
    "status": "new"
   },
   {
@@ -598,8 +598,8 @@
     "uk-embassy-belgrade"
    ],
    "firstSeen": "2026-09-24",
-   "lastSeen": "2026-11-25",
-   "timesSeen": 4,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 5,
    "status": "new"
   },
   {
@@ -838,8 +838,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-10-03",
-   "lastSeen": "2026-12-11",
-   "timesSeen": 16,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 17,
    "status": "new"
   },
   {
@@ -1902,8 +1902,8 @@
     "ecpmf"
    ],
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-18",
-   "timesSeen": 2,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 3,
    "status": "new"
   },
   {
@@ -1911,11 +1911,12 @@
    "url": "https://www.mediasupport.org/",
    "why": "International media-development NGO that ran an open call for Ukrainian public-interest media grants (implementation period Jan-Dec 2026, application deadline already passed 16 Nov 2025); encountered while researching irf-ukraine.",
    "seenAt": [
-    "irf-ukraine"
+    "irf-ukraine",
+    "gfmd-fundings"
    ],
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-01",
-   "timesSeen": 1,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 2,
    "status": "new"
   },
   {
@@ -2244,11 +2245,12 @@
    "url": "https://wfsj.org/",
    "why": "Runs event-tied travel fellowships (WCSJ2027) and other science-journalism support; recurring around its biennial conference.",
    "seenAt": [
-    "gfmd-fundings"
+    "gfmd-fundings",
+    "gfmd-fellowships"
    ],
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-10",
-   "timesSeen": 1,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 2,
    "status": "new"
   },
   {
@@ -2416,8 +2418,8 @@
     "gfmd-fellowships"
    ],
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-10",
-   "timesSeen": 5,
+   "lastSeen": "2026-12-21",
+   "timesSeen": 6,
    "status": "new"
   },
   {
