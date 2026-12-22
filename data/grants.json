@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T04:17:56.736Z",
+ "generatedAt": "2026-12-22T04:14:22.138Z",
  "grants": [
   {
    "id": "allianz-foundation-trustworthy-information-grants",
@@ -5963,10 +5963,10 @@
     "global"
    ],
    "sourceId": "jx-fund",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "Re-read the snapshot of jx-fund.org's homepage (captured 2026-12-09, a day before this check) via data/snapshots/jx-fund.txt: it reconfirms the overview facts verbatim (119 exiled media outlets supported since April 2022 via 198 grants and 58 projects across four running regional programmes — Afghanistan, Belarus, Russia, Ukraine) but still does not itself list a specific open call, amount or deadline, so confidence stays medium. No new regional call found. Kept 'open' at organisation level pending the next regional call, deadline null/unknown. Re-checked 2026-12-16 via WebSearch (no new snapshot exists for this date; job still broken): only the already-known, now-lapsed 2026 calls surfaced (Promoting Entrepreneurship, deadline 14/21-Jun-2026; Belarus/Russia established outlets, deadline 19-Apr-2026, project period Jun-Sep 2026), both closed; no new regional call or 2027 round found on jx-fund.org or via aggregators (fundsforngos, gfmd). Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page."
+   "notes": "Re-read the snapshot of jx-fund.org's homepage (captured 2026-12-09, a day before this check) via data/snapshots/jx-fund.txt: it reconfirms the overview facts verbatim (119 exiled media outlets supported since April 2022 via 198 grants and 58 projects across four running regional programmes — Afghanistan, Belarus, Russia, Ukraine) but still does not itself list a specific open call, amount or deadline, so confidence stays medium. No new regional call found. Kept 'open' at organisation level pending the next regional call, deadline null/unknown. Re-checked 2026-12-16 via WebSearch (no new snapshot exists for this date; job still broken): only the already-known, now-lapsed 2026 calls surfaced (Promoting Entrepreneurship, deadline 14/21-Jun-2026; Belarus/Russia established outlets, deadline 19-Apr-2026, project period Jun-Sep 2026), both closed; no new regional call or 2027 round found on jx-fund.org or via aggregators (fundsforngos, gfmd). Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "jx-fund-newsroom-pivot-program",
@@ -6003,10 +6003,10 @@
     "global"
    ],
    "sourceId": "jx-fund",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "JX Fund's homepage snapshot (captured 2026-12-09) is an overview page and does not mention a 3rd cohort of the Newsroom Pivot Program. No successor round found via WebSearch either. Kept as a closed archival entry; 2nd cohort ran from 13 July 2026 for roughly four months. Re-checked 2026-12-16 via WebSearch: no 3rd cohort or successor announcement found on jx-fund.org, gazzetta.xyz or aggregators. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page."
+   "notes": "JX Fund's homepage snapshot (captured 2026-12-09) is an overview page and does not mention a 3rd cohort of the Newsroom Pivot Program. No successor round found via WebSearch either. Kept as a closed archival entry; 2nd cohort ran from 13 July 2026 for roughly four months. Re-checked 2026-12-16 via WebSearch: no 3rd cohort or successor announcement found on jx-fund.org, gazzetta.xyz or aggregators. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "unesco-ipdc-call-for-proposals-2026",
@@ -6042,10 +6042,10 @@
     "global"
    ],
    "sourceId": "unesco-ipdc",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "Read the snapshot (captured 2026-12-09) of unesco.org's IPDC pages, including /projects. It verbatim-confirms the eligibility rule ('no predefined profile in terms of size, budget but it needs to be a non-profit independent organization...IPDC's aim is in particular to strengthen local ownership of media development processes') and the annual-call cadence, and additionally notes the 35th IPDC Intergovernmental Council session took place 19-20 November 2026, confirming the programme remains actively governed. Its most recent dated statement is still 'The IPDC Call for Proposals 2025 closed on 10 February 2025' (page last updated 11 Feb 2026) — it does not itself mention a 2026 or 2027 round. WebSearch confirms the annual cycle (calls historically issued around year-end/January) but found no 2027 call published yet. The 8 Feb 2026 deadline on this entry remains sourced to a third-party GFMD listing of a Ukraine-specific IPDC call, not corroborated by the funder's own page, so confidence stays medium. Kept closed/archival. Re-checked 2026-12-16 via WebSearch: no 2027 IPDC call for proposals has been announced yet; aggregator results still only show the closed 2026 Ukraine-specific IPDC call (deadline 8 Feb 2026, US$10,000-35,000) and the closed main 2025 call (10 Feb 2025). Noted the IPDC site's own nav lists a separate 'Grassroots Call' menu item, but no page content or current call details for it were found via search or in the stale snapshot — not recorded as a separate entry for lack of evidence. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (no snapshot for this source is dated today; evidence remains search-grade); no material change found."
+   "notes": "Read the snapshot (captured 2026-12-09) of unesco.org's IPDC pages, including /projects. It verbatim-confirms the eligibility rule ('no predefined profile in terms of size, budget but it needs to be a non-profit independent organization...IPDC's aim is in particular to strengthen local ownership of media development processes') and the annual-call cadence, and additionally notes the 35th IPDC Intergovernmental Council session took place 19-20 November 2026, confirming the programme remains actively governed. Its most recent dated statement is still 'The IPDC Call for Proposals 2025 closed on 10 February 2025' (page last updated 11 Feb 2026) — it does not itself mention a 2026 or 2027 round. WebSearch confirms the annual cycle (calls historically issued around year-end/January) but found no 2027 call published yet. The 8 Feb 2026 deadline on this entry remains sourced to a third-party GFMD listing of a Ukraine-specific IPDC call, not corroborated by the funder's own page, so confidence stays medium. Kept closed/archival. Re-checked 2026-12-16 via WebSearch: no 2027 IPDC call for proposals has been announced yet; aggregator results still only show the closed 2026 Ukraine-specific IPDC call (deadline 8 Feb 2026, US$10,000-35,000) and the closed main 2025 call (10 Feb 2025). Noted the IPDC site's own nav lists a separate 'Grassroots Call' menu item, but no page content or current call details for it were found via search or in the stale snapshot — not recorded as a separate entry for lack of evidence. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (no snapshot for this source is dated today; evidence remains search-grade); no material change found. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "unesco-gmdf-6th-call-for-partnerships",
@@ -6082,10 +6082,10 @@
     "global"
    ],
    "sourceId": "unesco-gmdf",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "No snapshot exists for this source again today (fetch failed, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch: still only the 6th Call for Partnerships (4 Nov 2025 - 2 Jan 2026) found, same UNGM/EEAS/fundsforngos sources as before; no 7th call announced anywhere as of today. Kept closed/archival. Re-checked 2026-12-16 via WebSearch: still no 7th Call for Partnerships announced; all sources (UNGM, EEAS, fundsforngos, stgm.org.tr) describe only the closed 6th call (4 Nov 2025 - 2 Jan 2026). Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch; still no 7th Call for Partnerships announced. Not confirmed on the funder's own page."
+   "notes": "No snapshot exists for this source again today (fetch failed, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch: still only the 6th Call for Partnerships (4 Nov 2025 - 2 Jan 2026) found, same UNGM/EEAS/fundsforngos sources as before; no 7th call announced anywhere as of today. Kept closed/archival. Re-checked 2026-12-16 via WebSearch: still no 7th Call for Partnerships announced; all sources (UNGM, EEAS, fundsforngos, stgm.org.tr) describe only the closed 6th call (4 Nov 2025 - 2 Jan 2026). Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch; still no 7th Call for Partnerships announced. Not confirmed on the funder's own page. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "ned-grants-program",
@@ -6121,10 +6121,10 @@
     "global"
    ],
    "sourceId": "ned",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "Re-read the snapshot (captured 2026-12-09) of ned.org/apply-for-grant/: it verbatim confirms 'NED funds only nongovernmental organizations, which may include civic organizations, associations, independent media, and other similar organizations', 'NED does not make grants to individuals, governmental bodies, or state-supported institutions such as public universities', and the exact Proposal Submission Deadlines: September 21, 2026 / January 27, 2027 / May 28, 2027. 21 September 2026 has passed; next open deadline is 27 January 2027, then 28 May 2027. No amount stated on the funder's own page. Re-checked 2026-12-16: snapshot (2026-12-09) content unchanged; no newer snapshot or search evidence contradicts the recorded deadlines. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page."
+   "notes": "Re-read the snapshot (captured 2026-12-09) of ned.org/apply-for-grant/: it verbatim confirms 'NED funds only nongovernmental organizations, which may include civic organizations, associations, independent media, and other similar organizations', 'NED does not make grants to individuals, governmental bodies, or state-supported institutions such as public universities', and the exact Proposal Submission Deadlines: September 21, 2026 / January 27, 2027 / May 28, 2027. 21 September 2026 has passed; next open deadline is 27 January 2027, then 28 May 2027. No amount stated on the funder's own page. Re-checked 2026-12-16: snapshot (2026-12-09) content unchanged; no newer snapshot or search evidence contradicts the recorded deadlines. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "ned-reagan-fascell-democracy-fellows",
@@ -6158,10 +6158,10 @@
     "global"
    ],
    "sourceId": "ned",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "WebSearch surfaced NED's own announcement page ned.org/ned-opens-applications-for-2027-2028-democracy-fellowships/ and ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship/, which state applications for the 2027-2028 Reagan-Fascell Democracy Fellowship are now open, with an application deadline of January 5, 2027 and letters of recommendation due January 12, 2027. This supersedes the earlier uncertainty about whether the window had opened. Five-month residential fellowship at NED's International Forum for Democratic Studies in Washington, D.C.; practitioner track aimed mainly at applicants from developing or non-democratic countries. Exact stipend/benefit figures still not found on NED's own fellowship page. Confidence capped at medium because this was read via search snippets of NED's own page rather than today's snapshot. Re-checked 2026-12-16 via WebSearch: multiple secondary listings (opportunitiesforafricans.com, opportunitydesk.org, scholarshipbob.com) corroborate NED's own page's stated 5 January 2027 application deadline and 12 January 2027 recommendation-letter deadline for the 2027-2028 cohort; practitioner track has no degree requirement, scholarly track requires a doctorate; former fellows are ineligible to repeat. Session date details (two five-month terms) conflict slightly across secondary sources, so left out of the recorded entry. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page."
+   "notes": "WebSearch surfaced NED's own announcement page ned.org/ned-opens-applications-for-2027-2028-democracy-fellowships/ and ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship/, which state applications for the 2027-2028 Reagan-Fascell Democracy Fellowship are now open, with an application deadline of January 5, 2027 and letters of recommendation due January 12, 2027. This supersedes the earlier uncertainty about whether the window had opened. Five-month residential fellowship at NED's International Forum for Democratic Studies in Washington, D.C.; practitioner track aimed mainly at applicants from developing or non-democratic countries. Exact stipend/benefit figures still not found on NED's own fellowship page. Confidence capped at medium because this was read via search snippets of NED's own page rather than today's snapshot. Re-checked 2026-12-16 via WebSearch: multiple secondary listings (opportunitiesforafricans.com, opportunitydesk.org, scholarshipbob.com) corroborate NED's own page's stated 5 January 2027 application deadline and 12 January 2027 recommendation-letter deadline for the 2027-2028 cohort; practitioner track has no degree requirement, scholarly track requires a doctorate; former fellows are ineligible to repeat. Session date details (two five-month terms) conflict slightly across secondary sources, so left out of the recorded entry. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "eed-open-grant",
@@ -6203,10 +6203,10 @@
     "asia-central"
    ],
    "sourceId": "eed",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "No snapshot exists for this source again today (HTTP 404, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch of democracyendowment.eu's own pages: EED's 2025 Annual Report (self-reported) states over 53% of 2024 grants went to independent media and social media platforms, and describes hosting the EU Safety Net Initiative, a crisis-response mechanism for independent journalism in Eurasia, plus continued emergency funding for Moldovan media partners. No change to the rolling, no-fixed-deadline process, eligible regions or amount range. Re-checked 2026-12-16 via WebSearch: no EED-specific media emergency fund update found beyond the previously-noted EU Safety Net Initiative and Moldova emergency support; rolling, no-fixed-deadline process and amount range unchanged. (A separate, unrelated ECPMF-administered 'Emergency Support Fund' for Eastern Partnership journalists and an EU Commission call for exiled Belarusian/Russian journalists also surfaced in search, but both are already tracked under their own sourceIds (ecpmf, ec-journalism-partnerships) and are not EED's own programmes, so not recorded here.) Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (no snapshot for this source is dated today; evidence remains search-grade); no material change found."
+   "notes": "No snapshot exists for this source again today (HTTP 404, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch of democracyendowment.eu's own pages: EED's 2025 Annual Report (self-reported) states over 53% of 2024 grants went to independent media and social media platforms, and describes hosting the EU Safety Net Initiative, a crisis-response mechanism for independent journalism in Eurasia, plus continued emergency funding for Moldovan media partners. No change to the rolling, no-fixed-deadline process, eligible regions or amount range. Re-checked 2026-12-16 via WebSearch: no EED-specific media emergency fund update found beyond the previously-noted EU Safety Net Initiative and Moldova emergency support; rolling, no-fixed-deadline process and amount range unchanged. (A separate, unrelated ECPMF-administered 'Emergency Support Fund' for Eastern Partnership journalists and an EU Commission call for exiled Belarusian/Russian journalists also surfaced in search, but both are already tracked under their own sourceIds (ecpmf, ec-journalism-partnerships) and are not EED's own programmes, so not recorded here.) Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (no snapshot for this source is dated today; evidence remains search-grade); no material change found. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "civitates-media-independent-journalism",
@@ -6247,10 +6247,10 @@
     "HR"
    ],
    "sourceId": "civitates",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "No snapshot exists for this source again today (HTTP 404, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch of civitates-eu.org's own funding-opportunity archive: it lists only four calls in total (civic space Europe 2024, media resilience 2025 i.e. this entry, tech-and-democracy 2025, civic space Italy 2025), all closed, with no 2026/2027 journalism-specific successor call found. Kept closed/archival; this round is now ~21 months stale, well under the 3-year deletion threshold. Re-checked 2026-12-16 via WebSearch: civitates-eu.org and culturalfoundation.eu (European Cultural Foundation, which hosts Civitates and is already tracked separately under sourceId european-cultural-foundation) still show only the same closed 2025 media call (deadline 2 Mar 2025 per civitates-eu.org; a secondary GFMD listing says 17 Feb 2025 for an info webinar) with no 2026/2027 successor journalism-specific call. This round is now about 21.5 months closed, still well under the 3-year deletion threshold, so kept archived. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (checked specifically for a new 2026/2027 media call, including a culturalfoundation.eu page titled \"Civitates Media Open Call is Now Open!\" which on closer reading describes this same already-tracked 2025 call, not a new round); no successor journalism call found. Not confirmed on the funder's own page."
+   "notes": "No snapshot exists for this source again today (HTTP 404, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch of civitates-eu.org's own funding-opportunity archive: it lists only four calls in total (civic space Europe 2024, media resilience 2025 i.e. this entry, tech-and-democracy 2025, civic space Italy 2025), all closed, with no 2026/2027 journalism-specific successor call found. Kept closed/archival; this round is now ~21 months stale, well under the 3-year deletion threshold. Re-checked 2026-12-16 via WebSearch: civitates-eu.org and culturalfoundation.eu (European Cultural Foundation, which hosts Civitates and is already tracked separately under sourceId european-cultural-foundation) still show only the same closed 2025 media call (deadline 2 Mar 2025 per civitates-eu.org; a secondary GFMD listing says 17 Feb 2025 for an info webinar) with no 2026/2027 successor journalism-specific call. This round is now about 21.5 months closed, still well under the 3-year deletion threshold, so kept archived. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (checked specifically for a new 2026/2027 media call, including a culturalfoundation.eu page titled \"Civitates Media Open Call is Now Open!\" which on closer reading describes this same already-tracked 2025 call, not a new round); no successor journalism call found. Not confirmed on the funder's own page. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "osf-independent-journalism-innovation-grant",
@@ -6286,10 +6286,10 @@
     "global"
    ],
    "sourceId": "osf",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "No snapshot exists for this source again today (HTTP 404, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch of opensocietyfoundations.org's own grants page: it lists the Open Society Fellowship (public intellectuals in 7 specific cities) and the Soros Equality Fellowship (not currently issuing calls) but no distinct, OSF-authored page confirming the Independent Journalism and Innovation Grant's current 2026 status was reached; only third-party aggregator listings (deadline 'Ongoing') found again. Status kept open/rolling at global programme level with the same caution as before. Re-checked 2026-12-16 via WebSearch: still no OSF-authored page confirming current 2026/2027 status could be reached directly; only third-party aggregators (fundsforngos, stgm.org.tr, grantedai) describe it as accepting rolling applications via an enquiry form, consistent with prior research. Kept open/rolling at programme level with the same caution. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page."
+   "notes": "No snapshot exists for this source again today (HTTP 404, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch of opensocietyfoundations.org's own grants page: it lists the Open Society Fellowship (public intellectuals in 7 specific cities) and the Soros Equality Fellowship (not currently issuing calls) but no distinct, OSF-authored page confirming the Independent Journalism and Innovation Grant's current 2026 status was reached; only third-party aggregator listings (deadline 'Ongoing') found again. Status kept open/rolling at global programme level with the same caution as before. Re-checked 2026-12-16 via WebSearch: still no OSF-authored page confirming current 2026/2027 status could be reached directly; only third-party aggregators (fundsforngos, stgm.org.tr, grantedai) describe it as accepting rolling applications via an enquiry form, consistent with prior research. Kept open/rolling at programme level with the same caution. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "fritt-ord-norwegian-journalism-programme",
@@ -6325,10 +6325,10 @@
     "NO"
    ],
    "sourceId": "fritt-ord",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "No snapshot exists for this source again today (HTTP 404, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch of frittord.no's own 'Application Deadlines' / 'Søknadsfrister' pages: Fritt Ord's published 2027 ordinary deadlines are Wednesday 6 January, Friday 30 April, Friday 6 August and Friday 29 October, all at 15:00, and the pages state that journalism applications follow the same deadlines as ordinary applications. Updated status to open with next deadline 6 January 2027 (deadlineType recurring); the previously recorded 23 Oct 2026 deadline has passed and is superseded. Freelancers with a publication agreement from an editorial outlet remain explicitly invited to apply alongside newsrooms, per prior research. Re-checked 2026-12-16 via WebSearch: fundsforngos' 2027 deadline aggregation confirms the same four 2027 ordinary deadlines (6 Jan, 30 Apr, 6 Aug, 29 Oct) previously found on frittord.no's own page, with journalism applications following the same schedule. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (fritt-ord has no snapshot file); no material change found."
+   "notes": "No snapshot exists for this source again today (HTTP 404, per data/snapshots/_index.json 'failed'). Re-checked via WebSearch of frittord.no's own 'Application Deadlines' / 'Søknadsfrister' pages: Fritt Ord's published 2027 ordinary deadlines are Wednesday 6 January, Friday 30 April, Friday 6 August and Friday 29 October, all at 15:00, and the pages state that journalism applications follow the same deadlines as ordinary applications. Updated status to open with next deadline 6 January 2027 (deadlineType recurring); the previously recorded 23 Oct 2026 deadline has passed and is superseded. Freelancers with a publication agreement from an editorial outlet remain explicitly invited to apply alongside newsrooms, per prior research. Re-checked 2026-12-16 via WebSearch: fundsforngos' 2027 deadline aggregation confirms the same four 2027 ordinary deadlines (6 Jan, 30 Apr, 6 Aug, 29 Oct) previously found on frittord.no's own page, with journalism applications following the same schedule. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (fritt-ord has no snapshot file); no material change found. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "fritt-ord-oxford-journalism-fellowship",
@@ -6363,10 +6363,10 @@
     "NO"
    ],
    "sourceId": "fritt-ord",
-   "lastVerified": "2026-12-19",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "No snapshot exists for this source again today (fritt-ord has no snapshot file). Re-checked via WebSearch: a 23 October 2026 NTB/Fritt Ord press release confirms the 2027 Oxford fellowship (Jan-Jul 2027 term) has already been awarded to journalist Nora Savosnick, with the application window having run 1 July-1 September 2026 via Reuters Institute's own form; this both confirms the previously recorded 1 September 2026 deadline and shows the cycle is now fully closed with a named recipient, not merely lapsed. No 2028-start call or deadline has been announced on Fritt Ord's own pages as found via search. Open to Norwegian journalists only, minimum five years' experience; six-month fellowship at the Reuters Institute, Oxford, starting each January, covering tuition, travel and an NOK 80,000/month living allowance. Re-checked 2026-12-16 via WebSearch: no 2028-start call or deadline announced yet on Fritt Ord's own pages or via aggregators; cycle remains fully closed with the 2027 (Jan-Jul) term already awarded to Nora Savosnick as previously found. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (fritt-ord has no snapshot file); no material change found."
+   "notes": "No snapshot exists for this source again today (fritt-ord has no snapshot file). Re-checked via WebSearch: a 23 October 2026 NTB/Fritt Ord press release confirms the 2027 Oxford fellowship (Jan-Jul 2027 term) has already been awarded to journalist Nora Savosnick, with the application window having run 1 July-1 September 2026 via Reuters Institute's own form; this both confirms the previously recorded 1 September 2026 deadline and shows the cycle is now fully closed with a named recipient, not merely lapsed. No 2028-start call or deadline has been announced on Fritt Ord's own pages as found via search. Open to Norwegian journalists only, minimum five years' experience; six-month fellowship at the Reuters Institute, Oxford, starting each January, covering tuition, travel and an NOK 80,000/month living allowance. Re-checked 2026-12-16 via WebSearch: no 2028-start call or deadline announced yet on Fritt Ord's own pages or via aggregators; cycle remains fully closed with the 2027 (Jan-Jul) term already awarded to Nora Savosnick as previously found. Not confirmed on the funder's own page. Reconfirmed 2026-12-19 via WebSearch (fritt-ord has no snapshot file); no material change found. Reconfirmed 2026-12-22 via WebSearch (snapshot pipeline still broken today -- data/snapshots/_index.json generatedAt is 2026-12-21 with an empty captured map, no source has a fetchedAt of today -- evidence remains search-grade/medium confidence); no material change found. Not confirmed on the funder's own page."
   },
   {
    "id": "icfj-air-network-investigative-grants",
@@ -15790,43 +15790,42 @@
    "notes": "Newly spotted via WebSearch; not previously tracked. The most recent (flagship Philadelphia) session ran 19-21 Oct 2026 with an application deadline of 2 Sep 2026, now passed; applicants must apply separately to both NPF and Wharton, with a work sample from the last 12 months. A separate Feb 2026 London session was also referenced in search results, suggesting NPF may fund more than one session per year, but this was not independently confirmed on NPF's own page. No 2027 cycle dates found yet. Not confirmed on the funder's own page."
   },
   {
-   "id": "gfmd-fundings-rsf-berlin-fellowship-program",
-   "funder": "Reporters Without Borders (RSF) Germany",
-   "programme": "RSF Berlin Fellowship Program",
-   "summary": "An annual fellowship inviting journalists from countries with restricted press and information freedom to spend time in Berlin away from their usual working conditions, combined with digital-security and safety training. Fellows are expected to return to their home country or country of residence at the end of the program.",
-   "url": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/",
-   "applyUrl": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/",
+   "id": "ec-journalism-partnerships-imreg-cohesion-2026",
+   "funder": "European Commission",
+   "programme": "Information Measures for the EU Cohesion Policy for 2026 (IMREG-2026-INFOME)",
+   "summary": "An EU call funding media/communication projects that increase media coverage of EU Cohesion policy, particularly at regional level, as part of the Commission's 'citizen engagement and public sphere' funding stream for the news media sector. Both single applicants and consortia are eligible, and applicants from the 2022-2025 IMREG calls may reapply regardless of the outcome of their earlier application.",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/funding-news-media-sector",
+   "applyUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/imreg-2026-infome",
    "applicantTypes": [
-    "freelancer"
+    "organisation"
    ],
    "supportTypes": [
-    "fellowship",
-    "training"
+    "project"
    ],
    "topics": [
-    "safety",
-    "digital-security",
-    "press-freedom"
+    "eu-affairs",
+    "cohesion-policy",
+    "media-literacy"
    ],
    "track": "media",
    "amount": {
     "min": null,
     "max": null,
-    "currency": null,
-    "note": "Funding size not stated in the evidence reviewed; stipend/travel/visa coverage not confirmed."
+    "currency": "EUR",
+    "note": "Total 2026 call budget EUR 3.5 million for project grants (per euacc.ai's mirror of the EU Funding & Tenders Portal call listing); no per-project cap found in the sources read. Beneficiary types named for the closely-related 2025 edition included EU/international organisations, professional organisations and networks, and SMEs, though the 2026 rules were not independently read in full."
    },
-   "deadline": "2026-12-15",
-   "deadlineType": "recurring",
-   "opensAt": "2026-11-15",
-   "status": "closed",
+   "deadline": "2027-01-13",
+   "deadlineType": "fixed",
+   "opensAt": "2026-10-14",
+   "status": "open",
    "geoScope": [
-    "global"
+    "europe-eu"
    ],
-   "sourceId": "gfmd-fundings",
-   "lastVerified": "2026-12-21",
+   "sourceId": "ec-journalism-partnerships",
+   "lastVerified": "2026-12-22",
    "confidence": "medium",
    "provenance": "auto",
-   "notes": "2026 cohort's application window (Nov 15 - Dec 15, 2026) has closed as of today. Wording on the aggregator listing ('once again') indicates this runs annually, so a 2027 cycle is likely but not yet announced. Duration and exact coverage of costs not stated in the evidence reviewed. Not confirmed on the funder's own page."
+   "notes": "New entry found today: this call appears on the EC's own 'EU funding opportunities for the news media sector' page (digital-strategy.ec.europa.eu/.../funding-news-media-sector) under the citizen-engagement/public-sphere category, alongside the already-tracked Media Literacy and Pan-European Reporting calls -- seen directly in the Dec-9 2026 own-page snapshot's Bulgarian-language mirror ('Информационни мерки за политиката на сближаване на ЕС (2026 г.)', deadline 13 януари 2027 г.), and corroborated by WebSearch of euacc.ai's mirror of the EU Funding & Tenders Portal listing (IMREG-2026-INFOME, deadline 13 Jan 2027 17:00, opens 14 Oct 2026, budget EUR 3.5m). Not independently confirmed on the English-language version of the EC page, which did not clearly isolate this call's text in the capture read. Likely overlaps conceptually with other EU 'information measures' calls (e.g. the CAP information-measures line) but this specific one is cohesion-policy-focused; flagging for a human to double check it isn't a duplicate of anything the eu-funding-portal source separately tracks, since none of that source's current entries reference 'cohesion' or 'IMREG'. Not confirmed on the funder's own page."
   }
  ]
 }
