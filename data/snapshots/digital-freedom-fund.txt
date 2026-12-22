@@ -1,6 +1,6 @@
 SOURCE: Digital Freedom Fund
 URL: https://digitalfreedomfund.org/
-FETCHED: 2026-12-07T13:58:54.889Z
+FETCHED: 2026-12-22T10:37:37.816Z
 TITLE: Digital Freedom Fund Digital Rights are Human Rights
 
 === MAIN PAGE ===
@@ -129,13 +129,13 @@ In 2025, investigative journalists uncovered that during and following the Myanm
 In Slovenia, the Act on Urgent Measures to Ensure Public Security (“Sutar Law”) was adopted in November 2025 and entered into force in January 2026. According to the Roma Feminist...
 Model Ethical Funding and Impact Measurement Framework
 Get the latest news from the Digital Freedom Fund,
+15th December 2026
+The Digital Freedom Fund (DFF) was set up in 2017 not only to fund legal cases across Europe, but also to provide the digital rights community with spaces to meet, build relationships and shape strategy together. That insight led us
 DFF Helps Fill a Critical Funding Gap: Insights from DFF Grant Applicants
 23rd November 2026
 A recent survey we carried out with DFF grant applicants captured their appreciation for DFF grants, as well as the increasing challenges they face in raising resources for digital rights research and legal action. Applicants point out that DFF funding is uniquely
 30th September 2026
 Since we launched the AI and Digital Infrastructure Hub (AI Hub) in June 2025, AI tools have increasingly become household names and a polarising issue on many fronts. Every industry and sector is actively planning how to implement them in
-7th September 2026
-In Hungary in 2025, parliament banned Pride events and authorised facial recognition to identify attendees. In Uganda in 2024, the courts upheld the country’s Anti-Homosexuality Act, imposing penalties of life imprisonment or death. In Argentina in 2025, President Javier Milei
 Digital Freedom Fund
 
 === https://digitalfreedomfund.org/about/funding/ ===
@@ -249,6 +249,7 @@ DFF is currently supported by Open Society Foundations, Luminate, Luminate Proje
 
 --- relevant lines ---
 undation and the Sigrid Rausing Trust, and project funding from the Citizens, Equality, Rights and Values (CERV) programme of the European Union and the Democracy and Media Foundation (Stichting Democratie en Media).
+In-kind funders
 Digital Freedom Fund is a registered ANBI charity in the Netherlands and all donations within the Netherlands are tax deductible.
 Account Holder: Stichting Digital Freedom Fund
 Ethical funding policy
@@ -634,14 +635,14 @@ The case studies below illustrate the important digital rights work of our grant
 ver time as new grants are approved and projects progress.
 Highlighting Litigation Success in the Digital Rights Community : a report documenting some of the impact from the more than 100 grants we made between 2018 and 2024.
 Litigation Impact Stories : stories from grantee partners highlighting notable outcomes and successes from their litigation and pre-litigation research.
-UK Home Office visa application streaming algorithm
-In mid-2019, the media revealed that the UK Home Office had been using an algorithm/automated computer system for five years to process visa applications. Foxglove and JCWI argued that the
-In 2025, investigative journalists uncovered that during and following the Myanmar military coup starting in 2021, Telenor had shared data linked to specific phone numbers with the military upon request,
-The UK Investigatory Powers Act (IPA) grants the government power to collect and store information about everything people do and say online. This includes emails, texts, calls, location data and
-In 2019, the Bulgaria National Revenue Agency servers were hacked, compromising personal data of approximately six million people. KDBM believes the hack was partly due to deficient security practices and
-BSWC are carrying out research looking at how the deplatforming and digital exclusion of Sex Workers—especially those who are Black, migrant, trans, and disabled—constitutes a violation of fundamental rights under
-In October 2024, La Quadrature du Net (LQDN) along with 14 other organisations began litigation against a risk-scoring algorithm used by the CNAF (Caisse nationale d’allocations familiales), the family branch
-Liberty are challenging the UK government’s regime to issue a Technical Capability Notice (“TCN”) under the Investigatory Powers Act 2016.In February 2025, it was reported that the UK Secretary of
-Constitutional complaint against the amendment of the telecommunication surveillance regulation (“G10” ), which for the first time grants all 19 German intelligence services the right to use malware to surveil
+This grant supports a case by Netherlands-based activist, Frank van der Linde. The case involves an application to the Court of Justice of the European Union (CJEU) to consider the
+In Germany, since 2017, citizens’ personal information and photographs from their ID cards have been stored in registers that are accessible to various state bodies. Under German law, authorities such
+In October 2024, IuRe filed a lawsuit with the Municipal Court in Prague to challenge the processing and use of sensitive personal medical data by the Czech Institute of Health
+In 2024, PILP took litigation challenging automated decision making through the use of an algorithm by banks in the Netherlands, resulting in discrimination against people with "exotic" sounding names, whose
+The German Asylum Act grants the Federal Ministry for Migration and Refugees the power to access the mobile devices of migrants and asylum seekers, without a warrant, in order to
 In Slovenia, the Act on Urgent Measures to Ensure Public Security (“Sutar Law”) was adopted in November 2025 and entered into force in January 2026. According to the Roma Feminist
-In Germany, undocumented migrants are at risk of privacy violatio…
+In September 2025, Spain's Supreme Court ruled in Civio's favour after a seven-year legal battle, ordering the government to release the source code of BOSCO, an algorithm determining eligibility for
+Privacy First are challenging the Dutch Automatic Number Plate Recognition (ANPR) Act, which was adopted in November 2017 and entered into force in January 2019. The Act enables the Dutch
+The Greek law on the retention of electronic communications metadata (Law 3917/2011) was not revised following the 2014 ruling of the Court of Justice of the European Union (CJEU), which
+In 2019, the UK Police brought in new regulations on how police officers should gather data-based evidence to investigate certain criminal cases. Under the policy, police can request that the
+On 18 June 2021, Quad9, a no…

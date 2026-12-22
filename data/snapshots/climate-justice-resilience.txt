@@ -1,6 +1,6 @@
 SOURCE: Climate & environmental justice funds
 URL: https://www.climateworks.org/
-FETCHED: 2026-12-07T13:58:53.227Z
+FETCHED: 2026-12-22T10:37:36.164Z
 TITLE: Home - ClimateWorks Foundation
 
 === MAIN PAGE ===
@@ -43,6 +43,8 @@ Stories
 About
 
 Our people
+
+Justice and equity
 
 News
 
@@ -98,8 +100,7 @@ How clean industry can drive prosperity
 
 Carbon Dioxide Removal
 
-Advancing community-oriented approaches to carbon dioxide removal
-
+Advancing community-oriented approaches to car
 
 --- relevant lines ---
 Together with funders, implementers, and other organizations, we develop and support high-impact solutions that reduce emissions, improve health, strengthen economies, and build resilience. We connect philanthropic capital with innovative, proven strategies led by local experts.
@@ -149,6 +150,8 @@ About
 
 Our people
 
+Justice and equity
+
 News
 
 Financial information
@@ -177,12 +180,12 @@ ClimateWorks Foundation
 
 Around the world, communities on the front lines of climate change are leading the way on advancing solutions that safeguard lives, protect livelihoods, and secure economic and financial stability.
 
-The need for adaptation has never been clearer: in 2024, global temperatures reached the 1.5° C threshold for the first time, and climate disasters displaced more than 45 million people. Escalating climate impacts are raising the urgency for locally-led adaptation and resilience solutions rooted in lived experience, trust-based relationships, and deep knowledge of plac
+The need for adaptation has never been clearer: in 2024, global temperatures reached the 1.5° C threshold for the first time, and climate disasters displaced more than 45 million people. Escalating climate impacts are raising the urgency for locally-led adaptation and resilience solutions rooted in lived experience, trust-based relationships, and de
 
 --- relevant lines ---
 More than 225,000 women across six states in India enrolled in the program for the 2025 heat season. The program demonstrates how local leadership and collective action can build resilience in the face of escalating climate risks.
 ClimateWorks’ Adaptation and Resilience program is working to channel catalytic funding to help communities anticipate, reduce, and respond to climate risks. Additionally, the Adaptation and Resilience Fund funds locally-led solutions like SEWA’s, while the Adaptation and Resilience Collaborative for Funders (ARC) convenes more than 70 funders across climate, food systems, health, and development to share knowledge, coordinate action, and accelerate impact. Together, these efforts are helping build systems needed to tackle interconnected challenges related to climate impacts — from health and livelihoods to economic stability.
-Global Heat Forum Urges City Action and Funding as Extreme Temperatures Threaten Lives
+Amid Harsh Policies, New Funding to Help Cities Welcome Migrants and Refugees
 
 === https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/ ===
 Search for:
@@ -225,6 +228,8 @@ About
 
 Our people
 
+Justice and equity
+
 News
 
 Financial information
@@ -265,7 +270,7 @@ Cassidy Gasteiger
 
 Program Manager, Adaptation & Resilience
 
-Climate change isn t a future threat; it s already multiplying the number of people exposed to deadly heat right now. Every year, extreme heat kills more people than any other weather event on Earth — and the crisis is accelerating. As temperatures rise, the burden falls hardest on those least able to escape it: outdoor workers ba
+Climate change isn t a future threat; it s already multiplying the number of people exposed to deadly heat right now. Every year, extreme heat kills more people than any other weather event on Earth — and the crisis is accelerating. As temperatures rise, the burden falls hardest on those least able to escape it
 
 --- relevant lines ---
 Recent philanthropic commitments have aimed to build much-needed momentum for climate adaptation and resilience efforts, which have long been fragmented, underfunded, and overlooked by philanthropy. In August 2025, on the first anniversary of the UN Secretary-General’s 2024 Call to Action on Extreme Heat , ClimateWorks Foundation and a coalition of funders launched the Adaptation & Resilience Fund (A&R Fund), with a mandate to focus first on extreme heat. To ensure our grantmaking was inclusive from the start, we issued an open call for solutions focused on heat-vulnerable urban communities across South Asia, Southeast Asia, and Sub-Saharan Africa.

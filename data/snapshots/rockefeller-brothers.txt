@@ -1,6 +1,6 @@
 SOURCE: Rockefeller Brothers Fund — Western Balkans
 URL: https://www.rbf.org/programs/western-balkans
-FETCHED: 2026-12-07T13:58:58.113Z
+FETCHED: 2026-12-22T10:37:42.164Z
 TITLE: Western Balkans | Rockefeller Brothers Fund
 
 === MAIN PAGE ===
@@ -92,7 +92,7 @@ Conferences & Residencies
 
 Education & Community Outreach
 
-Historic Site & Tours
+Historic Site
 
 Pocantico - column 2
 
@@ -116,7 +116,7 @@ Active Ownership
 
 Mission-Aligned Investing - column 2
 
-New TIIP Study Shows RBF Mission-Aligned Investing Outpe
+New TIIP Study Shows RBF Mission-Aligned Investing Outperformed 
 
 --- relevant lines ---
 The Rockefeller Brothers Fund (RBF) supports efforts of civil society groups, governmental institutions, and other partners to strengthen democratic practice, advance reconciliation and durable peace, enable sustainable development, address climate change, and promote a European future for the Western Balkans. The Fund values the richness of the region’s ethnic, gender, age, cultural, and racial diversity and promotes pluralistic and inclusive societies. It supports efforts at the regional, national, and local levels, including grassroots engagement and movement building.
@@ -226,7 +226,7 @@ Conferences & Residencies
 
 Education & Community Outreach
 
-Historic Site & Tours
+Historic Site
 
 Pocantico - column 2
 
@@ -250,7 +250,7 @@ Active Ownership
 
 Mission-Aligned Investing - column 2
 
-New TIIP Study Shows RBF Mission-Aligned Investing Outpe
+New TIIP Study Shows RBF Mission-Aligned Investing Outperformed 
 
 --- relevant lines ---
 Grantmaking Approach
@@ -349,7 +349,7 @@ Conferences & Residencies
 
 Education & Community Outreach
 
-Historic Site & Tours
+Historic Site
 
 Pocantico - column 2
 
@@ -373,7 +373,7 @@ Active Ownership
 
 Mission-Aligned Investing - column 2
 
-New TIIP Study Shows RBF Mission-Aligned Investing Outpe
+New TIIP Study Shows RBF Mission-Aligned Investing Outperformed 
 
 --- relevant lines ---
 Justice & Equity in Grantmaking
@@ -474,7 +474,7 @@ Conferences & Residencies
 
 Education & Community Outreach
 
-Historic Site & Tours
+Historic Site
 
 Pocantico - column 2
 
@@ -498,7 +498,7 @@ Active Ownership
 
 Mission-Aligned Investing - column 2
 
-New TIIP Study Shows RBF Mission-Aligned Investing Outpe
+New TIIP Study Shows RBF Mission-Aligned Investing Outperformed 
 
 --- relevant lines ---
 See Our Grants
@@ -598,7 +598,7 @@ Conferences & Residencies
 
 Education & Community Outreach
 
-Historic Site & Tours
+Historic Site
 
 Pocantico - column 2
 
@@ -622,7 +622,7 @@ Active Ownership
 
 Mission-Aligned Investing - column 2
 
-New TIIP Study Shows RBF Mission-Aligned Investing Outpe
+New TIIP Study Shows RBF Mission-Aligned Investing Outperformed 
 
 --- relevant lines ---
 Grants Search
@@ -632,39 +632,39 @@ $165,866 average grant amount
 50 percent of grants were for more than one year
 42 percent of grants were for general support; additional grantmaking provided unrestricted funds for projects by fiscal agents and universities
 Search our grants by keyword, program, amount, or year awarded. Information about older grants is available in the Fund’s Form 990-PFs , at the Rockefeller Archive Center , or by contacting the Grants Management team.
-$400,000
+$370,000
 Awarded
-Oct 30, 2026
-$76,000
+Dec 9, 2026
+$200,000
 Awarded
-Oct 27, 2026
-$150,000
+Dec 9, 2026
+$145,197
 Awarded
-Oct 27, 2026
-$60,000
-Awarded
-Oct 27, 2026
-Fundacion Derechos Economicos, Sociales y Culturales para America Latina
-$40,000
-Awarded
-Oct 27, 2026
-Fundacion Programa Regional de Investigacion sobre Desarrollo y Medio Ambiente PRISMA
+Dec 9, 2026
 $250,000
 Awarded
-Oct 27, 2026
-$300,000
+Dec 4, 2026
+$40,000
 Awarded
-Oct 27, 2026
-Fundacion Pro Defensa de la Naturaleza y Sus Derechos
-$112,000
+Dec 4, 2026
+$10,899
 Awarded
-Oct 27, 2026
+Dec 3, 2026
+$10,000
+Awarded
+Dec 2, 2026
+For the planning, execution, and follow-up of its 2027 Funders With Vision convening
+$15,000
+Awarded
+Dec 2, 2026
+For its Digital Democracy Lab’s December 2026 Democracy and AI Convening
 $150,000
 Awarded
-Oct 21, 2026
-$100,000
+Dec 2, 2026
+$23,000
 Awarded
-Oct 21, 2026
+Dec 2, 2026
+For 2026 and 2027 membership and general support
 2016
 2021
 2022

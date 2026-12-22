@@ -1,6 +1,6 @@
 SOURCE: Mama Cash
 URL: https://www.mamacash.org/en/apply-for-a-grant
-FETCHED: 2026-12-07T13:58:59.373Z
+FETCHED: 2026-12-22T10:37:41.646Z
 TITLE: Apply for a grant - Mama Cash
 
 === MAIN PAGE ===
@@ -443,12 +443,14 @@ Key info
 Value of grant
 €5,000 - €50.000 per year, average grant size €35,000
 
-Mama Cash will not be accepting new applications in 2026 to the Resilience Fund for groups that we are not already funding. This does not affect our current grantee-partners who will continue to receive their grants. You can find out more about this decision in our announcement .
+SAVE THE DATE: The Mama Cash Resilience Fund Grantmaking Window will Open on 17 February 2027
 
-Because self-led feminist groups demand the freedom to act on their own vis
+Because self-led feminist groups demand the freedom to act on their own visions and strategies
+
+In every corner of the world, courageous feminist activists are working together to build collective power, claim justice, and create, sustain, and revive ways of liv
 
 --- relevant lines ---
-In every corner of the world, courageous feminist activists are working together to build collective power, claim justice, and create, sustain, and revive ways of living that are just and fair. The Resilience Fund – our largest grantmaking programme – aims to resource, support and connect the collective activism of women, girls, and trans and intersex people around the world.
+ing that are just and fair. The Resilience Fund – our largest grantmaking programme – aims to resource, support and connect the collective activism of women, girls, and trans and intersex people around the world.
 The Resilience Fund supports feminist groups, collectives and initiatives that are founded, led, and/or run by people who belong to the communities whose rights they seek to advance. They are working to advance their own political and social agendas, to build connections across issues and borders, and to strengthen feminist and other social justice movements.
 Unrestricted funding and longer-term support are crucial for enabling groups to organise, and to take advantage of or respond effectively to important opportunities and changes in their contexts. That is why the Resilience Fund provides long-term, flexible, core support grants. First-time annual grants are made with the intention of renewing them for multiple years, and Mama Cash typically supports partners for up to ten years.
 The Resilience Fund gives priority to smaller and emerging groups that are doing critically important work but have limited access to funding. In addition to funding registered, formal organisations, we are open to funding informal or unregistered groups of activists, as well as networks or coalitions. The average grant size under the Resilience Fund is €35,000.
@@ -459,7 +461,8 @@ Push for structural and fundamental change
 Who is eligible for the Resilience Fund?
 To be eligible for the Resilience Fund, groups and initiatives must:
 Push for structural and fundamental change; and,
-Are small groups or initiatives eligible for the R…
+Are small groups or initiatives eligible for the Resilience Fund?
+Mama Cash prioritises groups or initiatives that have an annual budget below 200,000 euros . Mama Cash does not prioritise providing financial support…
 
 === https://www.mamacash.org/funds/revolution-fund/ ===
 Skip to content

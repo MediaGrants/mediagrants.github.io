@@ -1,6 +1,6 @@
 SOURCE: Swiss Embassy Serbia — cooperation programme
 URL: https://www.eda.admin.ch/belgrade
-FETCHED: 2026-12-07T13:58:55.686Z
+FETCHED: 2026-12-22T10:37:37.841Z
 TITLE: Embassy of Switzerland in Serbia
 
 === MAIN PAGE ===
