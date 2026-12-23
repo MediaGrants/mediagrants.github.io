@@ -1,6 +1,6 @@
 SOURCE: European Cultural Foundation
 URL: https://culturalfoundation.eu/open-calls/
-FETCHED: 2026-10-10T03:44:29.428Z
+FETCHED: 2026-12-23T10:39:31.897Z
 TITLE: One moment, please...
 
 === MAIN PAGE ===

@@ -1,93 +1,11 @@
 {
-  "generatedAt": "2026-12-22T10:37:44.308Z",
+  "generatedAt": "2026-12-23T10:39:31.900Z",
   "captured": {
-    "internews-ukraine": {
-      "fetchedAt": "2026-12-22T10:37:44.308Z",
-      "words": 1208,
-      "pages": 5
-    },
-    "astraea": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 144,
+    "european-cultural-foundation": {
+      "fetchedAt": "2026-12-23T10:39:31.900Z",
+      "words": 24,
       "pages": 1
-    },
-    "ch-embassy-serbia": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 440,
-      "pages": 2
-    },
-    "climate-justice-resilience": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 1066,
-      "pages": 3
-    },
-    "digital-freedom-fund": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 2425,
-      "pages": 5
-    },
-    "erasmus-plus": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 1073,
-      "pages": 5
-    },
-    "eu-civil-society-facility": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 2688,
-      "pages": 9
-    },
-    "european-climate-foundation": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 1265,
-      "pages": 3
-    },
-    "frontline-defenders": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 1221,
-      "pages": 5
-    },
-    "global-fund-for-women": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 2091,
-      "pages": 5
-    },
-    "global-human-rights-fund": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 2130,
-      "pages": 5
-    },
-    "king-baudouin": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 2087,
-      "pages": 5
-    },
-    "mama-cash": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 2245,
-      "pages": 5
-    },
-    "mott-foundation": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 897,
-      "pages": 3
-    },
-    "no-embassy-belgrade": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 803,
-      "pages": 2
-    },
-    "rockefeller-brothers": {
-      "fetchedAt": "2026-12-22T10:37:44.309Z",
-      "words": 2218,
-      "pages": 5
     }
   },
-  "failed": {
-    "coe-youth-foundation": "HTTP 403",
-    "de-embassy-belgrade": "HTTP 400",
-    "european-cultural-foundation": "HTTP 404",
-    "ilga-europe": "HTTP 404",
-    "un-women": "HTTP 403",
-    "urgent-action-fund": "HTTP 404"
-  }
+  "failed": {}
 }
