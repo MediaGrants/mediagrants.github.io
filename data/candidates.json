@@ -1,6 +1,6 @@
 {
  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
- "generatedAt": "2026-12-23T04:16:15.236Z",
+ "generatedAt": "2026-12-24T04:17:37.298Z",
  "candidates": [
   {
    "name": "BBC Media Action",
@@ -88,8 +88,8 @@
     "weekly-discovery"
    ],
    "firstSeen": "2026-09-18",
-   "lastSeen": "2026-11-25",
-   "timesSeen": 11,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 12,
    "status": "new"
   },
   {
@@ -113,8 +113,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-09-18",
-   "lastSeen": "2026-11-07",
-   "timesSeen": 4,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 5,
    "status": "new"
   },
   {
@@ -260,8 +260,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-09-19",
-   "lastSeen": "2026-11-12",
-   "timesSeen": 10,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 11,
    "status": "new"
   },
   {
@@ -275,8 +275,8 @@
     "osf"
    ],
    "firstSeen": "2026-09-19",
-   "lastSeen": "2026-11-25",
-   "timesSeen": 10,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 11,
    "status": "new"
   },
   {
@@ -598,8 +598,8 @@
     "uk-embassy-belgrade"
    ],
    "firstSeen": "2026-09-24",
-   "lastSeen": "2026-12-21",
-   "timesSeen": 5,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 6,
    "status": "new"
   },
   {
@@ -623,8 +623,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-25",
-   "timesSeen": 9,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 10,
    "status": "new"
   },
   {
@@ -838,8 +838,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-10-03",
-   "lastSeen": "2026-12-21",
-   "timesSeen": 17,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 18,
    "status": "new"
   },
   {
@@ -1590,8 +1590,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-10-22",
-   "lastSeen": "2026-11-25",
-   "timesSeen": 6,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 7,
    "status": "new"
   },
   {
@@ -1939,8 +1939,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25",
-   "timesSeen": 6,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 7,
    "status": "new"
   },
   {
@@ -2346,8 +2346,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-11-12",
-   "lastSeen": "2026-11-12",
-   "timesSeen": 1,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 2,
    "status": "new"
   },
   {
@@ -2616,8 +2616,8 @@
     "gfmd-fundings"
    ],
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-11-25",
-   "timesSeen": 2,
+   "lastSeen": "2026-12-24",
+   "timesSeen": 3,
    "status": "new"
   },
   {
@@ -3389,6 +3389,42 @@
    ],
    "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "Media Forward Fund",
+   "url": "https://www.mediaforwardfund.org",
+   "why": "Funds Swiss media business-model innovation (Launch Grants for Romandie, rolling/open); tracked only via gfmd-fundings, no dedicated funder source despite being an open rolling programme.",
+   "seenAt": [
+    "gfmd-fundings"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "Australian Cultural Diplomacy Grants Program (DFAT)",
+   "url": "https://www.developmentaid.org/grants/view/1850108/australian-cultural-diplomacy-grants-program-2026-27-round",
+   "why": "Surfaced via WebSearch while checking for new DAP rounds; a separate DFAT-run grants line (distinct from the Direct Aid Program) for its 2026-27 round. Not yet confirmed whether media/arts/journalism activity is eligible — would need its own page read before adding. Flagging as a possible new source rather than adding under au-embassy-belgrade, since it is a different programme.",
+   "seenAt": [
+    "au-embassy-belgrade"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "WB6 Media / GIZ-DW Akademie #SustainMedia (EU & BMZ co-funded, hosted via EU Delegation to Montenegro)",
+   "url": "https://eeas.europa.eu/delegations/montenegro/establishment-media-resource-centers-support-small-and-local-media-outlets_en",
+   "why": "Surfaced during adjacent-track research for eidhr-ncidi: an EU- and German BMZ-co-funded regional Western Balkans small-grants call ('Establishment of Media Resource Centers to Support Small and Local Media Outlets', EUR ~1.2m, grants EUR 10,000-80,000) hosted on an EU Delegation to Montenegro EEAS page, explicitly for media outlets/media-support organisations. Deadline (15 Mar 2026) has already passed for this round, but the #SustainMedia mechanism appears to recur and is not currently tracked under any existing sourceId.",
+   "seenAt": [
+    "eu-delegation-montenegro-sustainmedia"
+   ],
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
    "timesSeen": 1,
    "status": "new"
   }
