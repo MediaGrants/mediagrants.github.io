@@ -1,6 +1,6 @@
 {
  "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
- "generatedAt": "2026-12-24T04:17:37.298Z",
+ "generatedAt": "2026-12-25T04:15:49.902Z",
  "candidates": [
   {
    "name": "BBC Media Action",
@@ -301,8 +301,8 @@
     "n-ost"
    ],
    "firstSeen": "2026-09-19",
-   "lastSeen": "2026-12-14",
-   "timesSeen": 14,
+   "lastSeen": "2026-12-25",
+   "timesSeen": 15,
    "status": "new"
   },
   {
@@ -762,8 +762,8 @@
     "journalismgrants"
    ],
    "firstSeen": "2026-09-28",
-   "lastSeen": "2026-12-11",
-   "timesSeen": 3,
+   "lastSeen": "2026-12-25",
+   "timesSeen": 4,
    "status": "new"
   },
   {
@@ -2085,11 +2085,12 @@
    "why": "A major, well-funded international journalism fellowship; now also recorded as a full grants.json entry under gfmd-fellowships (International Nieman Fellowship) since deadline/eligibility detail was available today.",
    "seenAt": [
     "gfmd-fundings",
-    "gfmd-fellowships"
+    "gfmd-fellowships",
+    "gijn-grants"
    ],
    "firstSeen": "2026-11-08",
-   "lastSeen": "2026-12-11",
-   "timesSeen": 3,
+   "lastSeen": "2026-12-25",
+   "timesSeen": 4,
    "status": "new"
   },
   {
@@ -3425,6 +3426,66 @@
    ],
    "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "Wallace House / Knight-Wallace Fellowships, University of Michigan",
+   "url": "https://wallacehouse.umich.edu/knight-wallace/",
+   "why": "Runs the annual Knight-Wallace Fellowship (international and U.S. tracks), a funded academic-year journalism fellowship surfaced via GFMD's fellowship feed; now also recorded as a full grants.json entry (international track) since deadline/eligibility detail was available today.",
+   "seenAt": [
+    "gfmd-fellowships"
+   ],
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "Institute of Current World Affairs (ICWA)",
+   "url": "https://www.icwa.org/",
+   "why": "Funds journalists/writers to live abroad for an extended term and file dispatches, a fellowship model adjacent to programmes already on the site; surfaced while researching IWMF's Alicia C. Shepard Legacy Fellowship.",
+   "seenAt": [
+    "iwmf"
+   ],
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "Foundation for Democracy and Liberal Values",
+   "url": "https://gfmd.info/fundings/sustainable-media-for-a-changing-world-grant-program/",
+   "why": "Runs a 'Sustainable Media for a Changing World' grant programme for media (reported up to $200,000), distinct from Journalismfund Europe's similarly-named SM4D programme; found via GFMD search, shown closed (deadline Dec 2024) but could recur.",
+   "seenAt": [
+    "gfmd-fundings"
+   ],
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "U.S. State Department — Independent Journalism Consortium in Europe",
+   "url": "https://simpler.grants.gov/opportunity/363640",
+   "why": "U.S. government solicitation (last updated per search results around August 2026) supporting an independent journalism consortium in Europe; distinct funder/program from OSF, surfaced in the same search.",
+   "seenAt": [
+    "osf"
+   ],
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
+   "timesSeen": 1,
+   "status": "new"
+  },
+  {
+   "name": "Pact",
+   "url": "https://www.pactworld.org",
+   "why": "Co-implements the multi-year, $10M AIR Network investigative-journalism initiative alongside ICFJ and may run or co-run its own grant calls under that programme.",
+   "seenAt": [
+    "icfj"
+   ],
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
    "timesSeen": 1,
    "status": "new"
   }
