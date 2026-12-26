@@ -1,19 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:56:51.093Z",
-  "captured": {
-    "media-defence": {
-      "fetchedAt": "2026-12-25T10:56:51.094Z",
-      "words": 1504,
-      "pages": 5
-    },
-    "trag-foundation": {
-      "fetchedAt": "2026-12-25T10:56:51.094Z",
-      "words": 1801,
-      "pages": 5
-    }
-  },
-  "failed": {
-    "internews": "HTTP 404",
-    "unhcr-iom-migration": "HTTP 403"
-  }
+  "generatedAt": "2026-12-26T10:28:35.390Z",
+  "captured": {},
+  "failed": {}
 }
