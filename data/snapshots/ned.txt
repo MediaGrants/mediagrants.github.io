@@ -1,6 +1,6 @@
 SOURCE: National Endowment for Democracy
 URL: https://www.ned.org/apply-for-grant/
-FETCHED: 2026-12-09T17:10:19.911Z
+FETCHED: 2026-12-28T12:06:08.515Z
 TITLE: English - NATIONAL ENDOWMENT FOR DEMOCRACY
 
 === MAIN PAGE ===
@@ -25,6 +25,8 @@ Aplicar a una subvención
 Apply for a Grant
 
 Subscribe
+
+Apply for a Grant
 
 Grantmaking
 
@@ -130,12 +132,10 @@ Español
 Learn About Where We Work
 Explore Regions
 
-ONLINE Application PORTAL
-
-NED is now a
+ONLINE Application P
 
 --- relevant lines ---
-ccepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
+NED is now accepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
 About the NED Grants Program
 Each year, the National Endowment for Democracy (NED) makes more than 2,000 grants to support the projects of nongovernmental groups abroad who are working to advance democratic goals and strengthen democratic institutions in more than 100 countries.
 Who NED Funds
@@ -208,6 +208,8 @@ Apply for a Grant
 
 Subscribe
 
+Apply for a Grant
+
 Grantmaking
 
 Regions
@@ -312,12 +314,10 @@ Español
 Learn About Where We Work
 Explore Regions
 
-ONLINE Application PORTAL
-
-NED is now a
+ONLINE Application P
 
 --- relevant lines ---
-ccepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
+NED is now accepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
 About the NED Grants Program
 Each year, the National Endowment for Democracy (NED) makes more than 2,000 grants to support the projects of nongovernmental groups abroad who are working to advance democratic goals and strengthen democratic institutions in more than 100 countries.
 Who NED Funds
@@ -340,7 +340,7 @@ May 7, 2027
 September 10, 2027
 Application Requirements
 NED is now accepting grant applications through our new online portal. You can access the portal through this link , which will take you to a page where you can select your application language.
-You will be asked to provide the information about your organization and your application proposal. The information is listed in the Organizational Profile Form…
+You will be asked to provide the information about your organization and your application proposal. The information is listed in the Organizational …
 
 === https://www.ned.org/apply-for-grant/fr/ ===
 Press Room
@@ -365,6 +365,8 @@ Apply for a Grant
 
 Subscribe
 
+Apply for a Grant
+
 Grantmaking
 
 Regions
@@ -469,7 +471,7 @@ Español
 Learn About Where We Work
 Explore Regions
 
-La NED accepte désormais les demandes 
+La NED accepte déso
 
 --- relevant lines ---
 Chaque année, le National Endowment for Democracy (NED) accorde plus de 2000 subventions pour soutenir des projets des groupes non-gouvernementales à l’étranger qui travaillent à avancer les buts démocratiques et à renforcer les institutions démocratiques dans plus de 100 pays.
@@ -516,6 +518,8 @@ Apply for a Grant
 
 Subscribe
 
+Apply for a Grant
+
 Grantmaking
 
 Regions
@@ -620,7 +624,7 @@ Español
 Learn About Where We Work
 Explore Regions
 
-A NED está a aceitar candidaturas a s
+A NED está a aceit
 
 --- relevant lines ---
 Todo ano, a Fundação Nacional para a Democracia (NED) concede subsídios diretos a centenas de organizações não governamentais ao redor do mundo, com o objetivo de promover metas democráticas e fortalecer as instituições democráticas.
@@ -668,6 +672,8 @@ Apply for a Grant
 
 Subscribe
 
+Apply for a Grant
+
 Grantmaking
 
 Regions
@@ -772,7 +778,7 @@ Español
 Learn About Where We Work
 Explore Regions
 
-НЕД теперь принимает заявки на гранты ч
+НЕД теперь принимает
 
 --- relevant lines ---
 21 сентября 2026

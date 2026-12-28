@@ -1,6 +1,6 @@
 SOURCE: BIRN — Balkan Investigative Reporting Network
 URL: https://birn.eu.com/programmes/
-FETCHED: 2026-10-25T08:38:11.206Z
+FETCHED: 2026-12-28T12:06:05.645Z
 TITLE: Programmes Archives - BIRN
 
 === MAIN PAGE ===
@@ -44,6 +44,8 @@ BIRN Kosovo
 
 BIRN Macedonia
 
+BIRN Montenegro
+
 BIRN Serbia
 
 BIRN Romania
@@ -58,19 +60,22 @@ Contact us
 
 Category: Programmes
 
-Media Innovation Europe: Towards a Resilient Public-Interest Media Ecosystem
+Accountability in Action: Monitoring Rule of Law, Media Freedom and EU Reforms in Bosnia and Herzegovina
 
 BIRN Hub
 
-The project focuses on strengthening independent public-interest media across Europe by supporting innovation, audience engagement and revenue diversification. Through training, coaching, grants, mentoring, hackathons and networking, media outlets will develop more resilient editorial, operational and business models, engage their communities and respond more effectively to digital disruption.
-
 Summary
 
-Media Innovation Europe: Towards a Resilient Public-Interest Media Ecosystem is a two-year project implemented from June 2026 to May 2028. It aims to help independent media outlets preserve their watchdog role, promote transparency and contribute to stronger democratic institutions.
+The project “Accountability in Action: Monitoring Rule of Law, Media Freedom and EU Reforms in Bosnia and Herzegovina” contributes to the MATRA objective of supporting social transformation by strengthening accountability, transparency, and democratic governance in Bosnia and Herzegovina.
 
-The project combines financial support, c
+The project will also contribute to improving the environment for freedom of expression and independent media by monitoring threats to journalists and exposing patterns of political and economic pressure. In parallel, it will promote constructive dialogue between civil society and public institutions through dissemination of findings, stakeholder engagement, and policy-oriented communi
 
 --- relevant lines ---
+Author Aleksandra Vrbica Posted on December 22, 2026 December 22, 2026 Categories Programmes Tags Hub
+The project builds on successful initiatives in Germany and the United States and aims to provide voters with clear, verified and unbiased information ahead of important elections in 2026 and 2027. By combining professional investigative journalism with meaningful citizen participation, participating newsrooms will strengthen their investigative capacity, deepen audience engagement and contribute to more transparent democratic processes.
+Author Aleksandra Vrbica Posted on November 12, 2026 November 12, 2026 Categories Programmes Tags Hub
+The project focuses on strengthening independent public-interest media across Europe by supporting innovation, audience engagement and revenue diversification. Through training, coaching, grants, mentoring, hackathons and networking, media outlets will develop more resilient editorial, operational and business models, engage their communities and respond more effectively to digital disruption.
+Media Innovation Europe: Towards a Resilient Public-Interest Media Ecosystem is a two-year project implemented from June 2026 to May 2028. It aims to help independent media outlets preserve their watchdog role, promote transparency and contribute to stronger democratic institutions.
 BIRN will lead the audience-engaged journalism component. Two calls for proposals will provide grants to media outlets from the six Western Balkan and four Visegrad countries. Selected outlets will receive access to BIRN’s BE-Engaged digital tool, as well as training, technical assistance and editorial mentoring. The tool will help newsrooms crowdsource information from citizens and produce stories of local and cross-border importance, including content relevant to women, young people and marginalised communities.
 Two grant calls for media outlets in the Western Balkans and Visegrad countries.
 Grant funding for audience-engaged journalism and content production.
@@ -86,10 +91,4 @@ Considering the emerging situation regarding the labor rights and the partner’
 Author Aleksandra Vrbica Posted on October 9, 2025 Categories Programmes Tags Kosovo
 Awarding grants to 15 journalists and media professionals, including 5 grants for women journalists and 5 grants for journalists from non-majority communities, that will investigate stories directly addressing disinformation.
 In cooperation with the Association of Journalists of Kosovo, awarding three Journalism Awards for best stories addressing disinformation and fact-checking.
-Author Aleksandra Vrbica Posted on October 9, 2025 October 20, 2025 Categories Programmes Tags Kosovo
-The Matra and Human Rights Fund
-The project addresses the lack of trust between communities, civil society, and law enforcement in northern Kosovo, and the systemic underrepresentation of women in security institutions. It fosters community engagement, strengthens gender inclusion, and promotes inclusive dialogues with the K-Serb community including women to ensure their concerns shape security policies. These issues, identified in Kosovo’s National Strategy on Gender Equality and European Commission reports (2023), undermine public safety, trust, and institutional resilience as well as enhance accountability and community-police relations.
-Author Aleksandra Vrbica Posted on October 7, 2025 December 30, 2025 Categories Programmes Tags Kosovo
-Through the development of the Social Audit program, BIRN and D+ aim to build the capacities of six local organizations and 120 community activists to identify, monitor, and advocate for the improvement of 16 projects funded by the Municipal Performance Grant, by applying the Social Audit methodology.
-Author Aleksandra Vrbica Posted on October 7, 2025 Categories Programmes Tags Kosovo
-World Bank through the International Bank for Reconstruction and Development (IBRD), acting as administrator of the State and Peace Building Multi…
+Author Aleksandra Vrbica Posted on October 9, 2025 October 20…

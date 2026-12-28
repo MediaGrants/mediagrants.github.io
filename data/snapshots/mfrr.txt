@@ -1,6 +1,6 @@
 SOURCE: Media Freedom Rapid Response
 URL: https://www.mfrr.eu/
-FETCHED: 2026-12-09T17:10:19.757Z
+FETCHED: 2026-12-28T12:06:08.800Z
 TITLE: Media Freedom Rapid Response
 
 === MAIN PAGE ===
@@ -27,6 +27,12 @@ Ukraine: MFRR condemns killing of TV producer Khrystyna Lysenko in Russian strik
 
 Recent updates
 
+16 December 2026
+Statements
+
+Georgia: Two years into crackdown, media freedom continues to deteriorate
+The partner of the Media Freedom Rapid Response (MFRR) consortium, International Press Institute (IPI), renews its alarm call over the continued deterioration of media freedom in Georgia as the ruling…
+
 30 November 2026
 Statements
 
@@ -37,13 +43,7 @@ Dear Members of the Austrian Government, Dear Members of the Austrian Parliament
 Articles
 
 SLAPPs in Bosnia and Herzegovina: a coalition is needed
-SLAPPs target journalists and civil society activists, while the legal framework offers no protection. A coalition to counter these lawsuits could produce the momentum needed for the adoption of the…
-
-19 November 2026
-Statements
-
-Ukraine: MFRR condemns killing of TV producer Khrystyna Lysenko in Russian strike in Odessa
-The undersigned partners of the Media Freedom Rapid Response (MFRR) jointly condemn the tragic killing of Ukrainian telev
+SLAPPs target journalists and civil society activists, while the legal framework offers no protection. A coalition to counter these lawsu
 
 --- relevant lines ---
 Led by European Centre for Press and Media Freedom and implemented with ARTICLE 19 Europe , European Federation of Journalists , International Press Institute , Free Press Unlimited and Osservatorio Balcani e Caucaso Transeuropa , the consortium monitors violations, supports journalists at risk and drives coordinated advocacy.

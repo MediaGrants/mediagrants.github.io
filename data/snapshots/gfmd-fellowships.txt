@@ -1,6 +1,6 @@
 SOURCE: GFMD — Fellowships archive
 URL: https://gfmd.info/type_fund/fellowship/feed/
-FETCHED: 2026-12-09T17:10:13.553Z
+FETCHED: 2026-12-28T12:06:04.383Z
 TITLE: (feed)
 
 === FEED ITEMS ===
@@ -176,7 +176,7 @@ Subscribe
 « Back to all Fundings RSF Berlin Fellowship Program
 Organisation: Reporters Without Borders
 
-Status: Open
+Status: Closed
 Type: Fellowship
 
 Theme: Freedom of expression
@@ -189,7 +189,7 @@ Target region: Global
 Application language: English
 Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for their annual fellowship program. The RSF Fellowship Program is designed to provide a safe space for journalists: Fellows will be able to take time off from their daily obligations and recover from their difficult working conditions, whilst learning new skills to better protect themselves by taking part in comprehensive safety trainings program on digital security.
 Eligibility
-Fellows should demonstrate a st
+Fellows should demonstrate a 
 
 === https://gfmd.info/fundings/the-gordon-n-fisher-journalists-for-human-rights-fellowship/ ===
 Support journalism GFMD IMPACT

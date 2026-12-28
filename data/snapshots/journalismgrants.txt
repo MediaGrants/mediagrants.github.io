@@ -1,6 +1,6 @@
 SOURCE: Journalism Grants (EJC)
 URL: https://www.journalismgrants.org/
-FETCHED: 2026-12-09T17:10:18.637Z
+FETCHED: 2026-12-28T12:06:08.190Z
 TITLE: Journalism Grants - programme | EJC.net
 
 === MAIN PAGE ===

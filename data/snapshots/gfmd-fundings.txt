@@ -1,9 +1,18 @@
 SOURCE: GFMD — Funding opportunities
 URL: https://gfmd.info/fundings/feed/
-FETCHED: 2026-12-09T17:10:13.047Z
+FETCHED: 2026-12-28T12:06:04.060Z
 TITLE: (feed)
 
 === FEED ITEMS ===
+IJ4EU launches €800,000 funding round for cross-border investigations
+Fri, 18 Dec 2026 16:24:44 +0000
+The Investigative Journalism for Europe (IJ4EU) fund has opened two new calls for proposals, offering around €800,000 in grants to support cross-border investigations of public interest. Around €600,000 is available through IJ4EU’s Investigation Support Scheme and €200,000 through its Freelancer Support Scheme. This is the second and final opportunity to apply for IJ4EU funding during the programme’s [ ]
+
+The post IJ4EU launches €800,000 funding round for cross-border investigations appeared first on GFMD .
+
+]]>
+https://gfmd.info/fundings/ij4eu-launches-e800000-funding-round-for-cross-border-investigations/
+
 Sustainable Media for Democracy (SM4D)
 Fri, 04 Dec 2026 16:22:48 +0000
 The Sustainable Media for Democracy Grant Program, launched by Journalismfund Europe alongside International Media Support and Reporters Without Borders, seeks to bolster a diverse and vibrant media landscape across Europe. The programme provides financial support to local, regional, community, and investigative media outlets that operate in news deserts or areas where media pluralism is under [ ]
@@ -30,15 +39,6 @@ The post Together in Purpose Open Call appeared first on GFMD .
 
 ]]>
 https://gfmd.info/fundings/together-in-purpose-open-call/
-
-RSF Berlin Fellowship Program
-Fri, 20 Nov 2026 12:29:52 +0000
-Eligibility: Journalists operating in dangerous areas Target region: Global Application language: English Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for their annual fellowship program. The RSF Fellowship Program is designed to provide a safe space for journalists: Fellows will be able to take time [ ]
-
-The post RSF Berlin Fellowship Program appeared first on GFMD .
-
-]]>
-https://gfmd.info/fundings/rsf-berlin-fellowship-program/
 
 Call for Proposals Media Freedom Rapid Response Mechanism (2027)
 Fri, 23 Oct 2026 13:40:01 +0000
@@ -111,6 +111,61 @@ The post Fund for Investigative Journalism grants appeared first on GFMD .
 
 ]]>
 https://gfmd.info/fundings/fund-for-investigative-journalism-grants-3/
+
+=== https://gfmd.info/fundings/ij4eu-launches-e800000-funding-round-for-cross-border-investigations/ ===
+Support journalism GFMD IMPACT
+Policy and Advocacy
+Briefings
+Tech and Journalism Mechanism
+Journalism Cloud Alliance
+
+Find Funding Funding Opportunities
+Fundraising Guide
+Funder Profiles
+
+GFMD community Our Members
+Engagement Opportunities
+Career Opportunities
+Events
+
+News
+About How to Join GFMD
+Who is Who
+Partner with us
+
+Subscribe
+
+« Back to all Fundings IJ4EU launches €800,000 funding round for cross-border investigations
+Organisation: Investigative Journalism for Europe (IJ4EU)
+
+Status: Open
+Type: Grant
+
+Theme: Investigative journalism
+
+Funding Size: Up to €50,000
+Deadline: 02/02/2027
+
+The Investigative Journalism for Europe (IJ4EU) fund has opened two new calls for proposals, offering around €800,000 in grants to support cross-border investigations of public interest. Around €600,000 is available through IJ4EU’s Investigation Support Scheme and €200,000 through its Freelancer Support Scheme. This is the second and final opportunity to apply for IJ4EU funding during the programme’s current cycle, which runs until the end of 2027 and is providing a total of €1.6 million in grants.
+IJ4EU’s two funding schemes meet different needs:
+The Investigation Support Scheme offers grants of
+
+--- relevant lines ---
+ up to €50,000 to cross-border journalistic teams of any composition who mainly need financing to carry out their investigations.
+The Freelancer Support Scheme offers grants of up to €20,000, together with bespoke mentoring, training and networking opportunities, to support predominantly freelance teams in delivering complex investigations and building lasting collaborative partnerships.
+Eligibility
+Both funding schemes are open to cross-border teams investigating topics of public interest.
+To qualify, teams must include journalists based in at least two eligible European countries. Eligibility is determined by residency rather than nationality.
+Freelancers can apply for both schemes
+All 27 EU member states are eligible, along with Albania, Bosnia and Herzegovina, Georgia, Iceland, Liechtenstein, Montenegro, North Macedonia, Norway, Serbia and Ukraine.
+Journalists based elsewhere in the world may also participate, provided their teams meet the core geographical eligibility requirements.
+IJ4EU welcomes proposals across all journalistic formats, including print, online, broadcast, documentary film, podcasting and multimedia storytelling. Investigations must be intended for publication by media outlets in at least two countries.
+How to apply
+Journalists interested in applying can take advantage of free guidance and training before the February deadline. Applications for both schemes must be submitted in English through IJ4EU’s secure online grants platform. Apply here .
+For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter
+Find Funding Funding Opportunities
+Fundraising Guide
+Funder Profiles
 
 === https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/ ===
 Support journalism GFMD IMPACT
@@ -265,60 +320,6 @@ Applicants must also have the organizational capacity and financial and operatio
 Interested organizations must register by January 14, 2027, at 5:00 pm U.S. Central Time , to submit an application. Complete applications must be submitted by February 9, 2027, at 5:00 pm U.S. Central Time.
 How to apply
 After registering, Applicants will receive a confirmation email and instructions for accessing the Application. Apply here .
-For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter
-Find Funding Funding Opportunities
-Fundraising Guide
-Funder Profiles
-
-=== https://gfmd.info/fundings/rsf-berlin-fellowship-program/ ===
-Support journalism GFMD IMPACT
-Policy and Advocacy
-Briefings
-Tech and Journalism Mechanism
-Journalism Cloud Alliance
-
-Find Funding Funding Opportunities
-Fundraising Guide
-Funder Profiles
-
-GFMD community Our Members
-Engagement Opportunities
-Career Opportunities
-Events
-
-News
-About How to Join GFMD
-Who is Who
-Partner with us
-
-Subscribe
-
-« Back to all Fundings RSF Berlin Fellowship Program
-Organisation: Reporters Without Borders
-
-Status: Open
-Type: Fellowship
-
-Theme: Freedom of expression
-
-Funding Size: N/A
-Deadline: 15/12/2026
-
-Eligibility: Journalists operating in dangerous areas
-Target region: Global
-Application language: English
-Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for their annual fellowship program. The RSF Fellowship Program is designed to provide a safe space for journalists: Fellows will be able to take time off from their daily obligations and recover from their difficult working conditions, whilst learning new skills to better protect themselves by taking part in comprehensive safety trainings program on digital security.
-Eligibility
-Fellows should demonstrate a st
-
---- relevant lines ---
-rong interest in developing an in-depth understanding of digital safety for journalists. However, a high level of existing proficiency in digital security is not required. The application is open to anyone who is familiar with using computers and smartphones.
-After completing the fellowship, participants are expected to return to their home region or country of residence (including third countries of permanent residence).
-The RSF Fellowship is open to applicants from any country who are at significant risk due to their journalistic work. However, applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes.
-How to apply
-To apply, candidates will be asked to address the following:
-Concrete ideas demonstrating how the fellowship will positively impact their current work situation.
-Please apply online from November 15th, 2026 until December 15th, 2026. Apply here .
 For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter
 Find Funding Funding Opportunities
 Fundraising Guide
