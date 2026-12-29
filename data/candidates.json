@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-27T04:12:30.372Z",
+  "generatedAt": "2026-12-29T04:10:38.169Z",
   "candidates": [
     {
       "name": "BBC Media Action",
@@ -138,8 +138,8 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-21",
-      "timesSeen": 23,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 24,
       "status": "new"
     },
     {
@@ -150,8 +150,8 @@
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-19",
-      "timesSeen": 15,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 16,
       "status": "new"
     },
     {
@@ -162,8 +162,8 @@
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-25",
-      "timesSeen": 15,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 16,
       "status": "new"
     },
     {
@@ -174,8 +174,8 @@
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-25",
-      "timesSeen": 8,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 9,
       "status": "new"
     },
     {
@@ -302,8 +302,8 @@
         "irf-ukraine"
       ],
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-27",
-      "timesSeen": 16,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 17,
       "status": "new"
     },
     {
@@ -315,8 +315,8 @@
         "thefix"
       ],
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-20",
-      "timesSeen": 14,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 15,
       "status": "new"
     },
     {
@@ -404,8 +404,8 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-12-21",
-      "timesSeen": 17,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 18,
       "status": "new",
       "evidence": "Re-seen today via the GFMD funding feed (Gordon N. Fisher / JHR Fellowship listing)."
     },
@@ -500,8 +500,8 @@
         "ijnet-opportunities"
       ],
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-26",
-      "timesSeen": 38,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 39,
       "status": "new"
     },
     {
@@ -1604,8 +1604,8 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-11",
-      "timesSeen": 30,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 31,
       "status": "new"
     },
     {
@@ -1618,8 +1618,8 @@
         "gijn-grants"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-11-12",
-      "timesSeen": 26,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 27,
       "status": "new"
     },
     {
@@ -1720,8 +1720,8 @@
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-10",
-      "timesSeen": 7,
+      "lastSeen": "2026-12-29",
+      "timesSeen": 8,
       "status": "new"
     },
     {
