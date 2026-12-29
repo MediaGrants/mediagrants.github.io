@@ -1,123 +1,74 @@
 {
-  "generatedAt": "2026-12-28T12:06:12.668Z",
+  "generatedAt": "2026-12-29T11:28:36.477Z",
   "captured": {
-    "ejc-funding": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 1684,
+    "dw-akademie": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 1232,
+      "pages": 4
+    },
+    "mdif": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 1438,
+      "pages": 4
+    },
+    "n-ost": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 2614,
       "pages": 5
     },
-    "fij": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 3194,
-      "pages": 5
-    },
-    "gfmd-fellowships": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 3017,
-      "pages": 13
-    },
-    "gfmd-fundings": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 4700,
-      "pages": 11
-    },
-    "ij4eu": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 1283,
+    "oak-foundation": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 1070,
       "pages": 3
     },
-    "ijnet-opportunities": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 4197,
-      "pages": 11
-    },
-    "iwmf": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 1920,
-      "pages": 5
-    },
-    "journalismfund": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 2270,
-      "pages": 5
-    },
-    "pulitzer-center": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 2432,
-      "pages": 15
-    },
-    "birn": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 851,
+    "sembramedia": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 250,
       "pages": 1
     },
-    "ec-journalism-partnerships": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 2983,
+    "sigrid-rausing": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 1617,
       "pages": 5
     },
-    "ecpmf": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 3866,
-      "pages": 9
+    "thomson-reuters-foundation": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 970,
+      "pages": 3
     },
-    "eu-funding-portal": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 67,
+    "arij": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 2480,
+      "pages": 5
+    },
+    "balkan-trust": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 1490,
+      "pages": 5
+    },
+    "code-for-africa": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 19,
+      "pages": 1
+    },
+    "erste-stiftung": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 894,
+      "pages": 3
+    },
+    "visegrad-fund": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 2142,
+      "pages": 5
+    },
+    "wole-soyinka-centre": {
+      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "words": 751,
       "pages": 2
-    },
-    "free-press-unlimited": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 961,
-      "pages": 3
-    },
-    "irex": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 873,
-      "pages": 3
-    },
-    "journalismfund-scholarships": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 2145,
-      "pages": 5
-    },
-    "journalismgrants": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 2130,
-      "pages": 5
-    },
-    "jx-fund": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 867,
-      "pages": 1
-    },
-    "mfrr": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 239,
-      "pages": 1
-    },
-    "ned": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 2262,
-      "pages": 5
-    },
-    "western-balkans-fund": {
-      "fetchedAt": "2026-12-28T12:06:12.668Z",
-      "words": 4558,
-      "pages": 8
     }
   },
   "failed": {
-    "earth-journalism": "HTTP 403",
-    "gijn-grants": "HTTP 403",
-    "civitates": "HTTP 404",
-    "eed": "HTTP 404",
-    "fritt-ord": "HTTP 404",
-    "icfj": "HTTP 404",
-    "one-world-media": "HTTP 520",
-    "osf": "HTTP 404",
-    "rory-peck": "fetch failed",
-    "unesco-gmdf": "HTTP 404",
-    "unesco-ipdc": "fetch failed"
+    "luminate": "HTTP 500",
+    "occrp": "HTTP 404"
   }
 }

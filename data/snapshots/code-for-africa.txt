@@ -1,6 +1,6 @@
 SOURCE: Code for Africa
 URL: https://codeforafrica.org/
-FETCHED: 2026-11-02T11:33:01.298Z
+FETCHED: 2026-12-29T11:28:17.444Z
 TITLE: Code for Africa
 
 === MAIN PAGE ===

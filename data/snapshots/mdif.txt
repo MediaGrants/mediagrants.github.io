@@ -1,6 +1,6 @@
 SOURCE: Media Development Investment Fund
 URL: https://www.mdif.org/
-FETCHED: 2026-12-13T18:12:16.169Z
+FETCHED: 2026-12-29T11:28:15.505Z
 TITLE: Media Development Investment Fund
 
 === MAIN PAGE ===
@@ -75,11 +75,11 @@ $106 million
 of surveyed clients said MDIF’s funding or support led to changes in how they operate or perform
 Some of our funders and investors
 More funders & investors
+Ten ideas for independent media to carry into 2027
+15 December 2026
+Ten lessons for independent media drawn from 2026 successes MDIF staff picked across eight countries.
+15 December 2026
 8 December 2026
-20 October 2026
-Media Development Investment Fund (MDIF) has invested in La No Ficción, the Bogotá-based podcast production company, its fourth investment in Colombia.
-MDIF update MDIF Western Balkans Fund
-2 October 2026
 Apply for financing
 
 === https://www.mdif.org/apply-for-financing/ ===
@@ -219,20 +219,19 @@ Funds marked “currently open to investors” are taking new investment. If you
 
 See how to invest or fund our work
 
-MDIF General Fund
+MDIF PRI Fund
 
-MDIF s original evergreen fund provides debt and equity financing to businesses worldwide. Since 1996, it has invested more than $100 million in businesses across 40 countries.
-
-Currently open to investors
+The original fund of the MDIF, providing debt and equity financing to businesses worldwide. As an evergreen fund with no fixed end date, it reinvests repayments and returns in new businesses.
 
 Pluralis B.V.
 
-Pluralis invests in independent media in Central and Eastern Europe, combining blended capital and strategic support to strengthen media plurali
+Pluralis invests in independent media companies in Central and Eastern Europe, combining blended capital and strategic support to strengthen media plurality. It i
 
 --- relevant lines ---
-ty. Backed by European media companies, foundations and impact investors, it partnered with GLS Bank in 2023 to issue Europe s first impact bond for media plurality.
+s managed by MDIF. Its shareholders and investors are European media companies, democracy-supporting foundations and impact investors, including the King Baudouin Foundation, Mediahuis, Tinius Trust, Oak Foundation, ERSTE Foundation and the Soros Economic Development Fund. Pluralis has also raised capital through Europe’s first impact bond for media plurality, issued with GLS Bank. Pluralis B.V. is registered in the Netherlands.
 MDIF Western Balkans Fund
-MDIF Western Balkans Fund invests across Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia. Through investment and strategic support, it backs innovative startups, growing media businesses undergoing digital transformation and outlets at risk of capture.
+MDIF Western Balkans Fund invests in independent media and information companies in Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia. Through its Amplify component, it also offers hands-on coaching, strategic business support and innovation funding to help early-stage ventures in the region test new business models, overcome barriers to growth and prepare for investment.
+MDIF Ventures is a global early-stage equity fund of MDIF. It takes shares in young and growing media and information businesses, often as their first institutional investor.
 Our closed funds include the Emerging Media Opportunity Fund (EMOF), a private equity fund linking MDIF’s full carry to social impact; MDIF Media Finance (MMF), a blended loan fund backed by a 55% first-loss guarantee from the Swedish International Development Cooperation Agency (Sida).
 Other past initiatives included listing the first impact bond for press freedom on the Zurich Stock Exchange and launching Free Press Investment Notes, which allowed US investors to invest in MDIF from as little as $1,000.
 Apply for financing
@@ -312,106 +311,4 @@ I
 mpact Fund Denmark
 MDIF is committed to transparency and sustainability. Read our Funding Policy and SFDR Compliance Statement .
 Investment & funding opportunities
-Apply for financing
-
-=== https://www.mdif.org/news/category/mdif-western-balkans-fund/ ===
-Skip to main content
-
-Show navigation
-
-Close menu
-
-Apply for financing
-
-Invest in MDIF
-
-Search
-
-Search…
-
-Our work Open submenu
-
-Our approach
-
-Where we work
-
-Who we invest in
-
-Funds
-
-Initiatives programs
-
-About us Open submenu
-
-Mission, values policies
-
-Funders impact investors
-
-Team board
-
-Careers
-
-Contact us
-
-Impact Open submenu
-
-Track record
-
-Our impact
-
-Annual reports
-
-News
-
-Search
-
-Search…
-
-Category: MDIF Western Balkans Fund
-
-MDIF Invests in Turnkey, home of Serbia s longest-running business podcast
-
-MDIF update MDIF Western Balkans Fund
-
-2 October 2026
-
-MDIF has taken a minority equity stake in Turnkey, the Serbian digital media, consulting and production company behind Pojačalo, backing
-
-Read more
-
-Without reliable information, there is no sustainable society Jelena Milosevic
-
-MDIF Western Balkans Fund
-
-25 September 2026
-
-MDIF s Program Director for Southeast Europe, Jelena Milosevic, was interviewed by Lideri održivosti (Leaders of Sustainability), a Montenegrin magazine published
-
-Read more
-
-Re-imagining civic-participation: Interview with City&Me Founder Branko Krsmanović
-
-MDIF clients MDIF update MDIF Western Balkans Fund
-
-9 December 2025
-
-Imagine this. A park in your ne
-
---- relevant lines ---
-Western Balkans Fund invests in women’s platform Fempower
-MDIF update MDIF Western Balkans Fund
-14 November 2025
-MDIF Western Balkans Fund has invested in Fempower, a Serbia-based community and media platform created to help women gain financial
-MDIF Western Balkans Fund makes its first investment in civic-tech platform City&Me
-MDIF clients MDIF update MDIF Western Balkans Fund
-4 April 2025
-MDIF has made its first investment from the MDIF Western Balkans Fund in Niš-based civic-tech company City&Me. The platform incentivizes
-MDIF Western Balkans Fund closes first call: 47 applications for media ventures
-MDIF update MDIF Western Balkans Fund
-20 May 2024
-MDIF Western Balkans Fund has closed its first call for applications for media along the early-stage spectrum after attracting a
-MDIF Western Balkans Fund launched and call for applications opened
-MDIF update MDIF Western Balkans Fund
-19 March 2024
-MDIF has launched MDIF Western Balkans Fund, a strategic initiative using investment and media advisory services to foster growth and
 Apply for financing

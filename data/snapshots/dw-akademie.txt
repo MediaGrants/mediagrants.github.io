@@ -1,6 +1,6 @@
 SOURCE: DW Akademie
 URL: https://www.dw.com/en/dw-akademie/s-9519
-FETCHED: 2026-10-18T08:14:07.525Z
+FETCHED: 2026-12-29T11:28:16.083Z
 TITLE: DW Akademie s Homepage
 
 === MAIN PAGE ===
@@ -50,21 +50,26 @@ Russian Русский
 Arabic العربية
 
 Home
-Navigating the West Bank s roads and news
-In Jenin, Ahmad Frehat bases his daily decisions on safe navigation - both while driving, and in responding to the news
+Ukrainian media brace for another winter of war
+What do newsrooms in Ukraine need to get through another war winter?
 
 Skip next section Updates Updates
-DW Traineeship 2028-2029: Applications open
-The application phase for the 2028-2029 DW traineeship has started.
+MIL Perspectives from Lebanon, Yemen and the Palestinian Territories
+When MIL Becomes Survival: MENA Perspectives
 
-How could AI be regulated to protect journalism?
-A guide to AI governance, digital sovereignty and fair compensation.
+What is journalism worth? Maybe we re only telling half the story
+From striking figures to real-world stories, the evidence makes a powerful case for independent journalism.
 
-Reporting responsibly on trafficking for forced scamming
-DW Akademie trains reporters to cover online fraud and migrants in South-East Asia who 
+One Cambodia: Empowering youth voices through audio-storytelling
+The One Cambodia podcast trains creators in the podcasting craft a
 
 --- relevant lines ---
-Conference: Media Innovation Forum 2026 in Montenegro
+TanitBot wins 9th annual MEDIA LOVES TECH award
+This year s competition attracted 85 applications, which eventually narrowed down to six finalists.
+Legal fund: Helping journalists in Ghana fight for their rights
+A new legal support fund helps cover the costs of defending the rights of investigative journalists.
+Live Q&A session on how to apply for the IMS program
+Join our webinar on January 14, 2027, to get practical tips for putting together a strong application!
 © 2026 Deutsche Welle
 
 === https://akademie.dw.com/en/opportunities-and-tenders/s-61049994 ===
@@ -117,19 +122,24 @@ Opportunities and Tenders
 DW Akademie s current opportunities and invitations for tenders.
 
 Skip next section Updates Updates
-Consultancy: constructive dialogue to strengthen local journalism
-DW Akademie seeks a consultant to design and implement dialogue formats with audiences in Guatemala City.
+Morocco: Podcasting trainer (f/m/d)
+Design, prepare and deliver a mentoring program, primarily around podcast production!
 
-Strategic consulting for Suspilne s production and tech departments
-External consultation services for Ukraine s public broadcaster s production and technology departments.
+Ghana: Trainers for content production for social media platforms
 
-DW Traineeship 2028-2029: Applications open
-The application phase for the 2028-2029 DW traineeship has st
+DW Akademie is looking for two trainers to design and co-facilitate a five-day workshop in Accra, Ghana.
+
+Apply now: International Media Studies at DW Akademie
+Applications for DW Akademie’s master s program International Media Studies (IMS) are now open.
+
+Live 
 
 --- relevant lines ---
+Q&A session on how to apply for the IMS program
+Join our webinar on January 14, 2027, to get practical tips for putting together a strong application!
 © 2026 Deutsche Welle
 
-=== https://akademie.dw.com/en/reporting-responsibly-on-trafficking-for-forced-scamming/a-79565023 ===
+=== https://akademie.dw.com/en/legal-fund-helping-journalists-in-ghana-fight-for-their-rights/a-80167889 ===
 Skip to content
 Skip to search
 Skip to main menu
@@ -175,18 +185,24 @@ French Français
 Russian Русский
 Arabic العربية
 
-Reporting responsibly on trafficking for forced scamming
-Elizabeth Zach
-October 6, 2026
-How to cover a "wicked problem": Helping media cover online fraud and migrants in South-East Asia who have been forced into slavery. DW Akademie trains reporters to cover the topic safely and with nuance.
-Image: Philip Dulian/dpa/picture alliance In this interview, Cynthia Veliko, acting Regional Director at the UN Human Rights Regional Office for Asia and the Pacific , and Andrea Marshall, DW Akademie’s Director of the Displacement and Dialogue Asia Program, explain scam trafficking i
+Legal fund: Helping journalists in Ghana fight for their rights
+Nina Molter
+December 11, 2026
+Investigative journalists in Ghana face threats, scrutiny and lawsuits aimed at silencing them. A new legal fund helps cover the costs of defending their rights and sends a strong message of support: "We have your back."
+Copy link
+The first cohort of trainees came together in Accra alongside editors and media managers from across southern Ghana Image: MFWA/ Michael Oparta Kofi Sackitey Daniel Kwame Ampofo Adjei, Ph.D., works as program manager, Media for Democracy and Good Govern
 
 --- relevant lines ---
-n Asia, why migrants and refugees are particularly affected and what media can do to raise awareness.
-Meanwhile, the perpetrators generate staggering profits, estimated at around $64 billion every year.
-Andrea, your team focuses on migrants and refugees. What makes these groups particularly vulnerable to recruitment by criminal operations?
-The “Navigating Narratives on Migration and Scam Trafficking” workshop, led by Iqbal Fatkhi, is taking place October 6-8 in Bangkok, Thailand. The training is part of DW Akademie’s “Displacement and Dialogue Asia” program, funded by the German Federal Ministry for Economic Cooperation and Development (BMZ).
-© 2026 Deutsche Welle
+ance at the Media Foundation for West Africa (MFWA). The foundation recently launched a legal support fund in partnership with DW Akademie, funded by the European Union. DW Akademie spoke to him about the aim of the program, who can apply and strategic efforts beyond the fund.
+DW Akademie: Why was there a need to establish a legal support fund for journalists in Ghana?
+Daniel Kwame Ampofo Adjei: Recently we have seen a lot of cases against journalists. Judicial intimidation – arrests, criminal investigations and civil defamation suits – have been quite rampant. In fact, our own investigative journalism project, The Fourth Estate has not been an exception. As I speak to you (November 18, 2026), we are in court for a judgement on a defamation suit that was filed last year.
+Daniel Kwame Ampofo Adjei, Ph.D., says the fund provides vital support for investigative journalists, reassuring them that they do not have to face legal challenges alone Image: MFWA/Enoch Sam Does this impact young people entering the profession?
+We have a fellowship program called Next Generation Investigative Journalism where we recruit emerging young career journalists and introduce them to investigative journalism. Over the years, we have observed that the interest in investigative journalism is gradually dwindling. This is one of our headaches as an institution because we believe a lack of investigative journalism has serious consequences for us as a country.
+What is the aim of the legal support fund and the message you want to send?
+We want to motivate journalists and give them reassurance. Most of them don t have the resources to fight cases in court. The aim of the fund is not to promote careless journalism, but to give journalists the assurance that there is a backbone. The fear of lawsuits can be a barrier, and we want to remove this barrier and for them to be confident and bold in their work. You can always come to us and we will help. Just like Liverpool football fans, with the MFWA, you never walk alone.
+Legal Support Fund
+Overall amount of the fund: around €40,000 or 544,000 Ghana Cedi
+Provides legal assistance to eligible journalists and media practitioners in Ghana who face litigation, judicial harassment or other legal threats arising directly from legitimate professional jou…
 
 === https://akademie.dw.com/en/space-for-freedom-voices-from-exile/s-63925874 ===
 Skip to content
@@ -235,6 +251,8 @@ Russian Русский
 Arabic العربية
 
 Space for Freedom: Voices from Exile
+DW Akademie is part of the Hannah Arendt Initiative to support media professionals in exile.
+
 Skip next section Updates Updates
 "If you don’t support exile media, it will disappear"
 Ivan Kolpakov, editor-in-chief of Russia s largest independent media Meduza, discusses covering the country in exile.
@@ -243,9 +261,7 @@ Nicaraguan exiles and the emotional value of objects
 A Nicaraguan journalist in exile narrates the emotional value of objetcs as a symbol of resilience and hope.
 
 Journalism in exile from Costa Rica: Lucía Pineda Ubau
-Journalist Lucía Pineda Ubau from Nicaragua talks about her work in exile.
-
-New platform is a lifeline for journalis
+Journalist Lucía Pined
 
 --- relevant lines ---
 © 2026 Deutsche Welle

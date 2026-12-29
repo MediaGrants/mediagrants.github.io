@@ -1,6 +1,6 @@
 SOURCE: SembraMedia
 URL: https://www.sembramedia.org/
-FETCHED: 2026-12-13T18:12:16.722Z
+FETCHED: 2026-12-29T11:28:16.438Z
 TITLE: Impulsamos el éxito de emprendedores de medios digitales SembraMedia - SEMBRAMEDIA
 
 === MAIN PAGE ===
@@ -24,7 +24,7 @@ Donaciones
 
 Reportes anuales
 
-Nuestro boletín SembraMedia
+Nuestro boletín
 
 Carreras
 
@@ -98,7 +98,7 @@ Donaciones
 
 Reportes anuales
 
-Nuestro boletín SembraMedia
+Nuestro boletín
 
 Carreras
 
@@ -143,6 +143,9 @@ Eventos
 Investigaciones
 
 Reportes
+
+Directorios de medios
+
 
 --- relevant lines ---
 Celebrando 11 años de trabajo junto a medios digitales independientes, compartimos los resultados, aprendizajes e impacto del período 2025-2026.
