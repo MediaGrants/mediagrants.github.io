@@ -1,6 +1,6 @@
 SOURCE: ARIJ — Arab Reporters for Investigative Journalism
 URL: https://arij.net/
-FETCHED: 2026-12-29T11:28:17.510Z
+FETCHED: 2026-12-30T11:04:32.169Z
 TITLE: "إعلاميون من أجل صحافة استقصائية عربية (أريج)"
 
 === MAIN PAGE ===

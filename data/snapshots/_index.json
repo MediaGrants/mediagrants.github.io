@@ -1,74 +1,33 @@
 {
-  "generatedAt": "2026-12-29T11:28:36.477Z",
+  "generatedAt": "2026-12-30T11:04:46.226Z",
   "captured": {
-    "dw-akademie": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
-      "words": 1232,
-      "pages": 4
-    },
-    "mdif": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
-      "words": 1438,
-      "pages": 4
-    },
-    "n-ost": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
-      "words": 2614,
-      "pages": 5
-    },
-    "oak-foundation": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
-      "words": 1070,
-      "pages": 3
-    },
-    "sembramedia": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
-      "words": 250,
-      "pages": 1
-    },
-    "sigrid-rausing": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
-      "words": 1617,
-      "pages": 5
-    },
-    "thomson-reuters-foundation": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
-      "words": 970,
-      "pages": 3
-    },
     "arij": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "fetchedAt": "2026-12-30T11:04:46.226Z",
       "words": 2480,
       "pages": 5
     },
-    "balkan-trust": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
-      "words": 1490,
-      "pages": 5
-    },
     "code-for-africa": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "fetchedAt": "2026-12-30T11:04:46.226Z",
       "words": 19,
       "pages": 1
     },
     "erste-stiftung": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "fetchedAt": "2026-12-30T11:04:46.226Z",
       "words": 894,
       "pages": 3
     },
     "visegrad-fund": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "fetchedAt": "2026-12-30T11:04:46.226Z",
       "words": 2142,
       "pages": 5
     },
     "wole-soyinka-centre": {
-      "fetchedAt": "2026-12-29T11:28:36.477Z",
+      "fetchedAt": "2026-12-30T11:04:46.226Z",
       "words": 751,
       "pages": 2
     }
   },
   "failed": {
-    "luminate": "HTTP 500",
     "occrp": "HTTP 404"
   }
 }

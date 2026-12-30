@@ -1,6 +1,6 @@
 SOURCE: ERSTE Foundation
 URL: https://www.erstestiftung.org/en/
-FETCHED: 2026-12-29T11:28:18.821Z
+FETCHED: 2026-12-30T11:04:32.361Z
 TITLE: Homepage - ERSTE Foundation
 
 === MAIN PAGE ===

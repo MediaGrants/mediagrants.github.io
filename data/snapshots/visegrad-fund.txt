@@ -1,6 +1,6 @@
 SOURCE: International Visegrad Fund
 URL: https://www.visegradfund.org/apply/grants/
-FETCHED: 2026-12-29T11:28:18.950Z
+FETCHED: 2026-12-30T11:04:34.229Z
 TITLE: Grants | International Visegrad Fund
 
 === MAIN PAGE ===
