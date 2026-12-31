@@ -1,33 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:04:46.226Z",
-  "captured": {
-    "arij": {
-      "fetchedAt": "2026-12-30T11:04:46.226Z",
-      "words": 2480,
-      "pages": 5
-    },
-    "code-for-africa": {
-      "fetchedAt": "2026-12-30T11:04:46.226Z",
-      "words": 19,
-      "pages": 1
-    },
-    "erste-stiftung": {
-      "fetchedAt": "2026-12-30T11:04:46.226Z",
-      "words": 894,
-      "pages": 3
-    },
-    "visegrad-fund": {
-      "fetchedAt": "2026-12-30T11:04:46.226Z",
-      "words": 2142,
-      "pages": 5
-    },
-    "wole-soyinka-centre": {
-      "fetchedAt": "2026-12-30T11:04:46.226Z",
-      "words": 751,
-      "pages": 2
-    }
-  },
-  "failed": {
-    "occrp": "HTTP 404"
-  }
+  "generatedAt": "2026-12-31T11:24:59.100Z",
+  "captured": {},
+  "failed": {}
 }
