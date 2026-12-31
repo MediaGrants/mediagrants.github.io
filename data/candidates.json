@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2026-12-30T04:17:48.782Z",
+  "generatedAt": "2026-12-31T04:13:59.898Z",
   "candidates": [
     {
       "name": "BBC Media Action",
@@ -138,8 +138,8 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-18",
-      "lastSeen": "2026-12-29",
-      "timesSeen": 24,
+      "lastSeen": "2026-12-31",
+      "timesSeen": 25,
       "status": "new"
     },
     {
@@ -404,8 +404,8 @@
         "gfmd-fundings"
       ],
       "firstSeen": "2026-09-20",
-      "lastSeen": "2026-12-29",
-      "timesSeen": 18,
+      "lastSeen": "2026-12-31",
+      "timesSeen": 19,
       "status": "new",
       "evidence": "Re-seen today via the GFMD funding feed (Gordon N. Fisher / JHR Fellowship listing)."
     },
@@ -500,8 +500,8 @@
         "ijnet-opportunities"
       ],
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-29",
-      "timesSeen": 39,
+      "lastSeen": "2026-12-31",
+      "timesSeen": 40,
       "status": "new"
     },
     {
@@ -2214,11 +2214,12 @@
       "url": "https://ijp.org/",
       "why": "Runs the German-Northern European Journalists Fellowship (now added) and apparently other bilateral exchange programmes (an 'NL 2027' call was also seen); recurring annual exchange fellowships for European journalists.",
       "seenAt": [
-        "gfmd-fundings"
+        "gfmd-fundings",
+        "gfmd-fellowships"
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-10",
-      "timesSeen": 1,
+      "lastSeen": "2026-12-31",
+      "timesSeen": 2,
       "status": "new"
     },
     {
@@ -3056,8 +3057,8 @@
         "gfmd-fellowships"
       ],
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-11",
-      "timesSeen": 2,
+      "lastSeen": "2026-12-31",
+      "timesSeen": 3,
       "status": "new"
     },
     {
