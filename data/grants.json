@@ -8169,7 +8169,7 @@
       "lastVerified": "2026-12-31",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "New successor round to creative-europe-news-media-literacy (2026 edition, closed 11 Mar 2026). Found via WebSearch (EU funding database aggregators, a national funding portal, and an EU events listing all agree on 20 Jan 2027, 17:00 Brussels); today's creative-europe snapshot is only the generic Creative Europe landing page and does not carry call-fiche detail. Reconfirmed 2026-12-31 via WebSearch: multiple independent trackers (EUACC call listing, a Cyprus national funding portal, an EU events calendar) agree the call opened 22 Oct 2026 with a submission deadline of 20 Jan 2027, 17:00 Brussels time, and a total budget of EUR 3.5 million; opensAt added accordingly. Today's creative-europe snapshot (fetched 2026-12-16) remains the generic Creative Europe landing page with no call-fiche detail. Not confirmed on the funder's own page.",
+      "notes": "New successor round to creative-europe-news-media-literacy (2026 edition, closed 11 Mar 2026). Found via WebSearch (EU funding database aggregators, a national funding portal, and an EU events listing all agree on 20 Jan 2027, 17:00 Brussels); today's creative-europe snapshot is only the generic Creative Europe landing page and does not carry call-fiche detail. Reconfirmed 2026-12-31 via WebSearch: multiple independent trackers (EUACC call listing, a Cyprus national funding portal, an EU events calendar) agree the call opened 22 Oct 2026 with a submission deadline of 20 Jan 2027, 17:00 Brussels time, and a total budget of EUR 3.5 million; opensAt added accordingly. Today's creative-europe snapshot (fetched 2026-12-16) remains the generic Creative Europe landing page with no call-fiche detail. Not confirmed on the funder's own page. Merge-time cross-check 2027-01-01 (not a full re-verification of this entry): the EC funding-news-media-sector hub page (tracked separately as source ec-journalism-partnerships) showed 27 Jan 2027 for what its own non-English mirrors labelled as the same CREA-CROSS-2027-MEDIALITERACY call, conflicting with the 20 Jan 2027 date corroborated here by three independent trackers. Kept 20 Jan as the better-corroborated date (also matches gfmd-fundings aggregator reporting, now de-duplicated away); flagging for a human to check directly against the EU Funding & Tenders Portal topic page, since the 27 Jan figure may instead belong to the separate Media Freedom Rapid Response Mechanism (2027) call on the same EC hub page.",
       "topics": [
         "media-literacy",
         "disinformation"
@@ -14857,164 +14857,6 @@
       "notes": "Reconfirmed in today's gfmd-fundings snapshot (fetched 2026-12-09): deadline 28 Feb 2027, up to EUR 15,000, 32 eligible countries across Africa/Asia/Americas (specific list still not given on the pages read, so geoScope stays at broad region level). At least one project team member must have completed the AGILE Community Journalism Training before the grant agreement is signed; projects must run 1 Oct 2026-30 Sep 2027. Applications accepted in English or French. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
     },
     {
-      "id": "gfmd-fundings-media-freedom-rapid-response-mechanism-2027",
-      "funder": "European Commission (Creative Europe Programme)",
-      "programme": "Call for Proposals: Media Freedom Rapid Response Mechanism (2027)",
-      "summary": "An EU-funded call financing an independent, Europe-wide rapid response mechanism to monitor and support media freedom and journalist safety across the EU, Creative Europe participating countries and EU candidate countries. Funded activities include monitoring press-freedom violations and providing practical help to threatened journalists, such as legal support, shelter and logistical assistance.",
-      "url": "https://gfmd.info/fundings/call-for-proposals-media-freedom-rapid-response-mechanism-2027/",
-      "applyUrl": "https://gfmd.info/fundings/call-for-proposals-media-freedom-rapid-response-mechanism-2027/",
-      "applicantTypes": [
-        "organisation"
-      ],
-      "supportTypes": [
-        "project",
-        "legal",
-        "emergency"
-      ],
-      "topics": [
-        "press-freedom",
-        "journalist-safety",
-        "media-freedom"
-      ],
-      "track": "media",
-      "amount": {
-        "min": null,
-        "max": 3000000,
-        "currency": "EUR",
-        "note": "EUR 3,000,000 total call budget per GFMD's aggregator listing; maximum co-financing rate 90% of eligible costs."
-      },
-      "deadline": "2027-01-27",
-      "deadlineType": "fixed",
-      "opensAt": null,
-      "status": "open",
-      "geoScope": [
-        "europe-eu",
-        "europe-eu-candidate"
-      ],
-      "sourceId": "gfmd-fundings",
-      "lastVerified": "2027-01-01",
-      "confidence": "medium",
-      "provenance": "auto",
-      "notes": "Newly spotted via the stale gfmd-fundings aggregator snapshot (fetched 2026-12-09); not previously tracked. Open to consortia of at least 2 entities from at least 2 different eligible countries; submission via the EU Funding & Tenders Portal before 27 Jan 2027, paper applications not accepted. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
-    },
-    {
-      "id": "gfmd-fundings-cross-border-media-literacy-2027",
-      "funder": "European Commission (Creative Europe Programme)",
-      "programme": "Call for Proposals: Cross-border Media Literacy (2027)",
-      "summary": "A Creative Europe call funding innovative cross-border media-literacy projects to boost societal resilience against disinformation and information manipulation. Priority is given to initiatives able to reach a broad audience or underserved groups, with a particular focus on adults outside the education system.",
-      "url": "https://gfmd.info/fundings/call-for-proposals-cross-border-media-literacy-2027/",
-      "applyUrl": "https://gfmd.info/fundings/call-for-proposals-cross-border-media-literacy-2027/",
-      "applicantTypes": [
-        "organisation"
-      ],
-      "supportTypes": [
-        "project",
-        "training"
-      ],
-      "topics": [
-        "media-literacy",
-        "disinformation"
-      ],
-      "track": "media",
-      "amount": {
-        "min": null,
-        "max": 500000,
-        "currency": "EUR",
-        "note": "Maximum EUR 500,000 per project; total call budget EUR 3.5 million. Maximum co-financing rate 70% of eligible costs."
-      },
-      "deadline": "2027-01-20",
-      "deadlineType": "fixed",
-      "opensAt": null,
-      "status": "open",
-      "geoScope": [
-        "europe"
-      ],
-      "sourceId": "gfmd-fundings",
-      "lastVerified": "2027-01-01",
-      "confidence": "medium",
-      "provenance": "auto",
-      "notes": "Newly spotted via the stale gfmd-fundings aggregator snapshot (fetched 2026-12-09); not previously tracked. Open to consortia of at least 3 entities from at least 3 different countries participating in Creative Europe; submission via the EU Funding & Tenders Portal before 20 Jan 2027. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
-    },
-    {
-      "id": "gfmd-fundings-journalism-partnerships-collaborations-2027",
-      "funder": "European Commission (Creative Europe Programme)",
-      "programme": "Call for Proposals: Journalism Partnerships Collaborations (2027)",
-      "summary": "The 7th annual Creative Europe call supporting cross-border, collaborative proposals between European news media organisations focused on innovative business models and/or journalistic projects, intended to help European news media become more sustainable and resilient. Projects are expected to run 24 months and may include training, mentoring schemes and development of technical standards.",
-      "url": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-collaborations-2027/",
-      "applyUrl": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-collaborations-2027/",
-      "applicantTypes": [
-        "organisation"
-      ],
-      "supportTypes": [
-        "project",
-        "training",
-        "investment"
-      ],
-      "topics": [
-        "media-sustainability",
-        "collaboration",
-        "business-model"
-      ],
-      "track": "media",
-      "amount": {
-        "min": null,
-        "max": 2000000,
-        "currency": "EUR",
-        "note": "Maximum EUR 2 million per project; maximum co-financing rate 80% of eligible costs."
-      },
-      "deadline": "2027-02-04",
-      "deadlineType": "fixed",
-      "opensAt": null,
-      "status": "open",
-      "geoScope": [
-        "europe"
-      ],
-      "sourceId": "gfmd-fundings",
-      "lastVerified": "2027-01-01",
-      "confidence": "medium",
-      "provenance": "auto",
-      "notes": "Newly spotted via the stale gfmd-fundings aggregator snapshot (fetched 2026-12-09); not previously tracked. Natural persons are not eligible (except sole traders without separate legal personality); consortia should involve as many news media as possible. Submission via the EU Funding & Tenders Portal before 4 Feb 2027; results communicated summer 2027. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
-    },
-    {
-      "id": "gfmd-fundings-journalism-partnerships-pluralism-2027",
-      "funder": "European Commission (Creative Europe Programme)",
-      "programme": "Call for Proposals: Journalism Partnerships Pluralism (2027)",
-      "summary": "A Creative Europe call funding intermediary organisations that set up and distribute funding schemes to news media in sectors of particular relevance to democracy, such as local and regional media, community media, investigative journalism and public-interest news, focusing on areas with low provision of such news or strained media pluralism.",
-      "url": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-pluralism-2027/",
-      "applyUrl": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-pluralism-2027/",
-      "applicantTypes": [
-        "organisation"
-      ],
-      "supportTypes": [
-        "regranting",
-        "core"
-      ],
-      "topics": [
-        "media-pluralism",
-        "local-journalism",
-        "community-journalism"
-      ],
-      "track": "media",
-      "amount": {
-        "min": null,
-        "max": 2500000,
-        "currency": "EUR",
-        "note": "Maximum EUR 2.5 million; maximum co-financing rate 90% of eligible costs (grantees of the resulting fund should not be required to co-finance)."
-      },
-      "deadline": "2027-02-04",
-      "deadlineType": "fixed",
-      "opensAt": null,
-      "status": "open",
-      "geoScope": [
-        "europe-eu"
-      ],
-      "sourceId": "gfmd-fundings",
-      "lastVerified": "2027-01-01",
-      "confidence": "medium",
-      "provenance": "auto",
-      "notes": "Newly spotted via the stale gfmd-fundings aggregator snapshot (fetched 2026-12-09); not previously tracked. Open to single applicants or consortia including media associations, NGOs, universities, foundations etc; setting up a funding scheme for media organisations is compulsory. Submission via the EU Funding & Tenders Portal before 4 Feb 2027. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
-    },
-    {
       "id": "ejc-funding-journalism-science-alliance-2026",
       "funder": "European Journalism Centre (EJC)",
       "programme": "Journalism Science Alliance 2026 call",
@@ -16209,44 +16051,6 @@
       "confidence": "medium",
       "provenance": "auto",
       "notes": "New entry found 2026-12-30 via the 2026-12-29 n-ost.org snapshot: submission deadline 31 January 2027 at midnight CET; info session 15 December 2026; evaluation completed mid-February 2027; teams of 2 journalists from different eligible countries; a clear EU angle is mandatory. Not confirmed on the funder's own page (snapshot is not from today)."
-    },
-    {
-      "id": "ec-journalism-partnerships-media-literacy-2027",
-      "funder": "European Commission",
-      "programme": "Media Literacy (2027) (CREA-CROSS-2027-MEDIALITERACY)",
-      "summary": "A Creative Europe cross-sectoral call funding cross-border media-literacy projects, part of the Commission's 'citizen engagement and public sphere' category for the news media sector, alongside the Pan-European Reporting and IMREG-Cohesion calls on the same funding page. Applicants are expected to be consortia of organisations (following the pattern of the closely related 2024-2026 Cross-border Media Literacy calls), not individual journalists.",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/funding-news-media-sector",
-      "applyUrl": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-cross-border-media-literacy-projects",
-      "applicantTypes": [
-        "organisation"
-      ],
-      "supportTypes": [
-        "project"
-      ],
-      "topics": [
-        "media-literacy",
-        "disinformation"
-      ],
-      "track": "media",
-      "amount": {
-        "min": null,
-        "max": null,
-        "currency": "EUR",
-        "note": "A secondary mirror of the EU Funding & Tenders Portal (euacc.ai) gives a 2027 budget of EUR 3.5 million and a per-project cap around EUR 500,000, and a fundsforngos.org listing independently gives the same EUR 3.5 million figure; neither figure appears in the funder's own page text captured today, so left unconfirmed/null here per the no-inference rule."
-      },
-      "deadline": "2027-01-27",
-      "deadlineType": "fixed",
-      "opensAt": null,
-      "status": "open",
-      "geoScope": [
-        "europe-eu",
-        "europe-eu-candidate"
-      ],
-      "sourceId": "ec-journalism-partnerships",
-      "lastVerified": "2027-01-01",
-      "confidence": "medium",
-      "provenance": "auto",
-      "notes": "New entry found 2027-01-01: the funder's own funding-news-media-sector page (snapshot fetched 2026-12-28, today's evidence) lists 'Media Literacy (2027)' under the citizen-engagement/public-sphere category; its non-English mirrors on the SAME page/URL (Bulgarian 'Медийна грамотност (2027 г.)' and Spanish 'Alfabetización mediática (2027)') both verbatim-show 'Deadline: 27 January 2027' immediately under the heading, so that date is used here. CONFLICT FLAGGED: multiple independent secondary sources (euacc.ai's portal mirror, fundsforngos.org) instead give 20 January 2027 as the deadline for the same topic reference CREA-CROSS-2027-MEDIALITERACY; this discrepancy between the funder's own (mirrored) page text and secondary aggregators could not be resolved from the evidence read and should be human-checked against the EU Funding & Tenders Portal topic page directly. Budget/per-project-cap figures from aggregators (EUR 3.5m total, ~EUR 500k per project) are not independently confirmed on the funder's own page, so amount is left null. Not confirmed on the funder's own page."
     }
   ]
 }
