@@ -1,6 +1,6 @@
 SOURCE: Czech MFA — Transition Promotion Programme
 URL: https://mzv.gov.cz/jnp/en/foreign_relations/human_rights/transition_promotion_program/index.html
-FETCHED: 2026-12-17T10:17:38.200Z
+FETCHED: 2027-01-01T11:38:08.086Z
 TITLE: Transition Promotion Programme | Ministry of Foreign Affairs of the Czech Republic
 
 === MAIN PAGE ===
@@ -48,4 +48,4 @@ Human Rights Framework 2025
 25.01.2024 / 10:52
 25.01.2024 / 10:49
 25.01.2024 / 10:50
-December 2026
+January 2027

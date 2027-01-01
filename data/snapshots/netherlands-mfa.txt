@@ -1,6 +1,6 @@
 SOURCE: Netherlands MFA — human rights & media funds
 URL: https://www.government.nl/topics/grant-programmes
-FETCHED: 2026-10-21T08:47:12.928Z
+FETCHED: 2027-01-01T11:38:08.802Z
 TITLE: Grant programmes development cooperation | Government.nl
 
 === MAIN PAGE ===
@@ -57,7 +57,7 @@ Archive
 About this site
 Copyright
 
-Privacy
+Privacy declaration
 
 Cookies
 
@@ -232,7 +232,7 @@ Archive
 About this site
 Copyright
 
-Privacy
+Privacy declaration
 
 Cookies
 

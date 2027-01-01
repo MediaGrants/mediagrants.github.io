@@ -1,6 +1,6 @@
 SOURCE: Splice Media
 URL: https://www.splicemedia.com/
-FETCHED: 2026-12-17T10:17:36.948Z
+FETCHED: 2027-01-01T11:38:10.403Z
 TITLE: Splice: media viability consulting, coaching, community
 
 === MAIN PAGE ===

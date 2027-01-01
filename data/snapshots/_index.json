@@ -1,5 +1,67 @@
 {
-  "generatedAt": "2026-12-31T11:24:59.100Z",
-  "captured": {},
-  "failed": {}
+  "generatedAt": "2027-01-01T11:38:12.103Z",
+  "captured": {
+    "access-now": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 1605,
+      "pages": 4
+    },
+    "czech-transition": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 255,
+      "pages": 1
+    },
+    "digital-defenders": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 32,
+      "pages": 1
+    },
+    "hivos": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 1139,
+      "pages": 4
+    },
+    "netherlands-mfa": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 1770,
+      "pages": 5
+    },
+    "norad": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 1783,
+      "pages": 5
+    },
+    "prince-claus": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 2077,
+      "pages": 5
+    },
+    "reporters-respond": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 606,
+      "pages": 2
+    },
+    "robert-bosch": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 1590,
+      "pages": 3
+    },
+    "sida": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 532,
+      "pages": 2
+    },
+    "splice": {
+      "fetchedAt": "2027-01-01T11:38:12.103Z",
+      "words": 1545,
+      "pages": 3
+    }
+  },
+  "failed": {
+    "council-of-europe": "HTTP 403",
+    "judith-neilson": "HTTP 503",
+    "knight-wallace": "HTTP 403",
+    "konrad-adenauer": "HTTP 404",
+    "taz-panter": "HTTP 404"
+  }
 }

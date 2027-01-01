@@ -1,6 +1,6 @@
 SOURCE: Norad
 URL: https://www.norad.no/en/
-FETCHED: 2026-11-18T12:03:03.409Z
+FETCHED: 2027-01-01T11:38:09.120Z
 TITLE: Norad | Norad.no
 
 === MAIN PAGE ===
@@ -71,8 +71,12 @@ For partners: All the information you need for working with Norad, applying for 
 Calls for proposals and allocations
 Grants handbook
 Norad s Grant Scheme Rules
-Targeted Russian attacks have severely damaged Ukraine s energy supply. In 2026, Norway is providing Ukraine with a total of NOK 4.8 billion in support for electricity and heating.
+Seven highlights from from around the world in 2026
+War, conflict and crises have dominated the news in 2026. At the same time, there have been some positive developments around the world that are worth celebrating. As is tradition, Norad presents seven bright spots from the year that has passed.
 Norad is the Norwegian Agency for Development Cooperation. We are responsible for managing large parts of Norway’s development assistance to other countries. We manage funding, provide expert advice and monitor results to help ensure that Norwegian development policy makes a real difference for people, the environment and the climate. Norad works on behalf of the Ministry of Foreign Affairs and the Ministry of Climate and Environment.
+Call for proposals for civil society organisations in February 2027
+NOK 15 billion in civilian support for Ukraine in 2026
+Civilian support for Ukraine reached a new high in 2026. NOK 15 billion was disbursed through the Nansen Support Programme this year, compared with NOK 12.5 billion in 2025. Norway has never before provided so much development assistance to a single country.
 Total Norwegian aid in 2025
 The number of projects supported by Norwegian development aid in 2025
 Norwegian development aid s share of the Gross National Income (GNI) in 2025
@@ -153,6 +157,10 @@ Find current calls for proposals
 in civilian aid under the Nansen program from 2022 to 2025
 in civilian aid in 2025
 supported under the Nansen programme in 2025
+Published: 23.12.2026
+NOK 15 billion in civilian support for Ukraine in 2026
+Published: 16.12.2026
+Published: 01.12.2026
 Published: 16.11.2026
 Published: 11.11.2026
 Published: 22.10.2026
@@ -160,9 +168,6 @@ Published: 12.10.2026
 Published: 12.10.2026
 Published: 02.10.2026
 Published: 26.09.2026
-Published: 26.08.2026
-Published: 17.08.2026
-Published: 03.07.2026
 The Grants Portal
 
 === https://www.norad.no/en/for-partners/guides-and-tools/calls-for-proposals2/ ===
@@ -242,6 +247,8 @@ Updated 1/20/2025
 Calls for proposals
 Call for proposals for the Norwegian development programme to reduce plastic pollution and marine litter – Stage 2 (by invitation only)
 No current deadline
+May 2027
+Deadline: 5/4/2027
 The Grants Portal
 
 === https://www.norad.no/en/for-partners/guides-and-tools/grants-handbook/ ===

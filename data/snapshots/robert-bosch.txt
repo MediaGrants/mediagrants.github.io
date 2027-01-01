@@ -1,6 +1,6 @@
 SOURCE: Robert Bosch Stiftung
 URL: https://www.bosch-stiftung.de/en/funding
-FETCHED: 2026-12-17T10:17:38.336Z
+FETCHED: 2027-01-01T11:38:11.234Z
 TITLE: The Support We Offer | Robert Bosch Stiftung
 
 === MAIN PAGE ===
@@ -113,7 +113,7 @@ We welcome new ideas that align with our focus areas and funding principles. Lea
 Learn more about our funding process
 Funding
 Funding Areas
-©2026 Robert Bosch Stiftung GmbH
+©2027 Robert Bosch Stiftung GmbH
 
 === https://bosch-stiftung.de/en/career/application-process ===
 Skip to main content
