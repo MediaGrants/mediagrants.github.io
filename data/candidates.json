@@ -1,6 +1,6 @@
 {
   "_comment": "Funders spotted but not yet watched. Two ways in: the daily sweep meets a funder through an aggregator that is not in sources.json, and a weekly pass searches for newly launched funds. Nothing here reaches the site. A candidate becomes a source only when a person moves it into sources.json — an automated list that adds its own sources would eventually add a scam, and the only thing this site has is being trustworthy.",
-  "generatedAt": "2027-01-01T04:19:47.244Z",
+  "generatedAt": "2027-01-02T04:30:54.000Z",
   "candidates": [
     {
       "name": "BBC Media Action",
@@ -3514,8 +3514,8 @@
         "canada-fund-cfli"
       ],
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-30",
-      "timesSeen": 1,
+      "lastSeen": "2027-01-02",
+      "timesSeen": 2,
       "status": "new"
     }
   ]

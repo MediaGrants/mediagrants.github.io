@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:19:40.020Z",
+  "generatedAt": "2027-01-02T04:30:54.000Z",
   "grants": [
     {
       "id": "allianz-foundation-trustworthy-information-grants",
@@ -340,7 +340,7 @@
         "min": null,
         "max": 5000,
         "currency": "EUR",
-        "note": "Up to 4 grants, each capped at EUR 5,000."
+        "note": "Up to 4 grants, each capped at EUR 5,000 (indicative budget EUR 20,000)."
       },
       "deadline": "2026-07-01",
       "deadlineType": "fixed",
@@ -350,10 +350,10 @@
         "europe"
       ],
       "sourceId": "council-of-europe",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed via WebSearch, with the amount now found (up to 4 grants of up to EUR 5,000 each) — previously recorded as not stated. Deadline (1 Jul 2026) remains passed; kept closed/archived. No successor 2027 call found under the Journalists Matter campaign. CORRECTION: sources.json records this source's track as plain \"media\" (no track field), not \"adjacent\" — flagging this since this entry was queried under an assumption of an adjacent track that does not apply here. Not confirmed on the funder's own page. Reconfirmed 2026-12-18 via WebSearch (no snapshot for any source in this group is dated today; all confidence capped at medium); no material change found beyond what's noted above.",
+      "notes": "Closed; no successor 2027 call found under the Journalists Matter campaign. The campaign (2023-2027) lists a closing conference for November 2027, consistent with this being its final year rather than a year with a new grant round. A separate Council of Europe 'CSO Grant 2027' (DICS/Grant/2026/1, up to EUR 20,000 x3) was found but is a general civil-society/democratic-renewal call, not journalism-specific, and its deadline (2 Dec 2026) has already passed — not recorded as a programme here. Not confirmed on the funder's own page.",
       "topics": [
         "disinformation",
         "media-literacy",
@@ -1452,10 +1452,10 @@
         "asia"
       ],
       "sourceId": "judith-neilson",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Re-searched; jninstitute.org again not reachable in this session (no snapshot file exists for this source). No 2026/2027 grant-round announcement or change to the previously reported 2025 strategy shift (away from grants to major news organisations) found. Not confirmed on the funder's own page. Reconfirmed 2026-12-18 via WebSearch (no snapshot for any source in this group is dated today; all confidence capped at medium); no material change found beyond what's noted above.",
+      "notes": "jninstitute.org not reachable by automated fetch this run (HTTP 503, no snapshot). WebSearch found no 2026/2027 grant-round announcement or change to the institute's previously reported strategy shift away from grants to major news organisations. Not confirmed on the funder's own page.",
       "topics": [
         "public-interest"
       ]
@@ -1488,10 +1488,10 @@
         "AU"
       ],
       "sourceId": "judith-neilson",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Re-searched; no confirmation either way of a 2026/2027 round via walkleys.com. Kept closed. Not confirmed on the funder's own page. Reconfirmed 2026-12-18 via WebSearch (no snapshot for any source in this group is dated today; all confidence capped at medium); no material change found beyond what's noted above.",
+      "notes": "No confirmation either way of a 2026/2027 round via walkleys.com this run. Kept closed. Not confirmed on the funder's own page.",
       "topics": [
         "asia-reporting"
       ]
@@ -2429,10 +2429,10 @@
         "asia"
       ],
       "sourceId": "splice",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed via WebSearch: Splice co-founder Rishad Patel has stated Splice Media is NOT running Splice Beta 2026 as a grant programme at all — 'Splice Beta 2026: Fork It' (Chiang Mai, 7-9 Nov 2026) is now a community-run conference, not tied to the Beta Fund. The Beta Fund's own page still shows applications closed since April 2020, with no later round. Status stays closed; this looks increasingly like a discontinued programme rather than a dormant one. Not confirmed on the funder's own page. Reconfirmed 2026-12-18 via WebSearch (no snapshot for any source in this group is dated today; all confidence capped at medium); no material change found beyond what's noted above.",
+      "notes": "Snapshot of splicemedia.com/beta-fund (fetched 2027-01-01, yesterday) shows the page itself stating 'Applications are closed.' This corroborates the prior WebSearch finding that 'Splice Beta 2026: Fork It' is now run as a community conference, separate from the Beta Fund, which shows no sign of reopening. Not confirmed on the funder's own page.",
       "topics": [
         "media-innovation",
         "entrepreneurship"
@@ -4234,7 +4234,7 @@
         "RS"
       ],
       "sourceId": "eu-delegation-serbia",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. europa.rs could not be fetched directly; the 2026-12-20 snapshot again surfaced only generic homepage/WBIF boilerplate. Fresh WebSearch found a distinct new EU National Resource Centre for CSOs in Serbia call (EuropeAid/186165/DD/ACT/RS, ~EUR 4.1m, deadline 2026-10-05, now closed) under a 'Civil Society and Media 2026-2027' action fiche, but its eligible applicants are CSO consortia and 'media' names only the funding programme, not an eligibility criterion -- not a successor to this entry and not separately recorded (already in candidates.json). No independent 2026/2027-dated confirmation of this specific EUINFONET offer call found. Not confirmed on the funder's own page."
@@ -4273,7 +4273,7 @@
         "RS"
       ],
       "sourceId": "eu-delegation-serbia",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. Closed archive (deadline 31 Mar 2026; call reference EuropeAid/185600/DD/ACT/RS, 'Call 6'). No 'Call 7' or 2027 media-sector-specific successor found. Not confirmed on the funder's own page."
@@ -4312,7 +4312,7 @@
         "global"
       ],
       "sourceId": "canada-fund-cfli",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. international.gc.ca not directly fetchable. Fresh WebSearch of 2026 Ukraine, Jamaica and Philippines/Micronesia/Marshall Islands/Palau rounds again found no media/journalism thematic priority named. Confirmed Canada's 'Local Journalism Initiative' (Canadian Heritage, domestic program) is distinct from CFLI -- flagged separately as a candidate. Not confirmed on the funder's own page."
@@ -4354,7 +4354,7 @@
         "MK"
       ],
       "sourceId": "canada-fund-cfli",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. No 2027 successor round published for Serbia/Montenegro/North Macedonia. Not confirmed on the funder's own page."
@@ -4397,7 +4397,7 @@
         "VU"
       ],
       "sourceId": "canada-fund-cfli",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. No 2027 successor found. Not confirmed on the funder's own page."
@@ -4437,7 +4437,7 @@
         "BA"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. Closed archive; no successor round found. Not confirmed on the funder's own page."
@@ -4476,7 +4476,7 @@
         "JO"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. Closed archive; no successor round found. Not confirmed on the funder's own page."
@@ -4516,7 +4516,7 @@
         "MD"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. Closed archive; no successor round found. Not confirmed on the funder's own page."
@@ -4557,7 +4557,7 @@
         "PK"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. Closed archive; no successor round found. Not confirmed on the funder's own page."
@@ -4597,7 +4597,7 @@
         "ZW"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. Closed archive; no successor round found. Not confirmed on the funder's own page."
@@ -4638,7 +4638,7 @@
         "global"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change to this entry's own fields. Today's search surfaced DG CONNECT Creative Europe/digital-strategy.ec.europa.eu items (Media Freedom Rapid Response Mechanism 2027, Journalism Partnerships, Pan-European Reporting 2026) -- these belong to a different EU instrument already covered by separate sources (mfrr, ec-journalism-partnerships, creative-europe), not recorded here. No new country-level NDICI call with a named media lot found. Not confirmed on the funder's own page."
@@ -4677,7 +4677,7 @@
         "UA"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. Closed archive; concept notes were due 29 January 2026. No successor round found. Not confirmed on the funder's own page."
@@ -4720,7 +4720,7 @@
         "europe"
       ],
       "sourceId": "open-information-partnership",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "Unchanged. The 2026-12-20 snapshot (192 words) remains only the homepage with no grants/apply page or call text. No deadline, amount ceiling or application form found anywhere. Not confirmed on the funder's own page."
@@ -4757,7 +4757,7 @@
         "UA"
       ],
       "sourceId": "irf-ukraine",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "5th edition closed 20 April 2026. Contests listing shows only completed items, no 6th video-bloggers edition and no new media-specific round visible. Not confirmed on the funder's own page."
@@ -4797,7 +4797,7 @@
         "global"
       ],
       "sourceId": "open-tech-fund",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "Two-stage rolling process, scope, exclusions and award range unchanged; Surge and Sustain Fund and FOSS Sustainability Fund remain explicitly gated/not accepting applications and are not recorded here. Not confirmed on the funder's own page."
@@ -4835,7 +4835,7 @@
         "global"
       ],
       "sourceId": "open-tech-fund",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "Fund still presented as active with 'Apply Now'. A distinct CPJ/IWMF 'U.S. Journalist Rapid Response Fund' launched Feb 2026 is a separate, unrelated program, not this OTF fund. Not confirmed on the funder's own page."
@@ -5186,7 +5186,7 @@
         "PH"
       ],
       "sourceId": "eidhr-ncidi",
-      "lastVerified": "2026-12-30",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "No change. No successor to this call found (a separately-numbered 'Philippines 2026 Democracy and Human Rights Call for Proposals,' EuropeAid/185824/DD/ACT/PH, remains a different, non-media-lot call and is not recorded). Not confirmed on the funder's own page."
@@ -8206,10 +8206,10 @@
         "global"
       ],
       "sourceId": "knight-wallace",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "2027-28 cohort: international-applicant deadline was 1 December 2026, now passed. U.S.-applicant deadline is 1 February 2027 (see knight-wallace-fellowship-us). Site returns HTTP 403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
+      "notes": "2027-28 cohort: international-applicant deadline was 1 December 2026, now passed. U.S.-applicant deadline is 1 February 2027, still open (see knight-wallace-fellowship-us). Site still returns HTTP 403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
     },
     {
       "id": "knight-wallace-fellowship-us",
@@ -8243,10 +8243,10 @@
         "US"
       ],
       "sourceId": "knight-wallace",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "For the 2027-28 cohort, U.S.-applicant deadline is 1 February 2027 (consistent across multiple sources). Eight-month residential fellowship, Ann Arbor, Michigan; requires 5+ years of journalism experience. Site returns HTTP 403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
+      "notes": "For the 2027-28 cohort, U.S.-applicant deadline is 1 February 2027 (consistent across multiple sources), still open. Eight-month residential fellowship, Ann Arbor, Michigan; requires 5+ years of journalism experience. Site still returns HTTP 403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
     },
     {
       "id": "konrad-adenauer-fellowship-media-communication-asia",
@@ -8282,10 +8282,10 @@
         "asia-southeast"
       ],
       "sourceId": "konrad-adenauer",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Applicants must be 35 or under at the start of postgraduate study, have 2+ years' relevant work experience, and be fluent in English (C1+). No 2027 cycle found; last confirmed round's deadline (31 March 2026) has passed. Funder's own 'medien-europa-nordamerika' overview URL still 404s; no snapshot exists. Not confirmed on the funder's own page."
+      "notes": "Applicants must be 35 or under at the start of postgraduate study, have 2+ years' relevant work experience, and be fluent in English (C1+). No 2027 cycle found this run either; last confirmed round's deadline (31 March 2026) has passed. The funder's 'medien-europa-nordamerika' overview URL in sources.json still 404s; no snapshot exists. Not confirmed on the funder's own page."
     },
     {
       "id": "konrad-adenauer-journalism-scholarship-southeast-europe",
@@ -8328,10 +8328,10 @@
         "RS"
       ],
       "sourceId": "konrad-adenauer",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Last confirmed round's deadline was 10 June 2025 (for winter semester 2025/26); still no 2026 or 2027 cycle found despite repeated checks since November. Funder's own overview URL 404s; no snapshot exists. Applicants must show interest in social/political issues and alignment with KAS's democratic values. Not confirmed on the funder's own page."
+      "notes": "Last confirmed round's deadline was 10 June 2025 (for winter semester 2025/26); still no 2026 or 2027 cycle found despite repeated checks since November 2026. Funder's own overview URL 404s; no snapshot exists. Applicants must show interest in social/political issues and alignment with KAS's democratic values. Not confirmed on the funder's own page."
     },
     {
       "id": "taz-panter-daniel-haufler-stipendium",
@@ -8366,10 +8366,10 @@
         "DE"
       ],
       "sourceId": "taz-panter",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "2026 trip ran late September-mid October 2026; the 8 March 2026 application deadline has passed. No 2027 call published yet. taz.de returns HTTP 403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
+      "notes": "2026 trip ran late September-mid October 2026; the 8 March 2026 application deadline has passed. No 2027 call published yet despite a fresh WebSearch this run. taz.de returns HTTP 404/403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
     },
     {
       "id": "taz-panter-rest-resilience-fellowship",
@@ -8403,10 +8403,10 @@
         "global"
       ],
       "sourceId": "taz-panter",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "2027 round's deadline (6 December 2026, 23:59 CET) has now passed, confirmed via multiple aggregators; Berlin fellowship period runs 1 May-31 October 2027 for the two selected fellows. Previous round closed 2026-01-15. taz.de returns HTTP 403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
+      "notes": "2027 round's deadline (6 December 2026, 23:59 CET) has passed, confirmed via multiple aggregators; Berlin fellowship period runs 1 May-31 October 2027 for the two selected fellows. Previous round closed 2026-01-15. taz.de returns HTTP 404/403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
     },
     {
       "id": "taz-panter-volontariat",
@@ -8440,10 +8440,10 @@
         "DE"
       ],
       "sourceId": "taz-panter",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "The 2026 intake (deadline 18 Feb 2026) has already begun; no 2027 call found yet despite repeated checks since November. taz.de returns HTTP 403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
+      "notes": "The current two Volontariat places (Raweel Nasir and Marco Fründt) began November 2024 and are still serving their 18-month term; no 2027 call found yet despite repeated checks since November 2026. taz.de returns HTTP 404/403 to automated fetch; no snapshot exists. Not confirmed on the funder's own page."
     },
     {
       "id": "czech-transition-trans-programme",
@@ -8559,7 +8559,7 @@
         "global"
       ],
       "sourceId": "reporters-respond",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
       "notes": "Re-checked against the existing (2026-10-22) own-page snapshot of Free Press Unlimited's project page: text and mechanism unchanged — rolling applications via online form, contact reportersrespond@freepressunlimited.org. No cash amount stated. A distinct CPJ-led 'Journalist Rapid Response Fund (JRRF)' for US journalists exists but is a separate programme not tracked under this sourceId. Not confirmed on the funder's own page."
@@ -10140,10 +10140,10 @@
         "BE"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Collaborative investigative projects by Dutch- and French-speaking Belgian journalists, piloted with the King Baudouin Foundation (EUR 100,000 total pilot pot). Journalismfund Europe's own grants portal (grants.journalismfund.eu), captured in the 2026-12-09 snapshot of journalismfund.eu/grants, lists this programme's 'Next application deadline (CET)' as 25 March 2027, 13:00 CET -- a new round opening after the previous 15 Oct 2026 round closed. Note: journalismfund.eu's own dedicated Belgian Bridge page separately showed this deadline as 'TBC' per a same-day WebSearch cross-check, so there is a minor discrepancy between the funder's two own pages; the grants-portal date is used here as the more specific, dated figure. Reconfirmed 2026-12-11 against Journalismfund Europe's own grants page text (snapshot fetched 2026-12-09, not today); no material change found beyond this new deadline. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "Collaborative investigative projects by Dutch- and French-speaking Belgian journalists, piloted with the King Baudouin Foundation (EUR 100,000 total pilot pot). Journalismfund Europe's own grants portal (grants.journalismfund.eu), captured in the 2026-12-09 snapshot of journalismfund.eu/grants, lists this programme's 'Next application deadline (CET)' as 25 March 2027, 13:00 CET -- a new round opening after the previous 15 Oct 2026 round closed. Note: journalismfund.eu's own dedicated Belgian Bridge page separately showed this deadline as 'TBC' per a same-day WebSearch cross-check, so there is a minor discrepancy between the funder's two own pages; the grants-portal date is used here as the more specific, dated figure. Reconfirmed 2026-12-11 against Journalismfund Europe's own grants page text (snapshot fetched 2026-12-09, not today); no material change found beyond this new deadline. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): journalismfund.eu/grants (on-file snapshot, fetched 2026-12-28, not today) still states the next deadline as 25 March 2027, 13:00 CET; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-environmental-investigative-journalism",
@@ -10218,10 +10218,10 @@
         "europe"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Award-winning programme (running since 2009, expert-reviewed component since 2019) supporting cross-border teams of professional journalists and/or news outlets on original, in-depth investigations relevant to European audiences; over 700 investigations supported. Next deadline (7 January 2027, 13:00 CET) reconfirmed via WebSearch today across multiple secondary listings. Reconfirmed 2026-12-08 via WebSearch; no material change found. Reconfirmed 2026-12-11 against Journalismfund Europe's own grants page text (snapshot fetched 2026-12-09, not today); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "Award-winning programme (running since 2009, expert-reviewed component since 2019) supporting cross-border teams of professional journalists and/or news outlets on original, in-depth investigations relevant to European audiences; over 700 investigations supported. Next deadline (7 January 2027, 13:00 CET) reconfirmed via WebSearch today across multiple secondary listings. Reconfirmed 2026-12-08 via WebSearch; no material change found. Reconfirmed 2026-12-11 against Journalismfund Europe's own grants page text (snapshot fetched 2026-12-09, not today); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): journalismfund.eu/grants (on-file snapshot, fetched 2026-12-28, not today) still states the next deadline as 7 January 2027, 13:00 CET; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-invisible-life-grant-programme",
@@ -10256,10 +10256,10 @@
         "europe"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Part of Journalismfund's Environmental Investigative Journalism Grant programme, supported by Coefficient Giving; funds cross-border teams investigating farm-animal welfare (chickens, farmed fish and pigs especially encouraged) and related supply-chain/economic angles. No new information found via WebSearch today specifically on this sub-programme; deadline 14 Jan 2027 kept unchanged. Reconfirmed 2026-12-05. Reconfirmed 2026-12-08 via WebSearch; no material change found. Reconfirmed 2026-12-11 against Journalismfund Europe's own grants page text (snapshot fetched 2026-12-09, not today); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "Part of Journalismfund's Environmental Investigative Journalism Grant programme, supported by Coefficient Giving; funds cross-border teams investigating farm-animal welfare (chickens, farmed fish and pigs especially encouraged) and related supply-chain/economic angles. No new information found via WebSearch today specifically on this sub-programme; deadline 14 Jan 2027 kept unchanged. Reconfirmed 2026-12-05. Reconfirmed 2026-12-08 via WebSearch; no material change found. Reconfirmed 2026-12-11 against Journalismfund Europe's own grants page text (snapshot fetched 2026-12-09, not today); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): journalismfund.eu/grants (on-file snapshot, fetched 2026-12-28, not today) still states the next deadline as 14 January 2027, 13:00 CET; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-pascal-decroos-fund",
@@ -10294,10 +10294,10 @@
         "BE"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Journalismfund Europe's oldest grant programme (since 1999), subsidised by the Flemish Government, supporting investigative journalism in Dutch-language Belgian media. Deadline 21 January 2027 reconfirmed via WebSearch today; one secondary aggregator today separately cites an 11 February 2027 deadline alongside the 21 Jan date without clarifying which programme it belongs to -- flagged as an unresolved discrepancy, primary 21 Jan 2027 date kept. Reconfirmed 2026-12-08 via WebSearch; no material change found. Reconfirmed 2026-12-11 against Journalismfund Europe's own grants page text (snapshot fetched 2026-12-09, not today); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Resolved: 2027 has four rounds (21 Jan/22 Apr/5 Aug/14 Oct), budget EUR 270,000 total -> ~EUR 67,500/round; the 11 Feb 2027 date noted previously belongs to a different Journalismfund programme (Sustainable Media for Democracy), not a conflict. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "Journalismfund Europe's oldest grant programme (since 1999), subsidised by the Flemish Government, supporting investigative journalism in Dutch-language Belgian media. Deadline 21 January 2027 reconfirmed via WebSearch today; one secondary aggregator today separately cites an 11 February 2027 deadline alongside the 21 Jan date without clarifying which programme it belongs to -- flagged as an unresolved discrepancy, primary 21 Jan 2027 date kept. Reconfirmed 2026-12-08 via WebSearch; no material change found. Reconfirmed 2026-12-11 against Journalismfund Europe's own grants page text (snapshot fetched 2026-12-09, not today); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Resolved: 2027 has four rounds (21 Jan/22 Apr/5 Aug/14 Oct), budget EUR 270,000 total -> ~EUR 67,500/round; the 11 Feb 2027 date noted previously belongs to a different Journalismfund programme (Sustainable Media for Democracy), not a conflict. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): journalismfund.eu/grants (on-file snapshot, fetched 2026-12-28, not today) still states the next deadline as 21 January 2027, 13:00 CET; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "journalismfund-professional-development-environmental-journalism",
@@ -10371,10 +10371,10 @@
         "europe"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Cross-posted under GFMD's own listing as 'Sustainable Media for Democracy (SM4D)': run jointly by Journalismfund Europe, International Media Support and Reporters Without Borders, backed by the EU and the Limelight Foundation, running 2026-2028. Deadline 11 Feb 2027 reconfirmed via the gfmd-fundings snapshot (fetched 2026-12-09). Total funding size corrected to EUR 812,500 (see amount note). Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "Cross-posted under GFMD's own listing as 'Sustainable Media for Democracy (SM4D)': run jointly by Journalismfund Europe, International Media Support and Reporters Without Borders, backed by the EU and the Limelight Foundation, running 2026-2028. Deadline 11 Feb 2027 reconfirmed via the gfmd-fundings snapshot (fetched 2026-12-09). Total funding size corrected to EUR 812,500 (see amount note). Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot stale, fetched 2026-12-09); no new call or material change found. Reconfirmed 2026-12-20 via WebSearch (no same-day snapshot for this source); no material change found beyond what's noted above. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): journalismfund.eu/grants and the gfmd-fundings snapshot (both fetched 2026-12-28, not today) still state the deadline as 11 February 2027, 13:00 CET, EUR 812,500 total; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "ipi-global-ai-accelerator-for-media",
@@ -11272,10 +11272,10 @@
         "global"
       ],
       "sourceId": "fij",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open on a rolling basis to reporters/outlets who previously received an FIJ grant and published the resulting investigation; up to $2,500 for timely follow-up coverage. Reconfirmed 2026-12-30 via WebSearch; no change found. Reconfirmed 2026-12-31 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme description, amounts and the 29 Jan 2027 winter deadline (for Regular/Seed grants) unchanged. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme list, amounts and the 29 Jan 2027 winter deadline unchanged. Not confirmed on the funder's own page."
+      "notes": "Open on a rolling basis to reporters/outlets who previously received an FIJ grant and published the resulting investigation; up to $2,500 for timely follow-up coverage. Reconfirmed 2026-12-30 via WebSearch; no change found. Reconfirmed 2026-12-31 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme description, amounts and the 29 Jan 2027 winter deadline (for Regular/Seed grants) unchanged. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme list, amounts and the 29 Jan 2027 winter deadline unchanged. Checked again today (2027-01-02): fij.org/apply-for-a-grant (on-file snapshot, fetched 2026-12-28, not today) still describes Follow-up Grants as available on a rolling basis for timely coverage of prior FIJ-funded investigations; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "fij-regular-grants",
@@ -11311,10 +11311,10 @@
         "global"
       ],
       "sourceId": "fij",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reviewed three to four times a year; next (Winter) deadline 29 Jan 2027, corroborated again by multiple secondary sources. No change to amount or eligibility. Reconfirmed 2026-12-31 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme description, amounts and the 29 Jan 2027 winter deadline (for Regular/Seed grants) unchanged. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme list, amounts and the 29 Jan 2027 winter deadline unchanged. Not confirmed on the funder's own page."
+      "notes": "Reviewed three to four times a year; next (Winter) deadline 29 Jan 2027, corroborated again by multiple secondary sources. No change to amount or eligibility. Reconfirmed 2026-12-31 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme description, amounts and the 29 Jan 2027 winter deadline (for Regular/Seed grants) unchanged. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme list, amounts and the 29 Jan 2027 winter deadline unchanged. Checked again today (2027-01-02): fij.org/apply-for-a-grant (on-file snapshot, fetched 2026-12-28, not today) still states 'The next deadline is Friday, January 29, 2027'; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "fij-regular-grants-seed-alumni",
@@ -11349,10 +11349,10 @@
         "global"
       ],
       "sourceId": "fij",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Open only to past FIJ Seed-funding recipients; decisions in about two to four weeks. Reconfirmed 2026-12-30 via WebSearch; no material change found. Reconfirmed 2026-12-31 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme description, amounts and the 29 Jan 2027 winter deadline (for Regular/Seed grants) unchanged. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme list, amounts and the 29 Jan 2027 winter deadline unchanged. Not confirmed on the funder's own page."
+      "notes": "Open only to past FIJ Seed-funding recipients; decisions in about two to four weeks. Reconfirmed 2026-12-30 via WebSearch; no material change found. Reconfirmed 2026-12-31 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme description, amounts and the 29 Jan 2027 winter deadline (for Regular/Seed grants) unchanged. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme list, amounts and the 29 Jan 2027 winter deadline unchanged. Checked again today (2027-01-02): fij.org/apply-for-a-grant (on-file snapshot, fetched 2026-12-28, not today) still describes rolling review for previous Seed-funding recipients; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "fij-seed-grants",
@@ -11387,10 +11387,10 @@
         "global"
       ],
       "sourceId": "fij",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Small preliminary-reporting grants (open-records requests, initial trips) up to $2,500, sharing the same winter-cycle deadline as Regular Grants. Reconfirmed 2026-12-30 via WebSearch: 29 Jan 2027 deadline corroborated again; no material change found. Reconfirmed 2026-12-31 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme description, amounts and the 29 Jan 2027 winter deadline (for Regular/Seed grants) unchanged. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme list, amounts and the 29 Jan 2027 winter deadline unchanged. Not confirmed on the funder's own page."
+      "notes": "Small preliminary-reporting grants (open-records requests, initial trips) up to $2,500, sharing the same winter-cycle deadline as Regular Grants. Reconfirmed 2026-12-30 via WebSearch: 29 Jan 2027 deadline corroborated again; no material change found. Reconfirmed 2026-12-31 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme description, amounts and the 29 Jan 2027 winter deadline (for Regular/Seed grants) unchanged. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 against the on-file snapshot of fij.org/apply-for-a-grant (fetched 2026-12-28, not today); programme list, amounts and the 29 Jan 2027 winter deadline unchanged. Checked again today (2027-01-02): fij.org/apply-for-a-grant (on-file snapshot, fetched 2026-12-28, not today) still states the Seed funding deadline as Friday, January 29, 2027; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "earth-journalism-30x30-marine-protected-areas-workshop-2027",
@@ -13373,10 +13373,10 @@
         "global"
       ],
       "sourceId": "iwmf",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Grants of up to $3,500 for reporting projects or professional development, open to women and nonbinary journalists of all nationalities; named for the late journalist/author/educator Alicia 'Lisa' Cobb Shepard. Yesterday's snapshot (fetched 2026-12-03, not today) showed 'Applications for the 2027 fellowship are open through January 11, 2027.' No same-day confirmation obtained today; downgraded from high to medium since no snapshot of the funder's own page was fetched today. Reconfirmed 2026-12-08 via WebSearch; no material change found. Reconfirmed 2026-12-11 against IWMF's own programs page text (snapshot fetched 2026-12-09, not today); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-18 via WebSearch (no snapshot for any source in this group is dated today; all confidence capped at medium); no material change found beyond what's noted above. Reconfirmed 2026-12-19 via WebSearch; no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-20 via WebSearch; no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via WebSearch and the on-file snapshot (fetched 2026-12-09, not today); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via WebSearch and the on-file snapshot (fetched 2026-12-09, not today); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Not confirmed on the funder's own page. Reconfirmed 2026-12-31 via WebSearch and the stale snapshot (fetched 2026-12-28, not today; its dedicated page still reads 'Apply by January 11, 2027!' and 'Grants of up to $3,500', matching the current entry exactly); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of iwmf.org/programs (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "Grants of up to $3,500 for reporting projects or professional development, open to women and nonbinary journalists of all nationalities; named for the late journalist/author/educator Alicia 'Lisa' Cobb Shepard. Yesterday's snapshot (fetched 2026-12-03, not today) showed 'Applications for the 2027 fellowship are open through January 11, 2027.' No same-day confirmation obtained today; downgraded from high to medium since no snapshot of the funder's own page was fetched today. Reconfirmed 2026-12-08 via WebSearch; no material change found. Reconfirmed 2026-12-11 against IWMF's own programs page text (snapshot fetched 2026-12-09, not today); no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-18 via WebSearch (no snapshot for any source in this group is dated today; all confidence capped at medium); no material change found beyond what's noted above. Reconfirmed 2026-12-19 via WebSearch; no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-20 via WebSearch; no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via WebSearch and the on-file snapshot (fetched 2026-12-09, not today); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via WebSearch and the on-file snapshot (fetched 2026-12-09, not today); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Not confirmed on the funder's own page. Reconfirmed 2026-12-31 via WebSearch and the stale snapshot (fetched 2026-12-28, not today; its dedicated page still reads 'Apply by January 11, 2027!' and 'Grants of up to $3,500', matching the current entry exactly); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of iwmf.org/programs (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): iwmf.org/programs/alicia-c-shepard-legacy-fellowship (on-file snapshot, fetched 2026-12-28, not today) still states 'Applications for the 2027 fellowship are open through January 11, 2027'; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "iwmf-us-journalist-rapid-response-fund",
@@ -13547,10 +13547,10 @@
         "global"
       ],
       "sourceId": "gijn-grants",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Deadline (31 Jan 2027) and conference dates/venue (19-23 Oct 2027, Rotterdam) re-checked via WebSearch; aimed at journalists from the Global South and historically underrepresented groups. Reconfirmed 2026-12-24 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via WebSearch (no snapshot file exists for gijn-grants); no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via WebSearch (no snapshot file exists for gijn-grants); no material change found. Not confirmed on the funder's own page."
+      "notes": "Deadline (31 Jan 2027) and conference dates/venue (19-23 Oct 2027, Rotterdam) re-checked via WebSearch; aimed at journalists from the Global South and historically underrepresented groups. Reconfirmed 2026-12-24 via WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via WebSearch (no snapshot file exists for gijn-grants); no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via WebSearch (no snapshot file exists for gijn-grants); no material change found. Checked again today (2027-01-02): WebSearch today again confirms the GIJC27 fellowship deadline of 31 January 2027 (Rotterdam conference, 19-23 October 2027); no change. Not confirmed on the funder's own page."
     },
     {
       "id": "gijn-grants-mcgraw-fellowship-business-journalism",
@@ -13817,10 +13817,10 @@
         "NO"
       ],
       "sourceId": "ij4eu",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "IJ4EU's Freelancer Support Scheme (managed by the European Journalism Centre) provides grants of up to EUR 20,000 plus mentoring, training and networking to cross-border teams made up predominantly of freelance journalists operating outside newsroom structures. Re-read today against the on-file snapshot of IJ4EU's own grants page (fetched 2026-12-09, not today) plus WebSearch: second call opened 1 December 2026, closes 2 February 2027 (nine weeks after launch); overall cycle distributes EUR 1.6 million. Eligible: all 27 EU member states plus Albania, Bosnia and Herzegovina, Georgia, Iceland, Liechtenstein, Montenegro, North Macedonia, Norway, Serbia and Ukraine. No material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of investigativejournalismforeu.net/grants (fetched 2026-12-28, not today); both schemes still listed as OPEN with the same 2 February 2027 deadline, second call opened 1 December 2026. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of investigativejournalismforeu.net/grants (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "IJ4EU's Freelancer Support Scheme (managed by the European Journalism Centre) provides grants of up to EUR 20,000 plus mentoring, training and networking to cross-border teams made up predominantly of freelance journalists operating outside newsroom structures. Re-read today against the on-file snapshot of IJ4EU's own grants page (fetched 2026-12-09, not today) plus WebSearch: second call opened 1 December 2026, closes 2 February 2027 (nine weeks after launch); overall cycle distributes EUR 1.6 million. Eligible: all 27 EU member states plus Albania, Bosnia and Herzegovina, Georgia, Iceland, Liechtenstein, Montenegro, North Macedonia, Norway, Serbia and Ukraine. No material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of investigativejournalismforeu.net/grants (fetched 2026-12-28, not today); both schemes still listed as OPEN with the same 2 February 2027 deadline, second call opened 1 December 2026. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of investigativejournalismforeu.net/grants (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): investigativejournalismforeu.net/grants (on-file snapshot, fetched 2026-12-28, not today) still states 'OPEN / Deadline for applications: February 2, 2027'; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "ij4eu-investigation-support-scheme",
@@ -13859,10 +13859,10 @@
         "NO"
       ],
       "sourceId": "ij4eu",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "IJ4EU's Investigation Support Scheme (managed by the International Press Institute) provides grants of EUR 5,000-50,000 (up to 100% of project costs) to cross-border journalistic teams of any kind. Re-read today against the on-file snapshot of IJ4EU's own grants page (fetched 2026-12-09, not today) plus WebSearch: second call opened 1 December 2026, closes 2 February 2027. Same eligible-country list as the Freelancer Support Scheme. No material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of investigativejournalismforeu.net/grants (fetched 2026-12-28, not today); both schemes still listed as OPEN with the same 2 February 2027 deadline, second call opened 1 December 2026. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of investigativejournalismforeu.net/grants (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "IJ4EU's Investigation Support Scheme (managed by the International Press Institute) provides grants of EUR 5,000-50,000 (up to 100% of project costs) to cross-border journalistic teams of any kind. Re-read today against the on-file snapshot of IJ4EU's own grants page (fetched 2026-12-09, not today) plus WebSearch: second call opened 1 December 2026, closes 2 February 2027. Same eligible-country list as the Freelancer Support Scheme. No material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 against the on-file snapshot of investigativejournalismforeu.net/grants (fetched 2026-12-28, not today); both schemes still listed as OPEN with the same 2 February 2027 deadline, second call opened 1 December 2026. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of investigativejournalismforeu.net/grants (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): investigativejournalismforeu.net/grants (on-file snapshot, fetched 2026-12-28, not today) still states 'OPEN / Deadline for applications: February 2, 2027'; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "ij4eu-uncovered-2026-travel-grant",
@@ -14766,10 +14766,10 @@
         "US"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed in today's gfmd-fundings snapshot (fetched 2026-12-09): registration deadline 14 Jan 2027, full application deadline 9 Feb 2027 at 5pm Central. Eligibility is general community-led collaboration (not journalism-specific); kept per prior sweep's judgment call given GFMD's own 'Media support' theme tag. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "Reconfirmed in today's gfmd-fundings snapshot (fetched 2026-12-09): registration deadline 14 Jan 2027, full application deadline 9 Feb 2027 at 5pm Central. Eligibility is general community-led collaboration (not journalism-specific); kept per prior sweep's judgment call given GFMD's own 'Media support' theme tag. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): gfmd.info/fundings (on-file snapshot, fetched 2026-12-28, not today) still lists this call open, full-application deadline 9 February 2027; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "gfmd-fundings-ejn-story-grants-mining-environment-africa-2027",
@@ -14851,10 +14851,10 @@
         "americas"
       ],
       "sourceId": "gfmd-fundings",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "Reconfirmed in today's gfmd-fundings snapshot (fetched 2026-12-09): deadline 28 Feb 2027, up to EUR 15,000, 32 eligible countries across Africa/Asia/Americas (specific list still not given on the pages read, so geoScope stays at broad region level). At least one project team member must have completed the AGILE Community Journalism Training before the grant agreement is signed; projects must run 1 Oct 2026-30 Sep 2027. Applications accepted in English or French. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "Reconfirmed in today's gfmd-fundings snapshot (fetched 2026-12-09): deadline 28 Feb 2027, up to EUR 15,000, 32 eligible countries across Africa/Asia/Americas (specific list still not given on the pages read, so geoScope stays at broad region level). At least one project team member must have completed the AGILE Community Journalism Training before the grant agreement is signed; projects must run 1 Oct 2026-30 Sep 2027. Applications accepted in English or French. Not confirmed on the funder's own page. Reconfirmed 2026-12-14 via WebSearch; no material change found. Reconfirmed 2026-12-16 via WebSearch (snapshots used are all dated 2026-12-09, not today); no material change found. Reconfirmed 2026-12-19 via WebSearch (snapshot pipeline still broken/stale -- _index.json empty, freshest snapshot for this group is 2026-12-09 -- confidence remains capped at medium); no material change found. Reconfirmed 2026-12-20 via WebSearch (no snapshot fetched today for this tier-1 RSS aggregator, per its daily/not-yet-due cadence); no material change found beyond what's noted above. Not confirmed on the funder's own page. Reconfirmed 2026-12-23 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-24 via the on-file snapshot (fetched 2026-12-09, not today) and WebSearch; no material change found. Not confirmed on the funder's own page. Reconfirmed 2026-12-25 via WebSearch (snapshot pipeline remains broken -- no source has a fetchedAt dated today; data/snapshots/_index.json generatedAt is still 2026-12-24 with empty captured/failed maps, so this sweep's own-site read is also search-grade, same as the last several days -- evidence capped at medium confidence); no material change found beyond what is already recorded. Reconfirmed 2026-12-31 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today) and today's feed read; no material change found. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file gfmd-fundings snapshot (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): gfmd.info/fundings (on-file snapshot, fetched 2026-12-28, not today) still lists this call open, deadline 28 February 2027, up to EUR 15,000; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "ejc-funding-journalism-science-alliance-2026",
@@ -15819,10 +15819,10 @@
         "BE"
       ],
       "sourceId": "journalismfund",
-      "lastVerified": "2027-01-01",
+      "lastVerified": "2027-01-02",
       "confidence": "medium",
       "provenance": "auto",
-      "notes": "New programme first spotted on Journalismfund Europe's own grants listing (snapshot fetched 2026-12-28, not today): 'offering five journalists based in Belgium a scholarship to attend the International [text cut off in source].' Reconfirmed 2026-12-30 via WebSearch: a secondary aggregator (ScholarshipBob) names the destination as the International Journalism Festival, gives a 4 February 2027 deadline and EUR 1,250 total award, and states eligibility as journalists living/working in Belgium with 2-5 years' professional experience. This matches the '4 February 2027' deadline line sitting next to this programme's card in the 2026-12-28 snapshot of journalismfund.eu/grants (previously left unassigned pending confirmation), so the deadline is now recorded. Amount and eligibility detail rely on the secondary aggregator rather than a directly re-read funder page. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Not confirmed on the funder's own page."
+      "notes": "New programme first spotted on Journalismfund Europe's own grants listing (snapshot fetched 2026-12-28, not today): 'offering five journalists based in Belgium a scholarship to attend the International [text cut off in source].' Reconfirmed 2026-12-30 via WebSearch: a secondary aggregator (ScholarshipBob) names the destination as the International Journalism Festival, gives a 4 February 2027 deadline and EUR 1,250 total award, and states eligibility as journalists living/working in Belgium with 2-5 years' professional experience. This matches the '4 February 2027' deadline line sitting next to this programme's card in the 2026-12-28 snapshot of journalismfund.eu/grants (previously left unassigned pending confirmation), so the deadline is now recorded. Amount and eligibility detail rely on the secondary aggregator rather than a directly re-read funder page. Reconfirmed 2026-12-31 against the on-file snapshot of journalismfund.eu/grants and /scholarships (fetched 2026-12-28, not today); deadline and details unchanged from the prior sweep. Not confirmed on the funder's own page. Reconfirmed 2027-01-01 via the on-file snapshot of journalismfund.eu/grants (fetched 2026-12-28, not today); no material change found. Checked again today (2027-01-02): journalismfund.eu/grants (on-file snapshot, fetched 2026-12-28, not today) still states the next deadline as 4 February 2027, 13:00 CET; no change. Not confirmed on the funder's own page."
     },
     {
       "id": "western-balkans-fund-gefund-gender-equality-fund",
