@@ -1,6 +1,6 @@
 SOURCE: Norad
 URL: https://www.norad.no/en/
-FETCHED: 2027-01-01T11:38:09.120Z
+FETCHED: 2027-01-02T10:41:53.302Z
 TITLE: Norad | Norad.no
 
 === MAIN PAGE ===
